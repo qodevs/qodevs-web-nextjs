@@ -8,3 +8,5 @@ const dictionaries = {
 export const getDictionary = async (locale: 'en' | 'de') => {
   return dictionaries[locale]?.() ?? dictionaries.en()
 }
+
+export type Dictionary = Awaited<ReturnType<typeof dictionaries.en>>

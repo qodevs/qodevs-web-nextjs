@@ -1,8 +1,10 @@
 "use client";
 
-import { CheckCircle2, Activity, Settings, CloudCog, Rocket, Zap, ShieldCheck, TrendingUp, Lightbulb } from "lucide-react";
+import type { Dictionary } from "@/dictionaries";
+import { CheckCircle2, Activity, Settings, CloudCog, Zap, ShieldCheck, TrendingUp } from "lucide-react";
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { useEffect } from "react";
+import { Tr03161Spotlight } from "@/components/sections/Tr03161Spotlight";
 
 const containerVariants = {
   hidden: {},
@@ -15,21 +17,21 @@ const containerVariants = {
 
 const itemVariants = {
   hidden: { opacity: 0, y: 30 },
-  visible: { 
-    opacity: 1, 
+  visible: {
+    opacity: 1,
     y: 0,
     transition: { duration: 0.5, ease: "easeOut" as const }
   }
 };
 
+const DISCIPLINE_ICONS = [ShieldCheck, Activity, Settings, CloudCog, Zap, TrendingUp];
 
-
-export default function ServicesClient({ dict, lang }: { dict: any, lang: string }) {
+export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang: string }) {
   const t = dict.services_page;
   // Mouse Follower Logic
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
-  
+
   // Smooth out the movement with a spring physics configuration (made slower and smoother)
   const springX = useSpring(mouseX, { stiffness: 15, damping: 40, mass: 1.2 });
   const springY = useSpring(mouseY, { stiffness: 15, damping: 40, mass: 1.2 });
@@ -48,11 +50,23 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
     return () => window.removeEventListener("mousemove", handleMouseMove);
   }, [mouseX, mouseY]);
 
+  // Rendered twice for a seamless marquee loop
+  const heroTagSet = (
+    <div className="flex items-center gap-8">
+      {t.hero_tags.map((tag: string, i: number) => (
+        <span key={tag} className="flex items-center gap-8">
+          <span className={`flex items-center gap-2 ${i === 0 ? 'text-primary' : ''}`}><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{tag}</span>
+          <span className="text-border/60">•</span>
+        </span>
+      ))}
+    </div>
+  );
+
   return (
     <div className="bg-background font-sans text-foreground antialiased selection:bg-[#0d9488]/20 selection:text-[#0f766e] relative overflow-hidden min-h-screen">
-      
+
       {/* Animated Mouse-Following Green Gradient */}
-      <motion.div 
+      <motion.div
         className="fixed top-0 left-0 w-[1000px] h-[1000px] md:w-[1600px] md:h-[1600px] pointer-events-none z-0 opacity-80 blur-[100px]"
         style={{
           x: springX,
@@ -71,7 +85,7 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
         <section className="relative pt-24 pb-20 md:pt-36 md:pb-28">
           <div className="max-w-5xl mx-auto px-6 text-center flex flex-col items-center">
             {/* Headline */}
-            <motion.h1 
+            <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
@@ -79,19 +93,19 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
             >
               {t.hero_main_title} <span className="text-transparent bg-clip-text bg-gradient-to-r from-foreground via-primary to-primary via-primary to-primary">{t.hero_main_title_highlight}</span>
             </motion.h1>
-            
+
             {/* Subheading */}
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-lg sm:text-xl text-muted-foreground font-normal leading-relaxed max-w-2xl mb-12"
             >
-              QODEVS engineers Class I & IIa SaMD, DiGA-ready patient platforms, and zero-trust FHIR health clouds aligned with MDR and IEC 62304 from day zero.
+              {t.hero_sub}
             </motion.p>
-            
+
             {/* CTA Buttons */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -104,59 +118,36 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
                 {t.btn_explore}
               </a>
             </motion.div>
-            
+
             {/* Infinite Marquee Regulatory Badges */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.6 }}
               className="w-full max-w-4xl mx-auto overflow-hidden relative mt-8"
               style={{ WebkitMaskImage: 'linear-gradient(to right, transparent, black 15%, black 85%, transparent)', maskImage: 'linear-gradient(to right, transparent, black 15%, black 85%, transparent)' }}
             >
-              
-              <motion.div 
+              <motion.div
                 animate={{ x: ["0%", "-50%"] }}
                 transition={{ repeat: Infinity, ease: "linear", duration: 40 }}
                 className="flex items-center w-max gap-8 font-mono text-[11px] md:text-xs font-bold tracking-widest uppercase text-secondary/80"
               >
-                {/* SET 1 */}
-                <div className="flex items-center gap-8">
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag1}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag2}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag3}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag4}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag5}</span>
-                  <span className="text-border/60">•</span>
-                </div>
-                {/* SET 2 (Duplicate for seamless loop) */}
-                <div className="flex items-center gap-8">
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag1}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag2}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag3}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag4}</span>
-                  <span className="text-border/60">•</span>
-                  <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-none bg-primary"></span>{t.hero_tag5}</span>
-                  <span className="text-border/60">•</span>
-                </div>
+                {heroTagSet}
+                {heroTagSet}
               </motion.div>
             </motion.div>
           </div>
         </section>
 
-        
+        {/* BSI TR-03161 SPOTLIGHT */}
+        <Tr03161Spotlight lang={lang} dict={dict.tr_spotlight} />
+
         {/* SPECIALIZED CORE DISCIPLINES GRID */}
         <section id="capabilities" className="py-24 md:py-32 bg-background relative z-10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
-            
-            {/* Header Section (Matching the Image) */}
-            <motion.div 
+
+            {/* Header Section */}
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
@@ -170,7 +161,7 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
                   {t.tag_disc}
                 </span>
               </div>
-              
+
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8">
                 <h2 className="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                   {t.title_disc}
@@ -180,138 +171,37 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
                 </p>
               </div>
             </motion.div>
-            <motion.div 
+            <motion.div
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-100px" }}
               className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1">
-              
-              {/* Card 1 */}
-              <motion.div variants={itemVariants} className="bg-white dark:bg-[#111111] p-8 md:p-10 flex flex-col h-full hover:bg-white/80 dark:hover:bg-[#111111]/80 transition-colors">
-                <div className="flex items-center justify-between mb-8">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    {t.d1_tag || "Discipline 01"}
-                  </span>
-                  <Activity className="w-5 h-5 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">
-                  {t.d1_title || "DiGA Fast-Track Development"}
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  Turnkey engineering for BfArM reimbursement in Germany and PECAN in France. We integrate data protection, secure server enclaves, and medical proof of benefit engines.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">BfArM Fast Track</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">BSI TR-03161</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">GDPR 9(2)(A)</span>
-                </div>
-              </motion.div>
 
-              {/* Card 2 */}
-              <motion.div variants={itemVariants} className="bg-white dark:bg-[#111111] p-8 md:p-10 flex flex-col h-full hover:bg-white/80 dark:hover:bg-[#111111]/80 transition-colors">
-                <div className="flex items-center justify-between mb-8">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    {t.d2_tag || "Discipline 02"}
-                  </span>
-                  <Settings className="w-5 h-5 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">
-                  SaMD Architecture (MDR Class I & IIa)
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  Software as a Medical Device developed natively within IEC 62304 Class B & C life cycles. Modular microservice backends, deterministic algorithm testing, and fail-safe fallbacks.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">EU MDR 2017/745</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">IEC 62304</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">ISO 14971 Risk</span>
-                </div>
-              </motion.div>
-
-              {/* Card 3 */}
-              <motion.div variants={itemVariants} className="bg-white dark:bg-[#111111] p-8 md:p-10 flex flex-col h-full hover:bg-white/80 dark:hover:bg-[#111111]/80 transition-colors">
-                <div className="flex items-center justify-between mb-8">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    {t.d3_tag || "Discipline 03"}
-                  </span>
-                  <CloudCog className="w-5 h-5 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">
-                  HL7 FHIR & openEHR Interoperability
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  Bidirectional sync with hospital information systems (HIS/KIS). Implementation of SMART on FHIR, Telematics Infrastructure (TI / gematik), and standardized archetypes.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">HL7 FHIR R4</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">SMART on FHIR</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">IHE Profiles</span>
-                </div>
-              </motion.div>
-
-              {/* Card 4 */}
-              <motion.div variants={itemVariants} className="bg-white dark:bg-[#111111] p-8 md:p-10 flex flex-col h-full hover:bg-white/80 dark:hover:bg-[#111111]/80 transition-colors">
-                <div className="flex items-center justify-between mb-8">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    {t.d4_tag || "Discipline 04"}
-                  </span>
-                  <ShieldCheck className="w-5 h-5 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">
-                  ISO 13485 QMS Embedded Pipelines
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  Automated GitOps pipelines generating audit-ready Design History Files (DHF) and Device Master Records (DMR) with every build, commit, and verification run.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">Automated DHF</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">CI/CD Validation</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">Traceability Matrix</span>
-                </div>
-              </motion.div>
-
-              {/* Card 5 */}
-              <motion.div variants={itemVariants} className="bg-white dark:bg-[#111111] p-8 md:p-10 flex flex-col h-full hover:bg-white/80 dark:hover:bg-[#111111]/80 transition-colors">
-                <div className="flex items-center justify-between mb-8">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    {t.d5_tag || "Discipline 05"}
-                  </span>
-                  <TrendingUp className="w-5 h-5 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">
-                  Medical Usability (IEC 62366-1)
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  Human factors engineering preventing use errors. Formative and summative usability testing with verified clinicians and patient cohorts under clinical laboratory control.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">IEC 62366-1</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">Summative Testing</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">UI Safety Matrix</span>
-                </div>
-              </motion.div>
-
-              {/* Card 6 */}
-              <motion.div variants={itemVariants} className="bg-white dark:bg-[#111111] p-8 md:p-10 flex flex-col h-full hover:bg-white/80 dark:hover:bg-[#111111]/80 transition-colors">
-                <div className="flex items-center justify-between mb-8">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    {t.d6_tag || "Discipline 06"}
-                  </span>
-                  <ShieldCheck className="w-5 h-5 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">
-                  Cybersecurity & Cloud Enclaves
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  Zero-trust medical cloud architectures on AWS/Azure European Healthcare Zones. Penetration testing compliant with MDCG 2019-16 cybersecurity guidelines.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">ISO 27001</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">MDCG 2019-16</span>
-                  <span className="px-2.5 py-1.5 bg-surface-container text-on-surface text-[10px] font-bold uppercase tracking-wider rounded-none">Zero-Trust Enclave</span>
-                </div>
-              </motion.div>
+              {t.disciplines.map((d, i) => {
+                const Icon = DISCIPLINE_ICONS[i % DISCIPLINE_ICONS.length];
+                return (
+                  <motion.div key={d.tag} variants={itemVariants} className={`p-8 md:p-10 flex flex-col h-full transition-colors ${d.featured ? 'bg-primary text-white' : 'bg-white dark:bg-[#111111] hover:bg-white/80 dark:hover:bg-[#111111]/80'}`}>
+                    <div className="flex items-center justify-between mb-8">
+                      <span className={`text-[10px] font-bold tracking-widest uppercase ${d.featured ? 'text-white' : 'text-primary'}`}>
+                        {d.tag}
+                      </span>
+                      <Icon className={`w-5 h-5 ${d.featured ? 'text-white' : 'text-primary'}`} />
+                    </div>
+                    <h3 className={`text-xl font-bold mb-4 ${d.featured ? 'text-white' : 'text-foreground'}`}>
+                      {d.title}
+                    </h3>
+                    <p className={`text-sm leading-relaxed mb-8 flex-grow ${d.featured ? 'text-white/85' : 'text-secondary'}`}>
+                      {d.desc}
+                    </p>
+                    <div className="flex flex-wrap gap-2 mt-auto">
+                      {d.chips.map((chip: string) => (
+                        <span key={chip} className={`px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-none ${d.featured ? 'bg-white/15 text-white' : 'bg-surface-container text-on-surface'}`}>{chip}</span>
+                      ))}
+                    </div>
+                  </motion.div>
+                );
+              })}
 
             </motion.div>
           </div>
@@ -321,9 +211,9 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
         {/* COMPLIANCE MATRIX TABLE */}
         <section className="py-24 bg-background relative z-10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
-            
+
             {/* Header */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
@@ -331,19 +221,19 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
               className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
               <div>
                 <span className="text-[10px] text-primary tracking-widest uppercase font-bold block mb-3">
-                  Regulatory Coverage
+                  {t.matrix_tag}
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
-                  Standards & Regulatory Compliance Matrix
+                  {t.matrix_title}
                 </h2>
               </div>
               <span className="text-[10px] text-secondary tracking-widest uppercase font-bold pb-2">
-                Last Revised: Q1 2025
+                {t.matrix_revised}
               </span>
             </motion.div>
 
             {/* Table */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
@@ -359,47 +249,14 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
                   </tr>
                 </thead>
                 <tbody className="text-sm">
-                  
-                  {/* Row 1 */}
-                  <tr className="border-b border-border/40 hover:bg-white dark:hover:bg-[#111111] transition-colors">
-                    <td className="py-6 px-4 font-bold text-foreground">ISO 13485:2016</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row1_c2}</td>
-                    <td className="py-6 px-4 text-secondary">Fully integrated eQMS processes, SOPs & Work Instructions</td>
-                    <td className="py-6 px-4 text-[10px] text-secondary tracking-widest uppercase font-bold">TÜV / DEKRA / BSI</td>
-                  </tr>
-
-                  {/* Row 2 */}
-                  <tr className="border-b border-border/40 hover:bg-white dark:hover:bg-[#111111] transition-colors">
-                    <td className="py-6 px-4 font-bold text-foreground">IEC 62304:2006 + A1:2015</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row2_c2}</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row2_c3}</td>
-                    <td className="py-6 px-4 text-[10px] text-secondary tracking-widest uppercase font-bold">{t.tbl_row2_c4}</td>
-                  </tr>
-
-                  {/* Row 3 */}
-                  <tr className="border-b border-border/40 hover:bg-white dark:hover:bg-[#111111] transition-colors">
-                    <td className="py-6 px-4 font-bold text-foreground">ISO 14971:2019</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row3_c2}</td>
-                    <td className="py-6 px-4 text-secondary">FMEA, Hazard Analysis, Risk Management Plan & Final Report</td>
-                    <td className="py-6 px-4 text-[10px] text-secondary tracking-widest uppercase font-bold">{t.tbl_row2_c4}</td>
-                  </tr>
-
-                  {/* Row 4 */}
-                  <tr className="border-b border-border/40 hover:bg-white dark:hover:bg-[#111111] transition-colors">
-                    <td className="py-6 px-4 font-bold text-foreground">IEC 62366-1:2015</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row4_c2}</td>
-                    <td className="py-6 px-4 text-secondary">Use Specification, Formative & Summative Usability Protocols</td>
-                    <td className="py-6 px-4 text-[10px] text-secondary tracking-widest uppercase font-bold">{t.tbl_row4_c4}</td>
-                  </tr>
-
-                  {/* Row 5 */}
-                  <tr className="border-b border-border/40 hover:bg-white dark:hover:bg-[#111111] transition-colors">
-                    <td className="py-6 px-4 font-bold text-foreground">BSI TR-03161</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row5_c2}</td>
-                    <td className="py-6 px-4 text-secondary">{t.tbl_row5_c3}</td>
-                    <td className="py-6 px-4 text-[10px] text-secondary tracking-widest uppercase font-bold">BSI / BFARM</td>
-                  </tr>
-
+                  {t.matrix_rows.map((row) => (
+                    <tr key={row.std} className={`border-b border-border/40 transition-colors ${row.featured ? 'bg-primary/[0.06] shadow-[inset_3px_0_0_var(--primary)]' : 'hover:bg-white dark:hover:bg-[#111111]'}`}>
+                      <td className={`py-6 px-4 font-bold ${row.featured ? 'text-primary' : 'text-foreground'}`}>{row.std}</td>
+                      <td className="py-6 px-4 text-secondary">{row.scope}</td>
+                      <td className="py-6 px-4 text-secondary">{row.deliverable}</td>
+                      <td className="py-6 px-4 text-[10px] text-secondary tracking-widest uppercase font-bold">{row.authority}</td>
+                    </tr>
+                  ))}
                 </tbody>
               </table>
             </motion.div>
@@ -407,103 +264,64 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
           </div>
         </section>
 
-{/* HOW WE WORK (Minimal Linear Journey) */}
+        {/* HOW WE WORK (Minimal Linear Journey) */}
         <section className="py-24 md:py-32 bg-card/50 backdrop-blur-md border-t border-black/5 dark:border-white/5 relative z-10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6 }}
               className="max-w-2xl mb-16 md:mb-20"
             >
-              <span className="text-xs text-primary tracking-wider uppercase font-semibold block mb-3">Clear Process</span>
+              <span className="text-xs text-primary tracking-wider uppercase font-semibold block mb-3">{t.process_tag}</span>
               <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">
-                From initial concept to audited release.
+                {t.process_title}
               </h2>
               <p className="text-base text-muted-foreground leading-relaxed">
-                A linear engineering approach designed to maintain development velocity while producing complete, audit-proof technical documentation.
+                {t.process_desc}
               </p>
             </motion.div>
-            
+
             {/* 3-Step Linear Journey */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative">
-              {/* Step 1 */}
-              <motion.div 
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                className="flex flex-col"
-              >
-                <div className="flex items-center gap-4 mb-6">
-                  <span className="w-10 h-10 shrink-0 rounded-full bg-background border border-border text-foreground text-sm font-bold flex items-center justify-center shadow-sm">
-                    01
-                  </span>
-                  <div className="h-px bg-black/5 dark:bg-white/5 flex-1 hidden md:block"></div>
-                </div>
-                <h3 className="text-lg font-bold text-foreground mb-2">
-                  Architecture & Classification
-                </h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  We define clinical intended purpose, determine exact MDR safety class, and establish the technical baseline before a single sprint begins.
-                </p>
-              </motion.div>
-              
-              {/* Step 2 */}
-              <motion.div 
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="flex flex-col"
-              >
-                <div className="flex items-center gap-4 mb-6">
-                  <span className="w-10 h-10 shrink-0 rounded-full bg-background border border-border text-foreground text-sm font-bold flex items-center justify-center shadow-sm">
-                    02
-                  </span>
-                  <div className="h-px bg-black/5 dark:bg-white/5 flex-1 hidden md:block"></div>
-                </div>
-                <h3 className="text-lg font-bold text-foreground mb-2">
-                  Certified Agile Engineering
-                </h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  Rapid feature development backed by automated verification gates, static security scans, and continuous ISO 14971 risk mitigations.
-                </p>
-              </motion.div>
-              
-              {/* Step 3 */}
-              <motion.div 
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                className="flex flex-col"
-              >
-                <div className="flex items-center gap-4 mb-6">
-                  <span className="w-10 h-10 shrink-0 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shadow-sm">
-                    03
-                  </span>
-                  <div className="h-px bg-transparent flex-1 hidden md:block"></div>
-                </div>
-                <h3 className="text-lg font-bold text-foreground mb-2">
-                  Audit-Ready Delivery
-                </h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  You receive full production software along with compiled Technical Dossiers (Annex II/III) ready for immediate submission to TÜV, DEKRA, or BfArM.
-                </p>
-              </motion.div>
+              {t.steps.map((step, i) => {
+                const isLast = i === t.steps.length - 1;
+                return (
+                  <motion.div
+                    key={step.title}
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true, margin: "-100px" }}
+                    transition={{ duration: 0.6, delay: 0.1 * (i + 1) }}
+                    className="flex flex-col"
+                  >
+                    <div className="flex items-center gap-4 mb-6">
+                      <span className={`w-10 h-10 shrink-0 rounded-full text-sm font-bold flex items-center justify-center shadow-sm ${isLast ? 'bg-primary text-white' : 'bg-background border border-border text-foreground'}`}>
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <div className={`h-px flex-1 hidden md:block ${isLast ? 'bg-transparent' : 'bg-black/5 dark:bg-white/5'}`}></div>
+                    </div>
+                    <h3 className="text-lg font-bold text-foreground mb-2">
+                      {step.title}
+                    </h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      {step.desc}
+                    </p>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </section>
 
-        
+
         {/* ENGAGEMENT MODELS */}
         <section className="py-24 md:py-32 bg-background relative z-10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
-            
+
             {/* Header */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
@@ -511,142 +329,69 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
               className="flex flex-col gap-6 mb-16 md:mb-20">
               <div className="flex items-center gap-4">
                 <span className="px-3 py-1 bg-surface-container-low text-on-surface text-[10px] font-bold tracking-widest uppercase rounded-none">
-                  Engagement Framework
+                  {t.models_tag}
                 </span>
                 <span className="text-[10px] text-secondary font-bold tracking-widest uppercase">
-                  // How We Partner
+                  {t.models_kicker}
                 </span>
               </div>
-              
+
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8">
                 <h2 className="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
-                  Flexible Engagement Models
+                  {t.models_title}
                 </h2>
                 <p className="text-base text-secondary leading-relaxed max-w-sm lg:pb-2">
-                  Whether preparing for immediate Notified Body audit or building an entire certified medical application from scratch.
+                  {t.models_desc}
                 </p>
               </div>
             </motion.div>
 
-            
+
             {/* Cards Grid */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6, delay: 0.2 }}
               className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              
-              {/* Card 1 */}
-              <div className="group bg-white dark:bg-[#111111] border border-transparent hover:border-primary/60 hover:shadow-[0_8px_30px_rgb(0,130,122,0.08)] p-8 md:p-10 flex flex-col h-full rounded-none transition-all duration-300">
-                <div className="mb-6">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    Model 01 // Audit Focus
-                  </span>
-                </div>
-                <h3 className="text-2xl font-bold text-foreground mb-4">
-                  Fixed-Scope Audit & Fast-Track Readiness
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  {t.c1_desc}
-                </p>
-                <ul className="space-y-4 mb-10 text-sm text-foreground">
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">{t.c1_li1}</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">MDR Rule 11 classification & Gap Analysis</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">{t.c1_li3}</span>
-                  </li>
-                </ul>
-                <div className="pt-6 border-t border-border/40 mt-auto">
-                  <span className="text-[10px] font-bold text-secondary group-hover:text-primary dark:group-hover:text-primary tracking-widest uppercase transition-colors">
-                    Fixed Duration & Scope
-                  </span>
-                </div>
-              </div>
 
-              {/* Card 2 */}
-              <div className="group bg-white dark:bg-[#111111] border border-transparent hover:border-primary/60 hover:shadow-[0_8px_30px_rgb(0,130,122,0.08)] p-8 md:p-10 flex flex-col h-full rounded-none transition-all duration-300 relative">
-                <div className="mb-6">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    Model 02 // Full Turnkey
-                  </span>
+              {t.models.map((model) => (
+                <div key={model.badge} className="group bg-white dark:bg-[#111111] border border-transparent hover:border-primary/60 hover:shadow-[0_8px_30px_rgb(0,130,122,0.08)] p-8 md:p-10 flex flex-col h-full rounded-none transition-all duration-300">
+                  <div className="mb-6">
+                    <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
+                      {model.badge}
+                    </span>
+                  </div>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">
+                    {model.title}
+                  </h3>
+                  <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
+                    {model.desc}
+                  </p>
+                  <ul className="space-y-4 mb-10 text-sm text-foreground">
+                    {model.items.map((item: string) => (
+                      <li key={item} className="flex items-start gap-3">
+                        <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                        <span className="leading-snug">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="pt-6 border-t border-border/40 mt-auto">
+                    <span className="text-[10px] font-bold text-secondary group-hover:text-primary dark:group-hover:text-primary tracking-widest uppercase transition-colors">
+                      {model.footer}
+                    </span>
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold text-foreground mb-4">
-                  Full-Lifecycle SaMD Co-Development
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  {t.c2_desc}
-                </p>
-                <ul className="space-y-4 mb-10 text-sm text-foreground">
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">Complete Class I & IIa cloud and mobile implementation</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">{t.c2_li2}</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">{t.c2_li3}</span>
-                  </li>
-                </ul>
-                <div className="pt-6 border-t border-border/40 mt-auto">
-                  <span className="text-[10px] font-bold text-secondary group-hover:text-primary dark:group-hover:text-primary tracking-widest uppercase transition-colors">
-                    End-to-End CE Handover
-                  </span>
-                </div>
-              </div>
-
-              {/* Card 3 */}
-              <div className="group bg-white dark:bg-[#111111] border border-transparent hover:border-primary/60 hover:shadow-[0_8px_30px_rgb(0,130,122,0.08)] p-8 md:p-10 flex flex-col h-full rounded-none transition-all duration-300">
-                <div className="mb-6">
-                  <span className="text-[10px] font-bold text-primary tracking-widest uppercase">
-                    Model 03 // Embedded Capacity
-                  </span>
-                </div>
-                <h3 className="text-2xl font-bold text-foreground mb-4">
-                  Regulatory Sparring & Team Augmentation
-                </h3>
-                <p className="text-sm text-secondary leading-relaxed mb-8 flex-grow">
-                  {t.c3_desc}
-                </p>
-                <ul className="space-y-4 mb-10 text-sm text-foreground">
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">{t.c3_li1}</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">CI/CD traceability pipeline setup & GitOps QMS</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span className="leading-snug">{t.c3_li3}</span>
-                  </li>
-                </ul>
-                <div className="pt-6 border-t border-border/40 mt-auto">
-                  <span className="text-[10px] font-bold text-secondary group-hover:text-primary dark:group-hover:text-primary tracking-widest uppercase transition-colors">
-                    Flexible Sprint Retractable
-                  </span>
-                </div>
-              </div>
+              ))}
 
             </motion.div>
           </div>
-</section>
+        </section>
 
-{/* FOCUSED CTA SECTION */}
+        {/* FOCUSED CTA SECTION */}
         <section id="contact" className="py-20 md:py-28 relative z-10">
           <div className="max-w-5xl mx-auto px-6">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
@@ -658,21 +403,19 @@ export default function ServicesClient({ dict, lang }: { dict: any, lang: string
 
               {/* Subtle corner gradient */}
               <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none z-0"></div>
-              
-              <div className="relative z-10 max-w-2xl bg-white/40 p-4 -m-4 rounded-2xl backdrop-blur-[2px]">
 
-                
+              <div className="relative z-10 max-w-2xl bg-white/40 p-4 -m-4 rounded-2xl backdrop-blur-[2px]">
                 <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-4 leading-snug">
-                  Ready to architect your certified medical application?
+                  {t.cta_title}
                 </h2>
-                
+
                 <p className="text-base text-slate-600 leading-relaxed mb-8 font-medium">
                   {t.cta_desc}
                 </p>
-                
+
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                   <a href={`/${lang}/contact`} className="px-8 py-3.5 rounded-full bg-[#0d9488] text-white font-semibold text-sm hover:bg-[#3ea76b] transition-all text-center shadow-sm hover:shadow-md">
-                    Contact
+                    {t.cta_btn}
                   </a>
                 </div>
               </div>

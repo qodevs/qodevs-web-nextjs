@@ -1,10 +1,10 @@
 "use client";
 
+import type { Dictionary } from "@/dictionaries";
 import { motion } from "framer-motion";
-import { X } from "lucide-react";
 import Image from "next/image";
 
-export function AboutExpertise({ dict }: { dict: any }) {
+export function AboutExpertise({ dict }: { dict: Dictionary["about_expertise"] }) {
   return (
     <section className="py-24 px-6 bg-background transition-colors duration-300">
       <div className="max-w-[1400px] mx-auto">
@@ -13,7 +13,7 @@ export function AboutExpertise({ dict }: { dict: any }) {
           <div>
             <div className="flex items-center gap-2 mb-8">
               <span className="w-1.5 h-1.5 bg-muted-foreground" />
-              <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">About</span>
+              <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">{dict.tag}</span>
             </div>
             
             <h2 className="text-[24px] md:text-[28px] lg:text-[32px] font-medium text-muted-foreground leading-[1.5]">
@@ -46,88 +46,21 @@ export function AboutExpertise({ dict }: { dict: any }) {
 
         {/* Big Cards mimicking reference stats */}
         <div className="grid md:grid-cols-3 gap-1">
-          {/* Card 1 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-card dark:bg-[#111111] p-12 flex flex-col justify-between min-h-[340px]"
-          >
-            <h3 className="text-[56px] font-medium text-foreground tracking-tight">{dict.c1_title}</h3>
-            <div className="text-[14px] text-muted-foreground max-w-[200px] leading-relaxed">
-              {dict.c1_desc}<br/><br/><span className="text-muted-foreground">{dict.c1_tag}</span>
-            </div>
-          </motion.div>
-
-          {/* Card 2 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="bg-card dark:bg-[#111111] p-12 flex flex-col justify-between min-h-[340px]"
-          >
-            <h3 className="text-[56px] font-medium text-foreground tracking-tight">{dict.c2_title}</h3>
-            <div className="text-[14px] text-muted-foreground max-w-[200px] leading-relaxed">
-              {dict.c2_desc}<br/><br/><span className="text-muted-foreground">{dict.c2_tag}</span>
-            </div>
-          </motion.div>
-
-          {/* Card 3 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-            className="bg-card dark:bg-[#111111] p-12 flex flex-col justify-between min-h-[340px]"
-          >
-            <h3 className="text-[56px] font-medium text-foreground tracking-tight">{dict.c3_title}</h3>
-            <div className="text-[14px] text-muted-foreground max-w-[200px] leading-relaxed">
-              {dict.c3_desc}<br/><br/><span className="text-muted-foreground">{dict.c3_tag}</span>
-            </div>
-          </motion.div>
-
-          {/* Card 4 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.3 }}
-            className="bg-card dark:bg-[#111111] p-12 flex flex-col justify-between min-h-[340px]"
-          >
-            <h3 className="text-[56px] font-medium text-foreground tracking-tight">{dict.c4_title}</h3>
-            <div className="text-[14px] text-muted-foreground max-w-[200px] leading-relaxed">
-              {dict.c4_desc}<br/><br/><span className="text-muted-foreground">{dict.c4_tag}</span>
-            </div>
-          </motion.div>
-
-          {/* Card 5 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.4 }}
-            className="bg-card dark:bg-[#111111] p-12 flex flex-col justify-between min-h-[340px]"
-          >
-            <h3 className="text-[56px] font-medium text-foreground tracking-tight">{dict.c5_title}</h3>
-            <div className="text-[14px] text-muted-foreground max-w-[200px] leading-relaxed">
-              {dict.c5_desc}<br/><br/><span className="text-muted-foreground">{dict.c5_tag}</span>
-            </div>
-          </motion.div>
-
-          {/* Card 6 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.5 }}
-            className="bg-card dark:bg-[#111111] p-12 flex flex-col justify-between min-h-[340px]"
-          >
-            <h3 className="text-[56px] font-medium text-foreground tracking-tight">{dict.c6_title}</h3>
-            <div className="text-[14px] text-muted-foreground max-w-[200px] leading-relaxed">
-              {dict.c6_desc}<br/><br/><span className="text-muted-foreground">{dict.c6_tag}</span>
-            </div>
-          </motion.div>
+          {dict.cards.map((card, i) => (
+            <motion.div
+              key={card.tag}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+              className={`p-12 flex flex-col justify-between min-h-[340px] ${i === 0 ? 'bg-primary text-white' : 'bg-card dark:bg-[#111111]'}`}
+            >
+              <h3 className={`text-[44px] lg:text-[56px] font-medium tracking-tight ${i === 0 ? 'text-white' : 'text-foreground'}`}>{card.title}</h3>
+              <div className={`text-[14px] max-w-[220px] leading-relaxed ${i === 0 ? 'text-white/85' : 'text-muted-foreground'}`}>
+                {card.desc}<br/><br/><span className={i === 0 ? 'text-white font-semibold' : 'text-muted-foreground'}>{card.tag}</span>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

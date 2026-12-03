@@ -1,11 +1,13 @@
 "use client";
 
+import type { Dictionary } from "@/dictionaries";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ClipboardList, Database, Quote, Shield, ShieldCheck } from "lucide-react";
 
+const PILLAR_ICONS = [Database, Shield, ClipboardList];
 
-export default function DigaClient({ dict, lang }: { dict: any, lang: string }) {
+export default function DigaClient({ dict, lang }: { dict: Dictionary, lang: string }) {
   const t = dict.diga_page;
   const cta = dict.about_page;
   return (
@@ -18,20 +20,20 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
             <div className="flex flex-wrap items-center gap-3 mb-6">
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-foreground font-label-regulatory text-label-regulatory uppercase tracking-widest font-semibold">
                 <span className="w-2 h-2 rounded-full bg-primary"></span>
-                Insights &amp; Regulatory Strategy
+                {t.hero_tag}
               </span>
               <span className="text-muted-foreground font-label-sm text-label-sm">
-                Published October 2026 · 4 min read · QODEVS Engineering Advisory
+                {t.hero_meta}
               </span>
             </div>
             {/* Main Title */}
             <h1 className="font-headline-lg text-4xl lg:text-5xl font-bold text-foreground tracking-tight mb-8">
-              Navigating the German DiGA Fast-Track: What Health-Tech Founders Need to Know
+              {t.hero_title}
             </h1>
             {/* Executive Summary / Standfirst */}
             <div className="p-6 md:p-8 rounded-none bg-surface-container-low ">
               <p className="font-body-lg text-lg text-foreground font-medium leading-relaxed">
-                The German DiGA Fast-Track creates a direct route for digital health applications to unlock statutory reimbursement across roughly 73 million citizens. Achieving approval relies on pairing solid medical CE qualification with verifiable patient benefits and reliable software architecture.
+                {t.hero_desc}
               </p>
             </div>
           </div>
@@ -45,7 +47,7 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
               <div className="flex items-center gap-3">
                 <span className="w-2.5 h-2.5 bg-primary rounded-none"></span>
                 <h2 className="text-2xl font-bold text-foreground tracking-tight">
-                  Accelerating Your DiGA Fast-Track Success
+                  {t.s1_title}
                 </h2>
               </div>
               <p className="text-lg text-secondary leading-relaxed">
@@ -53,21 +55,13 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
               </p>
               {/* High-level Metric Strip */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
-                <div className="p-5 rounded-none bg-surface-container-low  flex flex-col gap-1">
-                  <span className="text-4xl font-bold text-primary">{t.m1_stat_num || "~73M"}</span>
-                  <span className="text-sm font-semibold text-foreground uppercase tracking-wider mt-2">{t.m1_stat_title || "Covered Lives"}</span>
-                  <span className="text-sm text-secondary">{t.m1_stat_desc || "Statutory health insurance coverage across Germany"}</span>
-                </div>
-                <div className="p-5 rounded-none bg-surface-container-low  flex flex-col gap-1">
-                  <span className="text-4xl font-bold text-primary">{t.m2_stat_num || "3 Mos"}</span>
-                  <span className="text-sm font-semibold text-foreground uppercase tracking-wider mt-2">{t.m2_stat_title || "Fast-Track Review"}</span>
-                  <span className="text-sm text-secondary">{t.m2_stat_desc || "Formal BfArM evaluation timeline once dossier is filed"}</span>
-                </div>
-                <div className="p-5 rounded-none bg-surface-container-low  flex flex-col gap-1">
-                  <span className="text-4xl font-bold text-primary">{t.m3_stat_num || "Class I/IIa"}</span>
-                  <span className="text-sm font-semibold text-foreground uppercase tracking-wider mt-2">{t.m3_stat_title || "Medical Scope"}</span>
-                  <span className="text-sm text-secondary">{t.m3_stat_desc || "Eligible MDR classification under EU regulations"}</span>
-                </div>
+                {t.stats.map((stat) => (
+                  <div key={stat.title} className="p-5 rounded-none bg-surface-container-low  flex flex-col gap-1">
+                    <span className="text-4xl font-bold text-primary">{stat.num}</span>
+                    <span className="text-sm font-semibold text-foreground uppercase tracking-wider mt-2">{stat.title}</span>
+                    <span className="text-sm text-secondary">{stat.desc}</span>
+                  </div>
+                ))}
               </div>
             </section>
 
@@ -83,48 +77,43 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
                 {t.s2_text}
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="p-6 rounded-none bg-background  flex flex-col gap-4">
-                  <div className="flex items-center justify-between">
-                    <span className="text-3xl font-bold text-primary">01</span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-surface-container text-xs text-foreground uppercase tracking-wider font-bold">{t.m1_tag}</span>
+                {t.milestones.map((m, i) => (
+                  <div key={m.title} className="p-6 rounded-none bg-background  flex flex-col gap-4">
+                    <div className="flex items-center justify-between">
+                      <span className="text-3xl font-bold text-primary">{String(i + 1).padStart(2, "0")}</span>
+                      <span className="px-2.5 py-0.5 rounded-full bg-surface-container text-xs text-foreground uppercase tracking-wider font-bold">{m.tag}</span>
+                    </div>
+                    <h3 className="text-lg font-bold text-foreground">
+                      {m.title}
+                    </h3>
+                    <p className="text-sm text-secondary leading-relaxed">
+                      {m.text}
+                    </p>
                   </div>
-                  <h3 className="text-lg font-bold text-foreground">
-                    {t.m1_title}
-                  </h3>
-                  <p className="text-sm text-secondary leading-relaxed">
-                    {t.m1_text}
-                  </p>
-                </div>
-                <div className="p-6 rounded-none bg-background  flex flex-col gap-4">
-                  <div className="flex items-center justify-between">
-                    <span className="text-3xl font-bold text-primary">02</span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-surface-container text-xs text-foreground uppercase tracking-wider font-bold">{t.m2_tag}</span>
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground">
-                    {t.m2_title}
-                  </h3>
-                  <p className="text-sm text-secondary leading-relaxed">
-                    {t.m2_text}
-                  </p>
-                </div>
-                <div className="p-6 rounded-none bg-background  flex flex-col gap-4">
-                  <div className="flex items-center justify-between">
-                    <span className="text-3xl font-bold text-primary">03</span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-surface-container text-xs text-foreground uppercase tracking-wider font-bold">{t.m3_tag}</span>
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground">
-                    {t.m3_title}
-                  </h3>
-                  <p className="text-sm text-secondary leading-relaxed">
-                    {t.m3_text}
-                  </p>
-                </div>
+                ))}
               </div>
+            </section>
+
+            {/* BSI TR-03161 Callout */}
+            <section className="relative overflow-hidden p-8 md:p-10 rounded-none bg-[#eef5f4] dark:bg-[#0a0a0a] text-foreground border border-border dark:border-transparent flex flex-col md:flex-row md:items-center gap-8">
+              <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-primary/15 dark:bg-primary/25 blur-[100px] pointer-events-none" />
+              <div className="relative flex-1 flex flex-col gap-3">
+                <span className="inline-flex items-center gap-2 w-fit px-3 py-1 bg-primary text-white text-[10px] font-bold tracking-widest uppercase">
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                  {t.tr_callout_tag}
+                </span>
+                <h2 className="text-2xl font-bold tracking-tight">{t.tr_callout_title}</h2>
+                <p className="text-sm text-muted-foreground leading-relaxed">{t.tr_callout_text}</p>
+              </div>
+              <Link href={`/${lang}/blog/bsi-tr-03161`} className="relative group inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-primary text-white text-[13px] font-semibold hover:opacity-90 transition-all shrink-0 w-fit">
+                {t.tr_callout_btn}
+                <ArrowRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Link>
             </section>
 
             {/* Callout Takeaway Quote */}
             <section className="p-8 md:p-10 rounded-none bg-surface-container-high  text-foreground flex items-start gap-4">
-              <span className="material-symbols-outlined text-primary text-3xl shrink-0 mt-0.5">format_quote</span>
+              <Quote className="w-7 h-7 text-primary shrink-0 mt-0.5" fill="currentColor" strokeWidth={0} />
               <div className="flex flex-col gap-2">
                 <blockquote className="text-xl font-semibold leading-snug">
                   {t.quote_text}
@@ -135,7 +124,7 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
               </div>
             </section>
 
-            {/* Section 3: Pitfalls to Avoid */}
+            {/* Section 3: Why us */}
             <section className="flex flex-col gap-6">
               <div className="flex items-center gap-3">
                 <span className="w-2.5 h-2.5 bg-primary rounded-none"></span>
@@ -147,39 +136,22 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
                 {t.s3_text}
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
-                <div className="p-6 rounded-none bg-surface-container-low  flex flex-col gap-3">
-                  <div className="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2">
-                    <span className="material-symbols-outlined text-xl">database</span>
+                {t.pillars.map((p, i) => {
+                  const PillarIcon = PILLAR_ICONS[i % PILLAR_ICONS.length];
+                  return (
+                  <div key={p.title} className="p-6 rounded-none bg-surface-container-low  flex flex-col gap-3">
+                    <div className="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2">
+                      <PillarIcon className="w-5 h-5" strokeWidth={1.75} />
+                    </div>
+                    <h3 className="text-lg font-semibold text-foreground">
+                      {p.title}
+                    </h3>
+                    <p className="text-sm text-secondary leading-relaxed">
+                      {p.text}
+                    </p>
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {t.p1_title}
-                  </h3>
-                  <p className="text-sm text-secondary leading-relaxed">
-                    {t.p1_text}
-                  </p>
-                </div>
-                <div className="p-6 rounded-none bg-surface-container-low  flex flex-col gap-3">
-                  <div className="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2">
-                    <span className="material-symbols-outlined text-xl">shield</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {t.p2_title}
-                  </h3>
-                  <p className="text-sm text-secondary leading-relaxed">
-                    {t.p2_text}
-                  </p>
-                </div>
-                <div className="p-6 rounded-none bg-surface-container-low  flex flex-col gap-3">
-                  <div className="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2">
-                    <span className="material-symbols-outlined text-xl">clinical_notes</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {t.p3_title}
-                  </h3>
-                  <p className="text-sm text-secondary leading-relaxed">
-                    {t.p3_text}
-                  </p>
-                </div>
+                );
+                })}
               </div>
             </section>
 
@@ -194,8 +166,9 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
                   <div className="text-xs text-secondary">{t.footer_subtitle}</div>
                 </div>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs uppercase tracking-widest text-muted-foreground font-bold mr-2">{t.tagged}</span>
+                <span className="px-2.5 py-1 rounded bg-primary text-xs text-white font-semibold">BSI TR-03161</span>
                 <span className="px-2.5 py-1 rounded bg-surface-container-low text-xs text-foreground font-semibold">BfArM</span>
                 <span className="px-2.5 py-1 rounded bg-surface-container-low text-xs text-foreground font-semibold">DiGA</span>
                 <span className="px-2.5 py-1 rounded bg-surface-container-low text-xs text-foreground font-semibold">MDR</span>
@@ -204,16 +177,14 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
           </div>
         </article>
 
-        
-
         {/* CTA from About Page */}
         <section className="w-full mt-12 py-24 lg:py-32 bg-background border-t border-border/40">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-              <motion.div 
-                initial={{ opacity: 0, y: 20 }} 
-                whileInView={{ opacity: 1, y: 0 }} 
-                viewport={{ once: true, margin: "-100px" }} 
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5 }}
                 className="lg:col-span-8 flex flex-col gap-6"
               >
@@ -221,11 +192,11 @@ export default function DigaClient({ dict, lang }: { dict: any, lang: string }) 
                   {cta.cta_title.split("\n").map((line: string, i: number) => <span key={i}>{line}<br/></span>)}
                 </h2>
               </motion.div>
-              
-              <motion.div 
-                initial={{ opacity: 0, y: 20 }} 
-                whileInView={{ opacity: 1, y: 0 }} 
-                viewport={{ once: true, margin: "-100px" }} 
+
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="lg:col-span-4 flex flex-col gap-8"
               >

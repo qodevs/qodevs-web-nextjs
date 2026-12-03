@@ -1,7 +1,41 @@
 "use client";
 
-export default function ContactClient({ dict, lang }: { dict: any, lang: string }) {
+import { useState, type FormEvent } from "react";
+import { BadgeCheck, CheckCircle2, ChevronDown, ClipboardCheck, Shield, ShieldCheck, Users, type LucideIcon } from "lucide-react";
+
+// Keys are the "icon" values in the dictionaries' contact_page.faqs
+const FAQ_ICONS: Record<string, LucideIcon> = {
+  verified_user: ShieldCheck,
+  shield: Shield,
+  verified: BadgeCheck,
+  assignment_turned_in: ClipboardCheck,
+  groups: Users,
+};
+import type { Dictionary } from "@/dictionaries";
+
+type FormStatus = "idle" | "sending" | "success" | "error";
+
+export default function ContactClient({ dict, lang }: { dict: Dictionary, lang: string }) {
   const t = dict.contact_page;
+  const [status, setStatus] = useState<FormStatus>("idle");
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    setStatus("sending");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), lang }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      setStatus("success");
+    } catch {
+      setStatus("error");
+    }
+  }
   return (
     <main className="w-full pt-20 bg-background min-h-[calc(100vh-20rem)]">
       <div className="relative overflow-hidden">
@@ -25,13 +59,13 @@ export default function ContactClient({ dict, lang }: { dict: any, lang: string 
 <div className="space-y-6 max-w-md text-sm">
 {/* Direct Email Block */}
 <div>
-<span className="block text-xs uppercase tracking-wider text-muted-foreground/70 font-medium mb-1">Direct Engineering Mail</span>
+<span className="block text-xs uppercase tracking-wider text-muted-foreground/70 font-medium mb-1">{t.email_label}</span>
 <div className="flex items-center space-x-3">
 <a className="text-foreground font-semibold text-lg hover:text-primary transition-colors" href="mailto:info@qodevs.com">
                   info@qodevs.com
                 </a>
-<button className="text-xs px-2.5 py-1 text-muted-foreground bg-muted hover:bg-muted/80 rounded border border-border transition-colors" onClick={(e) => { navigator.clipboard.writeText('info@qodevs.com'); e.currentTarget.textContent = 'Copied!'; }} title="Copy to clipboard" type="button">
-                  Copy
+<button className="text-xs px-2.5 py-1 text-muted-foreground bg-muted hover:bg-muted/80 rounded border border-border transition-colors" onClick={(e) => { navigator.clipboard.writeText('info@qodevs.com'); e.currentTarget.textContent = t.copied; }} title={t.copy_title} type="button">
+                  {t.copy}
                 </button>
 </div>
 </div>
@@ -39,24 +73,24 @@ export default function ContactClient({ dict, lang }: { dict: any, lang: string 
 <div>
 <span className="block text-xs uppercase tracking-wider text-muted-foreground/70 font-medium mb-1">{t.location_title}</span>
 <p className="text-foreground font-medium">
-                Denizli, Türkiye <span className="text-muted-foreground/70 font-normal text-xs ml-1">(GMT+3)</span>
+                {t.location_value} <span className="text-muted-foreground/70 font-normal text-xs ml-1">(GMT+3)</span>
 </p>
 </div>
 {/* Direct Scheduling Simple Banner */}
 <div className="p-4 rounded-sm bg-card space-y-2">
-<span className="text-xs uppercase tracking-wider font-semibold text-primary block">Calendar Scheduling</span>
+<span className="text-xs uppercase tracking-wider font-semibold text-primary block">{t.cal_tag}</span>
 <p className="text-muted-foreground text-xs leading-relaxed">
-                {t.cal_desc || "Prefer a direct technical session? Reserve a 30-minute introductory architecture call with our principal engineers."}
+                {t.cal_desc}
               </p>
 <a className="inline-block text-xs font-semibold text-primary hover:underline pt-1" href="#contact-form">
-                {t.cal_btn || "Fill the brief form to book →"}
+                {t.cal_btn}
               </a>
 </div>
 </div>
 {/* Compliance Baseline */}
 <div className="flex items-center space-x-2 text-xs text-muted-foreground pt-2">
 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block"></span>
-<span>{t.strict_nda || "Strict mutual NDA & German/EU GDPR compliant."}</span>
+<span>{t.strict_nda}</span>
 </div>
 </section>
 {/* END: LeftInfoColumn */}
@@ -65,70 +99,76 @@ export default function ContactClient({ dict, lang }: { dict: any, lang: string 
 <div className="bg-card rounded-2xl p-8 sm:p-10 lg:p-12" id="contact-form">
 {/* Form Card Header */}
 <div className="mb-8">
-<span className="text-xs uppercase tracking-widest font-semibold text-primary block mb-1">Inquiry Portal</span>
-<h2 className="text-2xl lg:text-3xl font-display font-bold text-foreground">{t.send_msg_title || "Send a Message"}</h2>
-<p className="text-sm text-muted-foreground mt-1.5">{t.send_msg_desc || "Tell us about your device, clinical use-case, or regulatory milestones."}</p>
+<span className="text-xs uppercase tracking-widest font-semibold text-primary block mb-1">{t.inquiry_portal}</span>
+<h2 className="text-2xl lg:text-3xl font-display font-bold text-foreground">{t.send_msg_title}</h2>
+<p className="text-sm text-muted-foreground mt-1.5">{t.send_msg_desc}</p>
 </div>
 {/* Contact Form */}
-<form action="#" className="space-y-6" method="POST" onSubmit={(e) => e.preventDefault()}>
+{status === "success" ? (
+<div role="status" className="py-10 flex flex-col items-start gap-4">
+<span className="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<CheckCircle2 className="w-6 h-6" />
+</span>
+<h3 className="text-xl font-bold text-foreground">{t.f_success_title}</h3>
+<p className="text-sm text-muted-foreground leading-relaxed max-w-md">{t.f_success_desc}</p>
+<button type="button" onClick={() => setStatus("idle")} className="text-sm font-semibold text-primary hover:underline">
+{t.f_send_another}
+</button>
+</div>
+) : (
+<form className="space-y-6" method="POST" onSubmit={handleSubmit}>
+{/* Honeypot field for bots, hidden from people and screen readers */}
+<div aria-hidden="true" className="absolute -left-[9999px] w-px h-px overflow-hidden">
+<label htmlFor="website">Website</label>
+<input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+</div>
 {/* Two-column: Name & Work Email */}
 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
 <div>
 <label className="block text-xs font-semibold text-foreground tracking-wide mb-1.5 uppercase" htmlFor="fullName">
-                    Full Name <span className="text-rose-500">*</span>
+                    {t.f_name_label} <span className="text-rose-500">*</span>
 </label>
-<input className="w-full px-3.5 py-2.5 text-sm bg-background rounded-md border border-border text-foreground placeholder-muted-foreground/50 focus:bg-background focus:border-primary transition-all outline-none" id="fullName" name="fullName" placeholder="Dr. Elena Fischer" required type="text"/>
+<input className="w-full px-3.5 py-2.5 text-sm bg-background rounded-md border border-border text-foreground placeholder-muted-foreground/50 focus:bg-background focus:border-primary transition-all outline-none" id="fullName" name="fullName" placeholder={t.f_name_placeholder} required type="text"/>
 </div>
 <div>
 <label className="block text-xs font-semibold text-foreground tracking-wide mb-1.5 uppercase" htmlFor="workEmail">
-                    Work Email <span className="text-rose-500">*</span>
+                    {t.f_email_label} <span className="text-rose-500">*</span>
 </label>
-<input className="w-full px-3.5 py-2.5 text-sm bg-background rounded-md border border-border text-foreground placeholder-muted-foreground/50 focus:bg-background focus:border-primary transition-all outline-none" id="workEmail" name="workEmail" placeholder="elena@therapeutics.de" required type="email"/>
+<input className="w-full px-3.5 py-2.5 text-sm bg-background rounded-md border border-border text-foreground placeholder-muted-foreground/50 focus:bg-background focus:border-primary transition-all outline-none" id="workEmail" name="workEmail" placeholder={t.f_email_placeholder} required type="email"/>
 </div>
 </div>
 {/* Inquiry Type / Focus Selection Buttons */}
 <div>
 <label className="block text-xs font-semibold text-foreground tracking-wide mb-2 uppercase">
-                  Inquiry Type / Engagement Focus
+                  {t.f_type_label}
                 </label>
-<div aria-label="Inquiry Type" className="grid grid-cols-2 sm:grid-cols-4 gap-2.5" role="radiogroup">
-<label className="cursor-pointer">
-<input defaultChecked className="peer sr-only" name="engagementType" type="radio" value="diga"/>
+<div aria-label={t.f_type_label} className="grid grid-cols-2 sm:grid-cols-4 gap-2.5" role="radiogroup">
+{t.f_types.map((type, i) => (
+<label key={type.value} className="cursor-pointer">
+<input defaultChecked={i === 0} className="peer sr-only" name="engagementType" type="radio" value={type.value}/>
 <div className="h-full px-3 py-2.5 rounded-md border border-border text-center text-xs font-medium text-muted-foreground hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary transition-all flex items-center justify-center">
-                      DiGA Fast-Track
+                      {type.label}
                     </div>
 </label>
-<label className="cursor-pointer">
-<input className="peer sr-only" name="engagementType" type="radio" value="samd"/>
-<div className="h-full px-3 py-2.5 rounded-md border border-border text-center text-xs font-medium text-muted-foreground hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary transition-all flex items-center justify-center">
-                      SaMD Architecture
-                    </div>
-</label>
-<label className="cursor-pointer">
-<input className="peer sr-only" name="engagementType" type="radio" value="mdr"/>
-<div className="h-full px-3 py-2.5 rounded-md border border-border text-center text-xs font-medium text-muted-foreground hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary transition-all flex items-center justify-center">
-                      MDR / Regulatory
-                    </div>
-</label>
-<label className="cursor-pointer">
-<input className="peer sr-only" name="engagementType" type="radio" value="general"/>
-<div className="h-full px-3 py-2.5 rounded-md border border-border text-center text-xs font-medium text-muted-foreground hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary transition-all flex items-center justify-center">
-                      General Inquiry
-                    </div>
-</label>
+))}
 </div>
 </div>
 {/* Project Overview Textarea */}
 <div>
 <label className="block text-xs font-semibold text-foreground tracking-wide mb-1.5 uppercase" htmlFor="projectOverview">
-                  Project Overview <span className="text-rose-500">*</span>
+                  {t.f_overview_label} <span className="text-rose-500">*</span>
 </label>
-<textarea className="w-full px-3.5 py-2.5 text-sm bg-background rounded-md border border-border text-foreground placeholder-muted-foreground/50 focus:bg-background focus:border-primary transition-all outline-none resize-y" id="projectOverview" name="projectOverview" placeholder={t.f_overview_placeholder || "Tell us about your clinical product, technology stack, certification targets, or timeline goals..."} required rows={4}></textarea>
+<textarea className="w-full px-3.5 py-2.5 text-sm bg-background rounded-md border border-border text-foreground placeholder-muted-foreground/50 focus:bg-background focus:border-primary transition-all outline-none resize-y" id="projectOverview" name="projectOverview" placeholder={t.f_overview_placeholder} required rows={4}></textarea>
 </div>
 {/* Submit CTA Button */}
 <div>
-<button className="w-full py-3.5 px-6 rounded-md bg-primary hover:bg-primary/90 text-white text-sm font-semibold tracking-wide flex items-center justify-center space-x-2 transition-all shadow-sm" type="submit">
-<span>{t.f_submit_btn || "Send Message & Request Consultation"}</span>
+{status === "error" && (
+<p role="alert" className="mb-4 px-3.5 py-3 rounded-md border border-rose-500/40 bg-rose-500/10 text-sm text-rose-600 dark:text-rose-400">
+{t.f_error}
+</p>
+)}
+<button disabled={status === "sending"} className="w-full py-3.5 px-6 rounded-md bg-primary hover:bg-primary/90 disabled:opacity-60 disabled:cursor-wait text-white text-sm font-semibold tracking-wide flex items-center justify-center space-x-2 transition-all shadow-sm" type="submit">
+<span>{status === "sending" ? t.f_sending : t.f_submit_btn}</span>
 <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
 <path d="M14 5l7 7m0 0l-7 7m7-7H3" strokeLinecap="round" strokeLinejoin="round"></path>
 </svg>
@@ -136,9 +176,10 @@ export default function ContactClient({ dict, lang }: { dict: any, lang: string 
 </div>
 {/* Trust / Privacy Disclaimer */}
 <p className="text-center text-xs text-muted-foreground/70 pt-1">
-                {t.f_disclaimer || "Bilateral mutual NDA applied automatically upon submission. Zero spam policy."}
+                {t.f_disclaimer}
               </p>
 </form>
+)}
 </div>
 </section>
 </div>
@@ -147,131 +188,48 @@ export default function ContactClient({ dict, lang }: { dict: any, lang: string 
       <section className="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="font-label-regulatory text-label-regulatory uppercase tracking-widest text-[#0f766e] font-semibold">
-            Answers Before You Sign
+            {t.faq_tag}
           </span>
           <h2 className="font-headline-lg text-3xl lg:text-4xl text-on-surface mt-2 font-bold tracking-tight">
-            {t.faq_title || "Frequently Asked Questions"}
+            {t.faq_title}
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant mt-3 leading-relaxed">
-            Clear architectural answers regarding intellectual property,
-            regulatory compliance, and engineering collaboration protocols.
+            {t.faq_desc}
           </p>
         </div>
         <div className="max-w-4xl mx-auto flex flex-col gap-4">
-          <details
-            open
-            className="group bg-surface-container-lowest rounded-sm border border-transparent hover:border-[#0d9488]/50 transition-all overflow-hidden"
-          >
-            <summary className="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none">
-              <div className="flex items-center gap-4">
-                <div className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 border border-primary">
-                  <span className="material-symbols-outlined text-[20px]">
-                    shield
-                  </span>
+          {t.faqs.map((faq, i) => {
+            const FaqIcon = FAQ_ICONS[faq.icon] ?? ShieldCheck;
+            return (
+            <details
+              key={faq.q}
+              open={i === 0}
+              className="group bg-surface-container-lowest rounded-sm border border-transparent hover:border-[#0d9488]/50 transition-all overflow-hidden"
+            >
+              <summary className="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none">
+                <div className="flex items-center gap-4">
+                  <div className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 border border-primary">
+                    <FaqIcon className="w-[18px] h-[18px]" strokeWidth={1.75} />
+                  </div>
+                  <h3 className="font-headline-sm text-lg font-semibold text-on-surface">
+                    {faq.q}
+                  </h3>
                 </div>
-                <h3 className="font-headline-sm text-lg font-semibold text-on-surface">
-                  How do you protect our intellectual property and clinical
-                  confidentiality?
-                </h3>
+                <ChevronDown className="w-5 h-5 text-muted-foreground group-open:rotate-180 transition-transform shrink-0" />
+              </summary>
+              <div className="px-6 pb-6 pt-1 text-on-surface-variant text-body-md leading-relaxed border-t border-border/50">
+                <p className="mt-3">
+                  {faq.a}
+                </p>
+                {faq.link && (
+                  <a href={`/${lang}${faq.link}`} className="inline-block mt-4 text-sm font-semibold text-primary hover:underline">
+                    {dict.tr_spotlight.btn_primary} →
+                  </a>
+                )}
               </div>
-              <span className="material-symbols-outlined text-muted-foreground group-open:rotate-180 transition-transform text-[22px] shrink-0">
-                expand_more
-              </span>
-            </summary>
-            <div className="px-6 pb-6 pt-1 text-on-surface-variant text-body-md leading-relaxed border-t border-border/50">
-              <p className="mt-3">
-                All engagements begin with an executed bilateral Non-Disclosure
-                Agreement governed under German and European Union law. All
-                software, architectural blueprints, automated tests, and
-                verification artifacts created during the project remain 100%
-                your client-owned intellectual property with full Git repository
-                access transferred from day one.
-              </p>
-            </div>
-          </details>
-          <details className="group bg-surface-container-lowest rounded-sm border border-transparent hover:border-[#0d9488]/50 transition-all overflow-hidden">
-            <summary className="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none">
-              <div className="flex items-center gap-4">
-                <div className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 border border-primary">
-                  <span className="material-symbols-outlined text-[20px]">
-                    verified
-                  </span>
-                </div>
-                <h3 className="font-headline-sm text-lg font-semibold text-on-surface">
-                  Do you provide end-to-end DiGA fast-track certification
-                  support?
-                </h3>
-              </div>
-              <span className="material-symbols-outlined text-muted-foreground group-open:rotate-180 transition-transform text-[22px] shrink-0">
-                expand_more
-              </span>
-            </summary>
-            <div className="px-6 pb-6 pt-1 text-on-surface-variant text-body-md leading-relaxed border-t border-border/50">
-              <p className="mt-3">
-                Yes. We design and construct your application strictly within
-                IEC 62304 (Medical Device Software Life Cycle Processes),
-                integrate BfArM data protection requirements, assist with ISO
-                13485 technical documentation, and collaborate directly with
-                your clinical principal investigators and notified bodies to
-                guarantee a frictionless CE marking and DiGA fast-track dossier.
-              </p>
-            </div>
-          </details>
-          <details className="group bg-surface-container-lowest rounded-sm border border-transparent hover:border-[#0d9488]/50 transition-all overflow-hidden">
-            <summary className="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none">
-              <div className="flex items-center gap-4">
-                <div className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 border border-primary">
-                  <span className="material-symbols-outlined text-[20px]">
-                    assignment_turned_in
-                  </span>
-                </div>
-                <h3 className="font-headline-sm text-lg font-semibold text-on-surface">
-                  Can we start with a discrete architectural audit or regulatory
-                  consultation?
-                </h3>
-              </div>
-              <span className="material-symbols-outlined text-muted-foreground group-open:rotate-180 transition-transform text-[22px] shrink-0">
-                expand_more
-              </span>
-            </summary>
-            <div className="px-6 pb-6 pt-1 text-on-surface-variant text-body-md leading-relaxed border-t border-border/50">
-              <p className="mt-3">
-                Absolutely. Many clients engage us for an initial 2- to 3-week
-                Technical &amp; Regulatory Gap Audit. We evaluate your existing
-                codebase, FHIR/HL7 telemetry pipelines, and cloud security
-                posture to produce an actionable remediation roadmap before
-                committing to large-scale engineering phases.
-              </p>
-            </div>
-          </details>
-          <details className="group bg-surface-container-lowest rounded-sm border border-transparent hover:border-[#0d9488]/50 transition-all overflow-hidden">
-            <summary className="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none">
-              <div className="flex items-center gap-4">
-                <div className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 border border-primary">
-                  <span className="material-symbols-outlined text-[20px]">
-                    groups
-                  </span>
-                </div>
-                <h3 className="font-headline-sm text-lg font-semibold text-on-surface">
-                  How does your team integrate with our internal clinical or
-                  data science leads?
-                </h3>
-              </div>
-              <span className="material-symbols-outlined text-muted-foreground group-open:rotate-180 transition-transform text-[22px] shrink-0">
-                expand_more
-              </span>
-            </summary>
-            <div className="px-6 pb-6 pt-1 text-on-surface-variant text-body-md leading-relaxed border-t border-border/50">
-              <p className="mt-3">
-                We operate in high-cadence 2-week sprints with transparent
-                Jira/Linear tracking, joint daily standups, and direct
-                Slack/Teams engineering channels. Our engineers routinely pair
-                with internal machine learning scientists and medical advisors
-                to translate clinical algorithms into certified production
-                firmware and cloud applications.
-              </p>
-            </div>
-          </details>
+            </details>
+          );
+          })}
         </div>
       </section>
     </main>

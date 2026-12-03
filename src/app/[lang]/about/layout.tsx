@@ -1,7 +1,6 @@
-export const metadata = {
-  title: "About Us",
-  description: "Learn about QODEVS, our core values, engineering hubs in Türkiye, and our mission.",
-};
+import { pageMetadata } from "@/lib/page-metadata";
+
+export const generateMetadata = pageMetadata("about", "/about");
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;

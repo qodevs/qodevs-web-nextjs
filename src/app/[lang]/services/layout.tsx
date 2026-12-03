@@ -1,7 +1,6 @@
-export const metadata = {
-  title: "Our Services & Capabilities",
-  description: "Comprehensive medical software engineering services including DiGA Fast-Track.",
-};
+import { pageMetadata } from "@/lib/page-metadata";
+
+export const generateMetadata = pageMetadata("services", "/services");
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;

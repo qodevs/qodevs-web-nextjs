@@ -1,36 +1,23 @@
 "use client";
 
+import type { Dictionary } from "@/dictionaries";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
-export function ServicesAccordion({ dict }: { dict: any }) {
-  const SERVICES = [
-    {
-      id: "01",
-      title: dict.s1_title,
-      description: dict.s1_desc,
-      image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2940&auto=format&fit=crop"
-    },
-    {
-      id: "02",
-      title: dict.s2_title,
-      description: dict.s2_desc,
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2940&auto=format&fit=crop"
-    },
-    {
-      id: "03",
-      title: dict.s3_title,
-      description: dict.s3_desc,
-      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2944&auto=format&fit=crop"
-    },
-    {
-      id: "04",
-      title: dict.s4_title,
-      description: dict.s4_desc,
-      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2940&auto=format&fit=crop"
-    }
+export function ServicesAccordion({ dict }: { dict: Dictionary["services_accordion"] }) {
+  const IMAGES = [
+    "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2944&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2940&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2940&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2940&auto=format&fit=crop"
   ];
+  const SERVICES = dict.items.map((item, i) => ({
+    id: String(i + 1).padStart(2, "0"),
+    title: item.title,
+    description: item.desc,
+    image: IMAGES[i % IMAGES.length]
+  }));
 
   const [activeService, setActiveService] = useState(SERVICES[0]);
 
@@ -60,7 +47,7 @@ export function ServicesAccordion({ dict }: { dict: any }) {
         <div className="grid lg:grid-cols-2 gap-20 items-start">
           {/* Accordion List */}
           <div className="flex flex-col border-t border-border">
-            {SERVICES.map((service) => {
+            {SERVICES.map((service: typeof SERVICES[number]) => {
               const isActive = activeService.id === service.id;
               
               return (

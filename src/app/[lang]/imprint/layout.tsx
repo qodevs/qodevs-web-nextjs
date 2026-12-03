@@ -1,7 +1,6 @@
-export const metadata = {
-  title: "Imprint / Impressum",
-  description: "Legal Disclosure and Imprint for QODEVS",
-};
+import { pageMetadata } from "@/lib/page-metadata";
+
+export const generateMetadata = pageMetadata("imprint", "/imprint");
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;

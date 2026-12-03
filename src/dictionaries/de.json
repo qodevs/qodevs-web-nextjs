@@ -1,17 +1,94 @@
 {
+  "meta": {
+    "home_title": "QODEVS | BSI TR-03161-konforme Medizinsoftware & DiGA-Entwicklung",
+    "home_desc": "Medizinische Softwareentwicklung für DiGA, DiPA und MDR Klasse I/IIa: Wir entwickeln Gesundheits-Apps nach allen drei Teilen der BSI TR-03161, damit sie die Sicherheitszertifizierung ohne teure Nacharbeit bestehen.",
+    "about_title": "Über uns",
+    "about_desc": "Erfahren Sie mehr über QODEVS, unsere Werte, unseren Engineering-Hub in der Türkei und unsere Mission.",
+    "services_title": "Leistungen & BSI TR-03161 Engineering",
+    "services_desc": "Leistungen in der Medizinsoftware-Entwicklung: BSI TR-03161 Security Engineering, DiGA Fast-Track, SaMD-Architektur, FHIR-Interoperabilität und ISO 13485 QMS.",
+    "contact_title": "Kontakt",
+    "contact_desc": "Sprechen Sie mit QODEVS über BSI TR-03161-Bereitschaft, DiGA Fast-Track und zertifizierbare Digital-Health-Software.",
+    "diga_title": "DiGA Fast-Track",
+    "diga_desc": "Der deutsche DiGA Fast-Track: Was Health-Tech-Gründer wissen müssen.",
+    "careers_title": "Karriere",
+    "careers_desc": "Werden Sie Teil des QODEVS Engineering-Teams.",
+    "blog_title": "Insights",
+    "blog_desc": "Regulatorische und sicherheitstechnische Einblicke für Digital Health: BSI TR-03161, DiGA, DiPA und MDR.",
+    "tr_title": "BSI TR-03161 erklärt: Das Sicherheitszertifikat, das jede DiGA und DiPA braucht",
+    "tr_desc": "Was die BSI TR-03161 von mobilen Apps, Web-Anwendungen und Hintergrundsystemen verlangt, wie die BSI-Zertifizierung abläuft und wie Sie Ihre Gesundheits-App darauf ausrichten.",
+    "privacy_title": "Datenschutzerklärung",
+    "imprint_title": "Impressum"
+  },
   "nav": {
     "home": "Startseite",
     "about": "Über uns",
     "services": "Leistungen",
+    "tr03161": "BSI TR-03161",
+    "blog": "Insights",
     "contact": "Kontakt",
-    "contact_btn": "Kontakt"
+    "contact_btn": "Kontakt",
+    "theme": "Design",
+    "toggle_theme": "Design wechseln",
+    "toggle_menu": "Menü umschalten"
   },
   "hero": {
-    "title1": "Entwicklung von",
+    "badge_new": "Neu",
+    "badge_text": "Leitfaden zur BSI TR-03161-Zertifizierung für DiGA & DiPA",
+    "title1": "BSI TR-03161-konforme",
     "title2": "Gesundheits-Apps & DiGAs",
-    "desc": "Wir unterstützen Innovationstreiber im Gesundheitswesen bei der Entwicklung sicherer, skalierbarer und nutzerzentrierter medizinischer Anwendungen durch zertifizierte, agile Softwareentwicklung.",
+    "desc": "Wir entwickeln sichere, zertifizierbare medizinische Anwendungen ab Sprint null nach allen drei Teilen der BSI TR-03161, damit Ihre DiGA oder DiPA die BSI-Sicherheitszertifizierung ohne teure Nacharbeit besteht.",
     "btn1": "Beratung buchen",
-    "btn2": "Unsere Leistungen entdecken"
+    "btn2": "TR-03161-Leitfaden lesen"
+  },
+  "tr_spotlight": {
+    "tag": "BSI TR-03161",
+    "kicker": "// Sicherheitszertifizierung für Gesundheits-Apps",
+    "title": "Das Sicherheitszertifikat, ohne das Ihre DiGA nicht starten kann.",
+    "desc": "Die BSI TR-03161 legt die Sicherheitsanforderungen an Anwendungen im Gesundheitswesen fest. Seit dem 1. Januar 2025 müssen Hersteller von DiGA und DiPA die Datensicherheit mit einem darauf basierenden BSI-Zertifikat nachweisen. Wir entwickeln Ihre mobile App, Ihr Web-Frontend und Ihr Backend vom ersten Commit an danach.",
+    "facts": [
+      {
+        "num": "3",
+        "label": "Teile",
+        "desc": "Mobile Anwendungen, Web-Anwendungen und Hintergrundsysteme"
+      },
+      {
+        "num": "01/2025",
+        "label": "Verpflichtend",
+        "desc": "BSI-Zertifikat als Nachweis der Datensicherheit für DiGA & DiPA"
+      },
+      {
+        "num": "11",
+        "label": "Prüfziele",
+        "desc": "Von Authentisierung und Kryptografie bis Resilienz"
+      },
+      {
+        "num": "5 J.",
+        "label": "Gültigkeit",
+        "desc": "Gültigkeit des Zertifikats für die zertifizierte Produktversion"
+      }
+    ],
+    "parts": [
+      {
+        "id": "Teil 1",
+        "title": "Mobile Anwendungen",
+        "version": "Version 3.0",
+        "desc": "Native und hybride iOS-/Android-Gesundheits-Apps: sichere Speicherung, Authentisierung, plattformspezifische Interaktionen und Resilienz."
+      },
+      {
+        "id": "Teil 2",
+        "title": "Web-Anwendungen",
+        "version": "Version 2.0",
+        "desc": "Web-Frontends und sicherheitsrelevante Web-Funktionen wie Admin-Portale oder Passwort-Zurücksetzung."
+      },
+      {
+        "id": "Teil 3",
+        "title": "Hintergrundsysteme",
+        "version": "Version 2.0",
+        "desc": "Selbst betriebene, extern gehostete und Cloud-Backends, die Gesundheitsdaten speichern und verarbeiten."
+      }
+    ],
+    "btn_primary": "Zum vollständigen Leitfaden",
+    "btn_secondary": "Gap-Analyse anfragen"
   },
   "privacy": {
     "title": "Datenschutzerklärung",
@@ -20,7 +97,7 @@
     "who_we_are_text2": "KINIKLI MAH. HÜSEYİN YILMAZ CAD. PAMUKKALE ÜNIVERSITESİ NO: 67 İÇ KAPI NO: 4",
     "who_we_are_text3": "Pamukkale/Denizli, Türkei",
     "who_we_are_text4": "E-Mail: info@qodevs.com",
-    "as_of": "Stand: Oktober 2024",
+    "as_of": "Stand: Dezember 2026",
     "s1_title": "1. Allgemeine Informationen",
     "s1_text": "Wir, die QODEVS Teknoloji Tic. ve San. LTD ŞTİ, nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Diese Datenschutzerklärung erklärt, wie wir Ihre personenbezogenen Daten erheben, verarbeiten und nutzen, wenn Sie unsere Website www.qodevs.com besuchen.",
     "s2_title": "2. Verantwortliche Stelle",
@@ -28,9 +105,9 @@
     "s3_title": "3. Erhebung und Speicherung personenbezogener Daten sowie Art und Zweck von deren Verwendung",
     "s3_text": "Unsere Website dient in erster Linie der Bereitstellung von Informationen über unsere Dienstleistungen. Wir erheben keine personenbezogenen Daten, es sei denn, Sie kontaktieren uns über das Kontaktformular.",
     "s4_title": "4. Kontaktformular",
-    "s4_text": "Wenn Sie uns über das Kontaktformular auf unserer Website kontaktieren, wird die von Ihnen angegebene E-Mail-Adresse ausschließlich zur Bearbeitung Ihrer Anfrage verwendet. Ihre Daten werden nach Bearbeitung Ihrer Anfrage nicht gespeichert.",
-    "s5_title": "5. Nutzung von Google Analytics",
-    "s5_text": "Unsere Website nutzt Google Analytics, einen Webanalysedienst der Google Inc. („Google“). Google Analytics verwendet Cookies, die eine Analyse der Nutzung der Website ermöglichen. Die durch den Cookie erzeugten Informationen über Ihre Nutzung unserer Website werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert. Diese Informationen werden verwendet, um die Nutzung der Website auszuwerten und Berichte über die Website-Aktivitäten zusammenzustellen. QODEVS speichert diese Daten nicht.",
+    "s4_text": "Wenn Sie uns über das Kontaktformular kontaktieren, verarbeiten wir die von Ihnen eingegebenen Daten (Name, geschäftliche E-Mail-Adresse, Anfrageart und Projektbeschreibung) ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO). Die Nachricht wird über den E-Mail-Dienstleister Resend (Resend, Inc., USA) als unseren Auftragsverarbeiter an unser Postfach zugestellt; Übermittlungen in die USA erfolgen auf Grundlage der EU-Standardvertragsklauseln. Wir löschen Ihre Daten, sobald Ihre Anfrage vollständig bearbeitet ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.",
+    "s5_title": "5. Cookies und Google Analytics",
+    "s5_text": "Beim ersten Besuch unserer Website bittet Sie ein Cookie-Banner um Ihre Einwilligung. Ohne Einwilligung nutzen wir ausschließlich technisch notwendigen Browserspeicher, etwa um Ihre Design-Einstellung und Ihre Einwilligungsentscheidung zu speichern. Nur wenn Sie Analysen zustimmen, laden wir Google Analytics, einen Webanalysedienst von Google. Google Analytics verwendet Cookies, die eine Analyse der Nutzung der Website ermöglichen; die erzeugten Informationen können an Server von Google, auch in den USA, übertragen und dort gespeichert werden. QODEVS speichert diese Daten nicht selbst. Sie können Ihre Einwilligung jederzeit über „Cookie-Einstellungen“ im Footer unserer Website widerrufen oder ändern.",
     "s6_title": "6. Ihre Rechte",
     "s6_text": "Als Nutzer unserer Website haben Sie das Recht, jederzeit Auskunft über die von uns über Sie gespeicherten Daten zu verlangen. Da wir keine personenbezogenen Daten speichern, bearbeiten wir in der Regel keine Anfragen zu gespeicherten Daten.",
     "s7_title": "7. Änderungen der Datenschutzerklärung",
@@ -53,273 +130,762 @@
     "liability_content_text1": "Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.",
     "liability_content_text2": "Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.",
     "liability_links_title": "Haftung für Links",
-    "liability_links_text": "Unsere Website enthält keine Links zu externen Websites Dritter. Sollten solche Links in Zukunft hinzugefügt werden, übernehmen wir keine Haftung für die Inhalte externer Seiten, auf die wir keinen Einfluss haben.",
+    "liability_links_text": "Unsere Website enthält Links zu externen Websites Dritter (zum Beispiel des Bundesamts für Sicherheit in der Informationstechnik, BSI), auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.",
     "copyright_title": "Urheberrecht",
     "copyright_text": "Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
   },
   "careers": {
     "hero_title": "Karriere bei QODEVS",
-    "hero_desc": "Wir entwickeln Software, die Leben verändert. Werden Sie Teil eines Elite-Engineering-Teams, das sich klinischer Sicherheit, digitalen Fast-Track-Therapeutika und kompromissloser Qualität verschrieben hat.",
+    "hero_desc": "Wir entwickeln Software, die Leben verändert. Werden Sie Teil eines Engineering-Teams, das sich klinischer Sicherheit, zertifizierbaren digitalen Therapeutika und kompromissloser Qualität verschrieben hat.",
     "openings_title": "Aktuelle Stellenangebote",
     "no_openings_title": "Derzeit keine offenen Stellen.",
-    "no_openings_desc": "Wir suchen derzeit nicht aktiv nach neuem Personal, sind jedoch immer daran interessiert, uns mit außergewöhnlichen Talenten zu vernetzen. Schauen Sie später wieder vorbei oder folgen Sie uns auf LinkedIn.",
+    "no_openings_desc": "Wir haben derzeit keine offenen Stellen, sind jedoch immer an außergewöhnlichen Talenten interessiert. Schauen Sie später wieder vorbei oder folgen Sie uns auf LinkedIn.",
     "why_work_with_us": "Warum Sie bei uns arbeiten sollten",
     "benefit1_title": "Tiefgehender Engineering-Fokus",
-    "benefit1_desc": "Wir bauen keine oberflächliche Technik. Sie entwickeln geschäftskritische medizinische Systeme und DiGA-Plattformen, bei denen Ihr Code direkt das Leben von Patienten beeinflusst.",
-    "benefit2_title": "Elite-Engineering-Kultur",
+    "benefit1_desc": "Wir bauen keine oberflächliche Technik. Sie entwickeln geschäftskritische medizinische Systeme und DiGA-Plattformen, bei denen Ihr Code direkt die Gesundheit von Patienten beeinflusst.",
+    "benefit2_title": "Starke Engineering-Kultur",
     "benefit2_desc": "Arbeiten Sie mit einem hochqualifizierten, remote-freundlichen Team in Europa und der Türkei zusammen und wahren Sie höchste europäische Software-Standards.",
     "benefit3_title": "Kontinuierliches Wachstum",
-    "benefit3_desc": "Meistern Sie strenge regulatorische Rahmenbedingungen (ISO 13485, MDR), FHIR/HL7-APIs und Cloud-Architekturen. Wir investieren stark in Ihre Ausbildung.",
+    "benefit3_desc": "Meistern Sie Sicherheits- und Regulierungsrahmen wie BSI TR-03161, ISO 13485 und die MDR, FHIR/HL7-APIs und moderne Cloud-Architekturen. Wir investieren stark in Ihre technische Weiterbildung.",
     "hero_tag": "QODEVS BEITRETEN",
     "spontaneous": "Initiativbewerbung senden"
   },
   "about_expertise": {
-    "tag": "Über Uns",
+    "tag": "Über uns",
     "title_prefix": "Unsere Expertise liegt in der Entwicklung",
-    "title_suffix": " von innovativen, benutzerfreundlichen DiGAs und medizinischen Anwendungen. Wir unterstützen Sie bei der Gestaltung digitaler Gesundheitslösungen, die höchste Standards erfüllen und sowohl Patienten als auch medizinischem Fachpersonal zugute kommen.",
-    "c1_title": "100%",
-    "c1_desc": "Robuste Architektur und sichere Cloud-Infrastruktur, zugeschnitten auf medizinische Daten.",
-    "c1_tag": "Technische Expertise",
-    "c2_title": "ISO",
-    "c2_desc": "ISO 13485 & 27001 konforme Prozesse für zertifizierte Medizinprodukte.",
-    "c2_tag": "Medizinprodukte-Software",
-    "c3_title": "DiGA",
-    "c3_desc": "Technische Umsetzung und Begleitung bei der Fast-Track-Zulassung für digitale Gesundheitsanwendungen.",
-    "c3_tag": "DiGA-Zertifizierung",
-    "c4_title": "DSGVO",
-    "c4_desc": "Vollständige Einhaltung europäischer Datenschutzgesetze, HIPAA und strenger Gesundheitsdatenschutzrichtlinien.",
-    "c4_tag": "Datensicherheit",
-    "c5_title": "UX",
-    "c5_desc": "Patientenzentrierte Benutzeroberflächen, entwickelt für Barrierefreiheit und klinische Wirksamkeit.",
-    "c5_tag": "Medizinisches Design",
-    "c6_title": "2w",
-    "c6_desc": "Rapid Prototyping und 2-Wochen-Sprint-Zyklen für eine flexible Markteinführungszeit.",
-    "c6_tag": "Agiler Prozess"
+    "title_suffix": " sicherer, benutzerfreundlicher DiGAs und medizinischer Anwendungen. Wir gestalten digitale Gesundheitslösungen, die die Sicherheitsanforderungen der BSI TR-03161 und höchste regulatorische Standards erfüllen, für Patienten und medizinisches Fachpersonal gleichermaßen.",
+    "cards": [
+      {
+        "title": "TR-03161",
+        "desc": "Mobile Apps, Web-Frontends und Backends, entwickelt nach allen drei Teilen der BSI-Richtlinie.",
+        "tag": "Sicherheitszertifizierung"
+      },
+      {
+        "title": "ISO",
+        "desc": "ISO 13485 & 27001 konforme Prozesse für zertifizierte Medizinprodukte.",
+        "tag": "Medizinprodukte-Software"
+      },
+      {
+        "title": "DiGA",
+        "desc": "Technische Umsetzung und Begleitung im Fast-Track-Verfahren für digitale Gesundheitsanwendungen.",
+        "tag": "DiGA-Zertifizierung"
+      },
+      {
+        "title": "DSGVO",
+        "desc": "Vollständige Einhaltung europäischer Datenschutzgesetze, HIPAA und strenger Gesundheitsdatenschutzrichtlinien.",
+        "tag": "Datensicherheit"
+      },
+      {
+        "title": "UX",
+        "desc": "Patientenzentrierte Benutzeroberflächen, entwickelt für Barrierefreiheit und klinische Wirksamkeit.",
+        "tag": "Medizinisches Design"
+      },
+      {
+        "title": "2 Wo.",
+        "desc": "Rapid Prototyping und 2-Wochen-Sprints für eine flexible Markteinführung.",
+        "tag": "Agiler Prozess"
+      }
+    ]
   },
   "services_accordion": {
     "tag": "Unsere Leistungen",
     "title": "Zertifizierte Entwicklung \n für digitale Gesundheit",
-    "desc": "Von der initialen Architektur bis hin zu Audits durch benannte Stellen bieten wir schlüsselfertige medizinische Softwareentwicklung und kontinuierliche regulatorische Compliance, exakt zugeschnitten auf europäische Innovationstreiber im Gesundheitswesen.",
-    "s1_title": "Software als Medizinprodukt (SaMD)",
-    "s1_desc": "End-to-End-Entwicklung von mobilen und Web-Anwendungen unter strenger Einhaltung des IEC 62304-Lebenszyklus. Wir entwerfen skalierbare, nutzerzentrierte Software für Medizinprodukte der MDR-Klassen I und IIa.",
-    "s2_title": "DiGA Fast-Track Bereitschaft",
-    "s2_desc": "Schlüsselfertige technische Entwicklung und kryptografische Implementierung nach BSI TR-03161, um die sofortige Listungsbereitschaft für die BfArM-Erstattung in Deutschland zu garantieren.",
-    "s3_title": "Medical Cloud & FHIR / HL7 APIs",
-    "s3_desc": "Skalierbare, hochverfügbare Backend-Architekturen und sichere Interoperabilitätsschnittstellen, zugeschnitten auf moderne Gesundheitsdaten-Pipelines und Krankenhaus-IT-Integrationen.",
-    "s4_title": "eQMS & Regulatorische Compliance",
-    "s4_desc": "Automatisierte ISO 13485 Compliance-Engines, kontinuierliches Risikomanagement (ISO 14971) und vollständig integrierte Qualitätsmanagementsysteme, die direkt in Ihre CI/CD-Workflows eingebettet sind."
+    "desc": "Von der initialen Architektur über die BSI-Sicherheitszertifizierung bis zu Audits durch benannte Stellen bieten wir schlüsselfertige Medizinsoftware-Entwicklung und kontinuierliche regulatorische Compliance für europäische Digital-Health-Innovatoren.",
+    "items": [
+      {
+        "title": "BSI TR-03161 Security Engineering",
+        "desc": "Gap-Analysen, sichere Architektur und auditfähige Nachweise für alle drei Teile der BSI TR-03161 (mobil, Web, Backend), damit Ihre DiGA oder DiPA die verpflichtende BSI-Zertifizierung besteht."
+      },
+      {
+        "title": "DiGA Fast-Track Bereitschaft",
+        "desc": "Schlüsselfertige technische Entwicklung für die BfArM-Listung und Erstattung in Deutschland, mit Datenschutz, Interoperabilität und Ergebnismessung vom ersten Tag an."
+      },
+      {
+        "title": "Software als Medizinprodukt (SaMD)",
+        "desc": "End-to-End-Entwicklung mobiler und Web-Anwendungen nach dem IEC 62304-Lebenszyklus. Wir entwerfen skalierbare, nutzerzentrierte Software für Medizinprodukte der MDR-Klassen I und IIa."
+      },
+      {
+        "title": "eQMS & Regulatorische Compliance",
+        "desc": "ISO 13485 Compliance-Workflows, kontinuierliches Risikomanagement (ISO 14971) und Qualitätsmanagementsysteme, die direkt in Ihre CI/CD-Pipelines eingebettet sind."
+      }
+    ]
   },
   "about_page": {
     "hero_title": "Wir schaffen Sicherheit für digitale Gesundheit\nund regulierte Medizinsoftware.",
-    "hero_desc": "QODEVS implementiert digitale Lösungen in den Bereichen Web-, App- und DiGA-Entwicklung, zugeschnitten auf die spezifischen Bedürfnisse der Kunden. Von modernen Websites bis hin zu maßgeschneiderten mobilen Anwendungen ist es unser Ziel, durch innovative und funktionale Technologien dauerhaften Wert zu schaffen. Qualität, Effizienz und Ihre Vision stehen im Mittelpunkt unseres Ansatzes, um gemeinsam digitalen Erfolg zu erzielen.",
-    "tag1": "Web- & Mobile-Entwicklung",
-    "tag2": "MDR Klasse I & IIa",
-    "tag3": "ISO 13485 QMS",
-    "quote_text": "\"Digitale Gesundheit erfordert eine grundlegend andere Denkweise im Engineering. Wir entwickeln nicht einfach nur Apps; wir konstruieren klinische Sicherheit.\"",
+    "hero_desc": "QODEVS entwickelt sichere Web-, Mobile- und DiGA-Anwendungen für den regulierten Gesundheitsmarkt. Wir entwickeln ab dem ersten Sprint nach den Sicherheitsanforderungen der BSI TR-03161, der MDR und der IEC 62304, damit Qualität, Effizienz und Ihre Vision in Software zusammenkommen, die die Zertifizierung besteht.",
+    "tags": [
+      "BSI TR-03161 Security Engineering",
+      "Web- & Mobile-Entwicklung",
+      "DiGA & Medizinische Apps",
+      "Zertifizierte agile Prozesse"
+    ],
     "quote_author": "Ömer Mutluel",
     "quote_role": "Geschäftsführer",
     "cta_title": "Bereit, Ihre zertifizierte\nSoftware zu entwickeln?",
-    "cta_desc": "Ob Sie eine vollständige DiGA-Anwendung, eine zertifizierte medizinische Webplattform oder architektonische Beratung benötigen – wir sind bereit, Ihre Roadmap zu besprechen.",
+    "cta_desc": "Ob TR-03161-Gap-Analyse, vollständige DiGA-Anwendung oder Architekturberatung: Wir sind bereit, Ihre Roadmap zu besprechen.",
     "cta_btn": "Ein Gespräch beginnen"
-  },
-  "diga_page": {
-    "tag": "Regulatorische Einblicke",
-    "title": "Beschleunigen Sie Ihren DiGA Fast-Track Erfolg",
-    "read_time": "Veröffentlicht Oktober 2026 · 4 Min. Lesezeit",
-    "author": "QODEVS Engineering-Beratung",
-    "s1_text": "Die Navigation durch das deutsche DiGA-Framework (Digitale Gesundheitsanwendung) erfordert mehr als nur klinisches Wissen; es verlangt nach rigoroser Softwarearchitektur. Bei QODEVS entwickeln wir Ihre digitalen Therapeutika so, dass sie vom ersten Tag an strikt den BfArM-Anforderungen entsprechen und einen nahtlosen Übergang zur Erstattung durch die gesetzlichen Krankenkassen gewährleisten.",
-    "s2_title": "Wie QODEVS Ihre Zulassung sichert",
-    "s2_text": "Wir beseitigen technische Reibungsverluste und führen Sie präzise durch jede organisatorische Hürde:",
-    "m1_title": "Medizinprodukt CE-Kennzeichnung",
-    "m1_text": "Wir übernehmen den kompletten ISO 13485-Lebenszyklus und die technische Dokumentation, wobei wir Ihre Software so entwickeln, dass die Konformität der Klasse I oder IIa garantiert ist.",
-    "m1_tag": "MDR-Eingang",
-    "m2_title": "Fast-Track Architektur",
-    "m2_text": "Unser Team implementiert modernste DSGVO/GDPR-Sicherheit und FHIR/HL7-Interoperabilitäts-Frameworks und sorgt für null technische Reibung während der BfArM-Evaluierung.",
-    "m2_tag": "BfArM-Prüfung",
-    "m3_title": "Klinische Studienintegration",
-    "m3_text": "Wir integrieren robuste Datentelemetrie in Ihre Anwendung, damit Sie mühelos positive Versorgungseffekte nachweisen und Ihre dauerhafte Listung sichern können.",
-    "m3_tag": "Erstattung",
-    "quote": "\"Geschwindigkeit auf dem Markt für digitale Gesundheit bedeutet nicht, Abstriche zu machen – es bedeutet, regulatorische Compliance vom ersten Tag an in Ihre Softwarearchitektur einzubauen.\"",
-    "quote_tag": "QODEVS Kernprinzip der Entwicklung",
-    "s3_title": "Warum Health-Tech-Führer uns wählen",
-    "s3_text": "Wir schreiben nicht nur Code; wir bieten strategisches Engineering, das Ihre Investition schützt:",
-    "p1_title": "Compliance-First Architektur",
-    "p1_text": "Wir rüsten Compliance niemals nachträglich auf. Wir bauen modulare, rückverfolgbare Code-Fundamente ab Sprint Null und ersparen Ihnen monatelange Verzögerungen und teure Neuschreibungen.",
-    "p2_title": "Kugelsicheres Privacy Engineering",
-    "p2_text": "Wir entwerfen Systeme mit Null-Toleranz für Schwachstellen und stellen sicher, dass Ihre Verarbeitung von Gesundheitsdaten perfekt mit den deutschen gesetzlichen Kriterien übereinstimmt.",
-    "p3_title": "Klinische Datentelemetrie",
-    "p3_text": "Wir treiben die technische Bereitschaft parallel zu Ihrem klinischen Studiendesign voran und integrieren die lückenlose Ergebnisverfolgung direkt ab Projektstart.",
-    "footer_title": "QODEVS Regulatory Board",
-    "footer_subtitle": "Medizinprodukte-Softwareentwicklung, München & Berlin",
-    "hero_title": "Navigation durch den deutschen DiGA Fast-Track: Was Health-Tech-Gründer wissen müssen",
-    "hero_desc": "Der deutsche DiGA Fast-Track schafft einen direkten Weg für digitale Gesundheitsanwendungen, um die gesetzliche Erstattung für rund 73 Millionen Bürger freizuschalten. Die Zulassung hängt von der Kombination einer soliden medizinischen CE-Qualifikation mit nachweisbaren Patientennutzen und einer zuverlässigen Softwarearchitektur ab.",
-    "hero_tag": "Einblicke & Regulatorische Strategie",
-    "hero_meta": "Veröffentlicht Oktober 2026 · 4 Min Lesezeit · QODEVS Engineering Beratung",
-    "tagged": "Getaggt:",
-    "quote_text": "\"Geschwindigkeit auf dem Markt für digitale Gesundheit bedeutet nicht, Abstriche zu machen – es bedeutet, regulatorische Compliance vom ersten Tag an in Ihre Softwarearchitektur einzubauen.\"",
-    "m1_stat_num": "~73 Mio.",
-    "m1_stat_title": "Versicherte",
-    "m1_stat_desc": "Abdeckung durch die gesetzliche Krankenversicherung in ganz Deutschland",
-    "m2_stat_num": "3 Mon.",
-    "m2_stat_title": "Fast-Track-Prüfung",
-    "m2_stat_desc": "Formeller BfArM-Evaluierungszeitraum nach Einreichung des Dossiers",
-    "m3_stat_num": "Klasse I/IIa",
-    "m3_stat_title": "Medizinischer Bereich",
-    "m3_stat_desc": "Zulässige MDR-Klassifizierung nach EU-Verordnungen"
-  },
-  "services_page": {
-    "hero_title": "Medizinische Softwareentwicklung \n& DiGA Fast-Track",
-    "hero_desc": "Wir bieten durchgehende technische Entwicklung, zertifizierte QMS-Integration und Architekturberatung für Unternehmen, die europäische Medizinprodukte-Regularien navigieren.",
-    "btn1": "Strategiegespräch vereinbaren",
-    "btn2": "Frameworks erkunden",
-    "s2_title": "Kooperationsmodelle",
-    "s2_desc": "Wir strukturieren unsere Engineering-Partnerschaften exakt passend zu Ihren internen Fähigkeiten und der angestrebten MDR-Klassifizierung.",
-    "c1_badge": "Modell 01 // Architekturberatung",
-    "c1_title": "Projektfindung & Machbarkeit",
-    "c1_desc": "Ideal für Digital Health Startups mit Ziel BfArM DiGA-Listung oder MDR-Gap-Analyse unter festen Zeit- und Liefergarantien.",
-    "c1_li1": "BfArM DiGAV / BSI TR-03161 Bereitschaftsprüfung",
-    "c1_li2": "MDR Regel 11 Klassifizierung & Lückenanalyse",
-    "c1_li3": "Garantiertes auditfähiges technisches Berichtspaket",
-    "c1_footer": "Feste Dauer & Umfang",
-    "c2_badge": "Modell 02 // Komplettlösung",
-    "c2_title": "Vollständige SaMD Co-Entwicklung",
-    "c2_desc": "Schlüsselfertige Medizin-Softwareentwicklung von der initialen Systemarchitektur bis zum formalen CE-Audit und der Zusammenstellung der technischen Dokumentation für die benannte Stelle.",
-    "c2_li1": "Komplette Cloud- und Mobile-Implementierung für Klasse I & IIa",
-    "c2_li2": "Automatisierte Compliance-Engine nach IEC 62304 / ISO 14971",
-    "c2_li3": "Lieferung der technischen Dokumentation nach Anhang II/III",
-    "c2_footer": "End-to-End CE-Übergabe",
-    "c3_badge": "Modell 03 // Eingebettete Kapazität",
-    "c3_title": "Regulatory Sparring & Team Augmentation",
-    "c3_desc": "Erfahrene biomedizinische und nach IEC 62304 zertifizierte Softwarearchitekten, die direkt in Ihre bestehenden Sprint-Zyklen und Git-Workflows eingebettet werden.",
-    "c3_li1": "Biomedizinische Software-PR-Reviews und Risiko-Audits",
-    "c3_li2": "CI/CD-Traceability-Pipeline-Aufbau & GitOps-QMS",
-    "c3_li3": "Direkte Teilnahme an der Audit-Verteidigung bei benannten Stellen",
-    "c3_footer": "Flexible Sprint-Rücknahme",
-    "cta_title": "Bereit, Ihre zertifizierte medizinische Anwendung zu entwickeln?",
-    "cta_desc": "Besprechen Sie Ihren klinischen Geltungsbereich, die Zielklassifizierung und Zeitpläne direkt mit einem Technischen Direktor. Wir prüfen Ihre Zweckbestimmung und skizzieren eine umsetzbare Roadmap.",
-    "cta_btn": "Kontakt",
-    "hero_tag1": "ISO 13485 zertifiziertes QMS",
-    "hero_tag2": "IEC 62304 Lebenszyklus",
-    "hero_tag3": "MDR Klasse I & IIa konform",
-    "hero_tag4": "DiGA Fast-Track bereit",
-    "hero_tag5": "ISO 27001 & DSGVO",
-    "tbl_h1": "Normativer Standard",
-    "tbl_h2": "Anwendungsbereich",
-    "tbl_h3": "QODEVS Lieferartefakt",
-    "tbl_h4": "Prüfbehörde",
-    "tbl_row1_c2": "Qualitätsmanagement für Medizinprodukte",
-    "tbl_row1_c3": "Vollständig integrierte eQMS-Prozesse, SOPs & Arbeitsanweisungen",
-    "tbl_row2_c2": "Software-Lebenszyklus-Prozesse für Medizinprodukte",
-    "tbl_row2_c3": "Software-Architektur-Spezifikation, Testdokumentation, Unit-Rückverfolgbarkeit",
-    "tbl_row2_c4": "Benannte Stellen",
-    "tbl_row3_c2": "Anwendung des Risikomanagements auf Medizinprodukte",
-    "tbl_row3_c3": "FMEA, Gefahrenanalyse, Risikomanagementplan & Abschlussbericht",
-    "tbl_row4_c2": "Usability Engineering für Medizinprodukte",
-    "tbl_row4_c3": "Nutzungsspezifikation, Formative & Summative Usability-Protokolle",
-    "tbl_row4_c4": "Klinische Bewerter",
-    "tbl_row5_c2": "Sicherheitsanforderungen für digitale Gesundheitsanwendungen (DiGA)",
-    "tbl_row5_c3": "Kryptografischer Nachweis, Schwachstellen-Scan-Artefakte, Penetrationstestbericht",
-    "hero_main_title": "Entwicklung konformer medizinischer Software,",
-    "hero_main_title_highlight": "einfach und präzise.",
-    "hero_sub": "QODEVS entwickelt SaMD der Klassen I & IIa, DiGA-fähige Patientenplattformen und Zero-Trust-FHIR-Gesundheitsclouds, die von Tag null an auf MDR und IEC 62304 ausgerichtet sind.",
-    "hero_explore": "Fähigkeiten erkunden",
-    "btn_book": "Beratung buchen",
-    "btn_explore": "Dienstleistungen entdecken",
-    "tag_expertise": "Unsere Expertise",
-    "tag_disc": "// Spezialisierte Kerndisziplinen",
-    "title_disc": "Disziplinen im Bereich Medizinische Softwareentwicklung",
-    "desc_disc": "Strukturiert für VC-finanzierte Digital-Health-Scaleups, Krankenhaussysteme und globale IVD/MedTech-Marktführer.",
-    "d1_tag": "Disziplin 01",
-    "d1_title": "DiGA Fast-Track Entwicklung",
-    "d2_tag": "Disziplin 02",
-    "d3_tag": "Disziplin 03",
-    "d4_tag": "Disziplin 04",
-    "d5_tag": "Disziplin 05",
-    "d6_tag": "Disziplin 06"
-  },
-  "contact_page": {
-    "title": "Lassen Sie uns\nsprechen.",
-    "desc": "Verbinden Sie sich mit unseren erfahrenen medizinischen Softwarearchitekten, um Ihre Digital-Health-Initiativen zu beschleunigen. Von DiGA-Zulassungswegen und MDR-Compliance bis hin zu sicheren klinischen Cloud-Infrastrukturen liefern wir die technische Ausführung, die erforderlich ist, um Ihre regulierte Software sicher auf den Markt zu bringen.",
-    "direct_email_title": "Direkte E-Mail",
-    "direct_email_desc": "Allgemeine Anfragen, Ausschreibungen und Anfragen zur Architekturberatung.",
-    "location_title": "Engineering Hub",
-    "location_desc": "Pamukkale Teknokent, Denizli, Türkei. (ISO 13485 zertifizierte Einrichtung)",
-    "form_title": "Senden Sie eine direkte Anfrage",
-    "form_desc": "Wir beantworten technische und regulatorische Anfragen in der Regel innerhalb von 24 Stunden.",
-    "f_name": "Vollständiger Name",
-    "f_email": "Geschäftliche E-Mail",
-    "f_company": "Unternehmen / Organisation",
-    "f_interest": "Primäres Interesse",
-    "f_int_opt1": "DiGA Fast-Track Entwicklung",
-    "f_int_opt2": "MDR Klasse I/IIa Software (SaMD)",
-    "f_int_opt3": "FHIR/HL7 Interoperabilität",
-    "f_int_opt4": "ISO 13485 QMS Beratung",
-    "f_int_opt5": "Sonstiges",
-    "f_msg": "Projektdetails oder Nachricht",
-    "f_btn": "Anfrage senden",
-    "inquiry_portal": "ANFRAGE-PORTAL",
-    "send_msg_title": "Nachricht senden",
-    "send_msg_desc": "Erzählen Sie uns von Ihrem Gerät, klinischen Anwendungsfall oder regulatorischen Meilensteinen.",
-    "f_name_label": "VOLLSTÄNDIGER NAME *",
-    "f_email_label": "GESCHÄFTLICHE E-MAIL *",
-    "f_type_label": "ANFRAGETYP / FOKUS DER ZUSAMMENARBEIT",
-    "f_overview_label": "PROJEKTÜBERSICHT *",
-    "f_overview_placeholder": "Erzählen Sie uns von Ihrem klinischen Produkt, Technologie-Stack, Zertifizierungszielen oder Zeitplänen...",
-    "f_submit_btn": "Nachricht senden & Beratung anfordern",
-    "f_disclaimer": "Bilaterales gegenseitiges NDA wird bei Einreichung automatisch angewendet. Zero-Spam-Richtlinie.",
-    "faq_tag": "ANTWORTEN BEVOR SIE UNTERSCHREIBEN",
-    "faq_title": "Häufig gestellte Fragen",
-    "faq_desc": "Klare architektonische Antworten zu geistigem Eigentum, regulatorischer Compliance und technischen Zusammenarbeits-Protokollen.",
-    "faq1_q": "Wie schützen Sie unser geistiges Eigentum und klinische Vertraulichkeit?",
-    "faq1_a": "Alle Engagements beginnen mit einer unterzeichneten bilateralen Geheimhaltungsvereinbarung nach deutschem und EU-Recht. Alle Software, architektonischen Entwürfe, automatisierten Tests und Verifizierungsartefakte, die während des Projekts erstellt werden, bleiben zu 100% Ihr geistiges Eigentum, mit vollem Zugriff auf das Git-Repository vom ersten Tag an.",
-    "faq2_q": "Bieten Sie umfassende Unterstützung für die DiGA-Fast-Track-Zertifizierung?",
-    "faq3_q": "Können wir mit einem diskreten Architektur-Audit oder einer regulatorischen Beratung beginnen?",
-    "faq4_q": "Wie integriert sich Ihr Team mit unseren internen klinischen oder Data-Science-Leitern?",
-    "f_int_opt4_general": "Allgemeine Anfrage",
-    "cal_tag": "TERMINPLANUNG",
-    "cal_desc": "Bevorzugen Sie eine direkte technische Sitzung? Reservieren Sie ein 30-minütiges Einführungsgespräch mit unseren leitenden Ingenieuren.",
-    "cal_btn": "Kurzes Formular ausfüllen zur Buchung →",
-    "strict_nda": "Strikte gegenseitige NDA & DSGVO-konform."
   },
   "about_values": {
     "leadership_title": "Führung & Vision",
     "leadership_tag": "Technische Leitung & Gründer",
     "trusted_title": "Vertrauen von innovativen Health-Tech-Unternehmen",
-    "v1_title": "Wert 01",
-    "v1_name": "Zuverlässigkeit",
-    "v1_desc": "Zuverlässigkeit ist einer unserer Kernwerte. Wir halten unsere Versprechen und liefern immer pünktlich und in höchster Qualität. Sie können sich auf uns verlassen – von der ersten Beratung bis zur finalen Umsetzung.",
-    "v2_title": "Wert 02",
-    "v2_name": "Expertise",
-    "v2_desc": "Mit jahrelanger Erfahrung und fundiertem Fachwissen setzen wir Ihre digitalen Projekte erfolgreich um. Wir stellen uns komplexen Herausforderungen und liefern messbare, qualitativ hochwertige Ergebnisse, die Ihnen echten Mehrwert bieten.",
-    "v3_title": "Wert 03",
-    "v3_name": "Nachhaltigkeit",
-    "v3_desc": "Nachhaltigkeit spielt für uns eine Schlüsselrolle. Wir entwickeln Lösungen, die nicht nur heute Bestand haben, sondern auch in Zukunft relevant bleiben. Wir setzen auf effiziente Ressourcennutzung und langfristige Wertschöpfung.",
-    "v4_title": "Wert 04",
-    "v4_name": "Kundenzentrierung",
-    "v4_desc": "Der Erfolg unserer Kunden steht für uns immer im Mittelpunkt. Wir hören aufmerksam zu, analysieren Ihre Bedürfnisse und entwickeln maßgeschneiderte Lösungen, die perfekt auf Ihr Unternehmen abgestimmt sind. Unser Ansatz basiert auf Vertrauen, Transparenz und einer langfristigen Partnerschaft.",
-    "v5_title": "Wert 05",
-    "v5_name": "Transparenz",
-    "v5_desc": "Wir setzen auf klare Kommunikation und transparente Prozesse, damit Sie immer über den Status Ihres Projekts informiert sind. Sie behalten die volle Kontrolle und werden kontinuierlich über den Fortschritt informiert, was eine effiziente und vertrauensvolle Zusammenarbeit fördert.",
-    "v6_title": "Wert 06",
-    "v6_name": "Geografischer Vorteil",
-    "v6_desc": "Von unserem Engineering-Hub in der Türkei aus können wir erstklassige medizinische Software zu stark optimierten Konditionen liefern. Sie profitieren von einer äußerst wettbewerbsfähigen Entwicklung nach europäischen Standards, ohne Kompromisse bei Qualität, Sicherheit oder Compliance einzugehen.",
     "leadership_main_title": "Den höchsten Standards der digitalen Transformation verpflichtet.",
-    "leadership_quote": "\"Mit meiner langjährigen Erfahrung und klaren Vision führe ich QODEVS in die Zukunft der digitalen Transformation. Durch meine Leidenschaft für innovative Lösungen und ein unerschütterliches Engagement für Qualität stelle ich sicher, dass jedes Projekt den höchsten Standards entspricht und die Bedürfnisse unserer Kunden immer an erster Stelle stehen. Ich verlasse mich auf qualitätsoptimierte Prozesse, um hervorragende Ergebnisse zu garantieren.\"",
+    "leadership_quote": "„Mit meiner langjährigen Erfahrung und klaren Vision führe ich QODEVS in die Zukunft der digitalen Transformation. Durch meine Leidenschaft für innovative Lösungen und ein unerschütterliches Engagement für Qualität stelle ich sicher, dass jedes Projekt den höchsten Standards entspricht und die Bedürfnisse unserer Kunden immer an erster Stelle stehen. Ich verlasse mich auf qualitätsoptimierte Prozesse, um hervorragende Ergebnisse zu garantieren.“",
     "core_values_tag": "Unsere Kernwerte",
     "core_values_title": "Warum Sie mit uns arbeiten sollten",
-    "core_values_desc": "Prinzipien, die unsere Ingenieursdisziplin und Kundenpartnerschaften antreiben."
+    "core_values_desc": "Prinzipien, die unsere Ingenieursdisziplin und Kundenpartnerschaften antreiben.",
+    "values": [
+      {
+        "title": "Wert 01",
+        "name": "Zuverlässigkeit",
+        "desc": "Zuverlässigkeit ist einer unserer Kernwerte. Wir halten unsere Versprechen und liefern immer pünktlich und in höchster Qualität. Sie können sich auf uns verlassen – von der ersten Beratung bis zur finalen Umsetzung."
+      },
+      {
+        "title": "Wert 02",
+        "name": "Expertise",
+        "desc": "Mit jahrelanger Erfahrung und fundiertem Fachwissen setzen wir Ihre digitalen Projekte erfolgreich um. Wir stellen uns komplexen Herausforderungen und liefern messbare, qualitativ hochwertige Ergebnisse, die Ihnen echten Mehrwert bieten."
+      },
+      {
+        "title": "Wert 03",
+        "name": "Nachhaltigkeit",
+        "desc": "Nachhaltigkeit spielt für uns eine Schlüsselrolle. Wir entwickeln Lösungen, die nicht nur heute Bestand haben, sondern auch in Zukunft relevant bleiben. Wir setzen auf effiziente Ressourcennutzung und langfristige Wertschöpfung."
+      },
+      {
+        "title": "Wert 04",
+        "name": "Kundenzentrierung",
+        "desc": "Der Erfolg unserer Kunden steht für uns immer im Mittelpunkt. Wir hören aufmerksam zu, analysieren Ihre Bedürfnisse und entwickeln maßgeschneiderte Lösungen, die perfekt auf Ihr Unternehmen abgestimmt sind. Unser Ansatz basiert auf Vertrauen, Transparenz und einer langfristigen Partnerschaft."
+      },
+      {
+        "title": "Wert 05",
+        "name": "Transparenz",
+        "desc": "Wir setzen auf klare Kommunikation und transparente Prozesse, damit Sie immer über den Status Ihres Projekts informiert sind. Sie behalten die volle Kontrolle und werden kontinuierlich über den Fortschritt informiert, was eine effiziente und vertrauensvolle Zusammenarbeit fördert."
+      },
+      {
+        "title": "Wert 06",
+        "name": "Geografischer Vorteil",
+        "desc": "Von unserem Engineering-Hub in der Türkei aus liefern wir erstklassige medizinische Software zu stark optimierten Konditionen. Sie profitieren von wettbewerbsfähiger Entwicklung nach europäischen Standards, ohne Kompromisse bei Qualität, Sicherheit oder Compliance."
+      }
+    ]
+  },
+  "diga_page": {
+    "hero_tag": "Einblicke & Regulatorische Strategie",
+    "hero_meta": "Veröffentlicht im Dezember 2026 · 4 Min. Lesezeit · QODEVS Engineering-Beratung",
+    "hero_title": "Der deutsche DiGA Fast-Track: Was Health-Tech-Gründer wissen müssen",
+    "hero_desc": "Der deutsche DiGA Fast-Track schafft einen direkten Weg für digitale Gesundheitsanwendungen in die gesetzliche Erstattung für rund 73 Millionen Versicherte. Die Zulassung hängt von einer soliden medizinischen CE-Qualifikation, nachweisbarem Patientennutzen, einem BSI TR-03161-Sicherheitszertifikat und einer zuverlässigen Softwarearchitektur ab.",
+    "s1_title": "Beschleunigen Sie Ihren DiGA Fast-Track Erfolg",
+    "s1_text": "Die Navigation durch das deutsche DiGA-Framework (Digitale Gesundheitsanwendung) erfordert mehr als klinisches Wissen; sie verlangt rigorose Softwarearchitektur. Bei QODEVS entwickeln wir Ihre digitalen Therapeutika so, dass sie vom ersten Tag an den Anforderungen von BfArM und BSI entsprechen und einen nahtlosen Übergang in die Erstattung durch die gesetzlichen Krankenkassen ermöglichen.",
+    "stats": [
+      {
+        "num": "~73 Mio.",
+        "title": "Versicherte",
+        "desc": "Abdeckung durch die gesetzliche Krankenversicherung in ganz Deutschland"
+      },
+      {
+        "num": "3 Mon.",
+        "title": "Fast-Track-Prüfung",
+        "desc": "Formeller BfArM-Bewertungszeitraum nach Einreichung des Antrags"
+      },
+      {
+        "num": "Klasse I/IIa",
+        "title": "Medizinischer Bereich",
+        "desc": "Zulässige MDR-Klassifizierung nach EU-Verordnungen"
+      }
+    ],
+    "s2_title": "Wie QODEVS Ihre Zulassung sichert",
+    "s2_text": "Wir beseitigen technische Reibungsverluste und führen Sie präzise durch jede organisatorische Hürde:",
+    "milestones": [
+      {
+        "title": "CE-Kennzeichnung als Medizinprodukt",
+        "text": "Wir unterstützen den kompletten ISO 13485-Lebenszyklus und die technische Dokumentation und entwickeln Ihre Software für die Konformität der Klasse I oder IIa.",
+        "tag": "MDR-Zugang"
+      },
+      {
+        "title": "BSI TR-03161-Zertifikat",
+        "text": "Wir setzen die Sicherheitsanforderungen aller drei Teile der TR-03161 um und bereiten die Nachweise für Ihre BSI-anerkannte Prüfstelle vor, damit der Datensicherheitsnachweis Ihre Listung nie blockiert.",
+        "tag": "BSI-Sicherheit"
+      },
+      {
+        "title": "Integration klinischer Studien",
+        "text": "Wir integrieren robuste Datentelemetrie in Ihre Anwendung, damit Sie positive Versorgungseffekte nachweisen und Ihre dauerhafte Listung sichern können.",
+        "tag": "Erstattung"
+      }
+    ],
+    "quote_text": "„Geschwindigkeit im Digital-Health-Markt bedeutet nicht, Abstriche zu machen. Es bedeutet, regulatorische Compliance vom ersten Tag an in die Softwarearchitektur einzubauen.“",
+    "quote_tag": "QODEVS Kernprinzip der Entwicklung",
+    "s3_title": "Warum Health-Tech-Führer uns wählen",
+    "s3_text": "Wir schreiben nicht nur Code; wir bieten strategisches Engineering, das Ihre Investition schützt:",
+    "pillars": [
+      {
+        "title": "Compliance-First-Architektur",
+        "text": "Wir rüsten Compliance niemals nachträglich auf. Wir bauen modulare, rückverfolgbare Code-Fundamente ab Sprint null und ersparen Ihnen monatelange Verzögerungen und teure Neuentwicklungen."
+      },
+      {
+        "title": "Security by Design",
+        "text": "Wir verknüpfen jede Anforderung der BSI TR-03161 mit Architektur, Code und Tests, damit Ihre Verarbeitung von Gesundheitsdaten in der Sicherheitsprüfung besteht."
+      },
+      {
+        "title": "Klinische Datentelemetrie",
+        "text": "Wir treiben die technische Bereitschaft parallel zu Ihrem klinischen Studiendesign voran und integrieren die Ergebnismessung direkt ab Projektstart."
+      }
+    ],
+    "tr_callout_tag": "Pflicht für jede DiGA",
+    "tr_callout_title": "Ist Ihre App bereit für das BSI TR-03161-Zertifikat?",
+    "tr_callout_text": "Ohne ein BSI-Zertifikat auf Basis der TR-03161 kann eine DiGA die Datensicherheit nicht nachweisen. Lesen Sie unseren Leitfaden zu den drei Teilen, den Prüfzielen und dem Zertifizierungsverfahren.",
+    "tr_callout_btn": "TR-03161-Leitfaden lesen",
+    "footer_title": "QODEVS Regulatory Board",
+    "footer_subtitle": "Medizinprodukte-Softwareentwicklung · Denizli, Türkei",
+    "tagged": "Schlagwörter:"
+  },
+  "services_page": {
+    "hero_main_title": "Konforme Medizinsoftware entwickeln,",
+    "hero_main_title_highlight": "einfach und präzise.",
+    "hero_sub": "QODEVS entwickelt BSI TR-03161-konforme Gesundheits-Apps, SaMD der Klassen I & IIa und Zero-Trust-FHIR-Gesundheitsclouds, die von Tag null an auf MDR und IEC 62304 ausgerichtet sind.",
+    "btn_book": "Beratung buchen",
+    "btn_explore": "Leistungen entdecken",
+    "hero_tags": [
+      "BSI TR-03161 Teile 1–3",
+      "ISO 13485 zertifiziertes QMS",
+      "IEC 62304 Lebenszyklus",
+      "MDR Klasse I & IIa",
+      "DiGA Fast-Track bereit",
+      "ISO 27001 & DSGVO"
+    ],
+    "tag_expertise": "Unsere Expertise",
+    "tag_disc": "// Spezialisierte Kerndisziplinen",
+    "title_disc": "Disziplinen der medizinischen Softwareentwicklung",
+    "desc_disc": "Strukturiert für VC-finanzierte Digital-Health-Scaleups, Krankenhaussysteme und globale MedTech-Marktführer.",
+    "disciplines": [
+      {
+        "tag": "Disziplin 01",
+        "title": "BSI TR-03161 Security Engineering",
+        "desc": "Gap-Analyse und Umsetzung für mobile Anwendungen (Teil 1), Web (Teil 2) und Backend (Teil 3). Rückverfolgbarkeit von der Anforderung bis zum Code und ein Nachweispaket für Ihre BSI-anerkannte Prüfstelle.",
+        "chips": [
+          "TR-03161 Teile 1–3",
+          "BSI-Zertifikat",
+          "Pentest-bereit"
+        ],
+        "featured": true
+      },
+      {
+        "tag": "Disziplin 02",
+        "title": "DiGA Fast-Track Entwicklung",
+        "desc": "Schlüsselfertige Entwicklung für die BfArM-Listung und Erstattung in Deutschland. Wir integrieren Datenschutz, sichere Serverumgebungen und die Messung des Versorgungseffekts.",
+        "chips": [
+          "BfArM Fast Track",
+          "DiGA / DiPA",
+          "DSGVO Art. 9"
+        ]
+      },
+      {
+        "tag": "Disziplin 03",
+        "title": "SaMD-Architektur (MDR Klasse I & IIa)",
+        "desc": "Software als Medizinprodukt, entwickelt in IEC 62304-Lebenszyklen der Klassen B & C. Modulare Backends, deterministische Algorithmentests und ausfallsichere Fallbacks.",
+        "chips": [
+          "EU MDR 2017/745",
+          "IEC 62304",
+          "ISO 14971 Risiko"
+        ]
+      },
+      {
+        "tag": "Disziplin 04",
+        "title": "HL7 FHIR & openEHR Interoperabilität",
+        "desc": "Bidirektionale Synchronisation mit Krankenhausinformationssystemen (KIS). SMART on FHIR, Telematikinfrastruktur (TI / gematik) und standardisierte Archetypen.",
+        "chips": [
+          "HL7 FHIR R4",
+          "SMART on FHIR",
+          "IHE-Profile"
+        ]
+      },
+      {
+        "tag": "Disziplin 05",
+        "title": "ISO 13485 QMS in der Pipeline",
+        "desc": "Automatisierte GitOps-Pipelines, die mit jedem Build, Commit und Verifikationslauf auditfähige Design History Files (DHF) und Device Master Records (DMR) erzeugen.",
+        "chips": [
+          "Automatisierte DHF",
+          "CI/CD-Validierung",
+          "Rückverfolgbarkeitsmatrix"
+        ]
+      },
+      {
+        "tag": "Disziplin 06",
+        "title": "Medizinische Usability (IEC 62366-1)",
+        "desc": "Human-Factors-Engineering zur Vermeidung von Anwendungsfehlern. Formative und summative Usability-Tests mit Klinikern und Patientengruppen.",
+        "chips": [
+          "IEC 62366-1",
+          "Summative Tests",
+          "UI-Sicherheitsmatrix"
+        ]
+      }
+    ],
+    "matrix_tag": "Regulatorische Abdeckung",
+    "matrix_title": "Matrix der Standards & regulatorischen Compliance",
+    "matrix_revised": "Zuletzt überarbeitet: Dezember 2026",
+    "tbl_h1": "Normativer Standard",
+    "tbl_h2": "Anwendungsbereich",
+    "tbl_h3": "QODEVS Lieferartefakt",
+    "tbl_h4": "Prüfinstanz",
+    "matrix_rows": [
+      {
+        "std": "BSI TR-03161 (Teile 1–3)",
+        "scope": "Sicherheitsanforderungen an Anwendungen im Gesundheitswesen: mobil, Web und Backend",
+        "deliverable": "Gap-Analyse, Anforderungs-Rückverfolgbarkeit, Herstellererklärungen, Pentest-Bereitschaft",
+        "authority": "BSI / Prüfstelle",
+        "featured": true
+      },
+      {
+        "std": "ISO 13485:2016",
+        "scope": "Qualitätsmanagement für Medizinprodukte",
+        "deliverable": "Integrierte eQMS-Prozesse, SOPs & Arbeitsanweisungen",
+        "authority": "Benannte Stellen"
+      },
+      {
+        "std": "IEC 62304:2006 + A1:2015",
+        "scope": "Software-Lebenszyklus-Prozesse für Medizinprodukte",
+        "deliverable": "Software-Architektur-Spezifikation, Testdokumentation, Unit-Rückverfolgbarkeit",
+        "authority": "Benannte Stellen"
+      },
+      {
+        "std": "ISO 14971:2019",
+        "scope": "Anwendung des Risikomanagements auf Medizinprodukte",
+        "deliverable": "FMEA, Gefährdungsanalyse, Risikomanagementplan & Abschlussbericht",
+        "authority": "Benannte Stellen"
+      },
+      {
+        "std": "IEC 62366-1:2015",
+        "scope": "Usability Engineering für Medizinprodukte",
+        "deliverable": "Nutzungsspezifikation, formative & summative Usability-Protokolle",
+        "authority": "Klinische Bewerter"
+      }
+    ],
+    "process_tag": "Klarer Prozess",
+    "process_title": "Vom ersten Konzept zum geprüften Release.",
+    "process_desc": "Ein linearer Engineering-Ansatz, der die Entwicklungsgeschwindigkeit hält und gleichzeitig vollständige, auditfeste technische und sicherheitsbezogene Dokumentation erzeugt.",
+    "steps": [
+      {
+        "title": "Architektur & Klassifizierung",
+        "desc": "Wir definieren die Zweckbestimmung, bestimmen die MDR-Sicherheitsklasse und die anwendbaren TR-03161-Teile und legen die technische Basis fest, bevor der erste Sprint beginnt."
+      },
+      {
+        "title": "Sichere agile Entwicklung",
+        "desc": "Schnelle Feature-Entwicklung mit automatisierten Verifikationsschritten, statischen Sicherheitsscans, Rückverfolgbarkeit der TR-03161-Anforderungen und kontinuierlicher Risikominimierung nach ISO 14971."
+      },
+      {
+        "title": "Auditfähige Auslieferung",
+        "desc": "Sie erhalten produktionsreife Software sowie technische Dokumentation und ein TR-03161-Nachweispaket, bereit für Ihre benannte Stelle, Ihre BSI-Prüfstelle und das BfArM."
+      }
+    ],
+    "models_tag": "Kooperationsrahmen",
+    "models_kicker": "// So arbeiten wir zusammen",
+    "models_title": "Flexible Kooperationsmodelle",
+    "models_desc": "Ob Sie sich auf eine anstehende BSI-Prüfung vorbereiten oder eine komplette zertifizierte Medizinanwendung neu entwickeln.",
+    "models": [
+      {
+        "badge": "Modell 01 // Audit-Fokus",
+        "title": "TR-03161-Gap-Analyse & Fast-Track-Bereitschaft",
+        "desc": "Ideal für Digital-Health-Teams mit Ziel BSI-Zertifikat, BfArM-DiGA-Listung oder MDR-Gap-Analyse, mit festem Zeitrahmen und festen Ergebnissen.",
+        "items": [
+          "Bereitschaftsprüfung BSI TR-03161 Teile 1–3",
+          "MDR Regel 11 Klassifizierung & Gap-Analyse",
+          "Auditfähige Roadmap zur Behebung"
+        ],
+        "footer": "Feste Dauer & Umfang"
+      },
+      {
+        "badge": "Modell 02 // Komplettlösung",
+        "title": "Vollständige SaMD-Co-Entwicklung",
+        "desc": "Schlüsselfertige Medizinsoftware-Entwicklung von der Systemarchitektur bis zum CE-Audit, der BSI-Sicherheitsprüfung und der technischen Dokumentation für die benannte Stelle.",
+        "items": [
+          "Komplette Cloud- und Mobile-Implementierung für Klasse I & IIa",
+          "Rückverfolgbarkeit nach IEC 62304 / ISO 14971 / TR-03161",
+          "Technische Dokumentation nach Anhang II/III"
+        ],
+        "footer": "End-to-End-Übergabe"
+      },
+      {
+        "badge": "Modell 03 // Eingebettete Kapazität",
+        "title": "Regulatory Sparring & Team Augmentation",
+        "desc": "Erfahrene Medizinsoftware- und Security-Engineers, direkt eingebettet in Ihre bestehenden Sprint-Zyklen und Git-Workflows.",
+        "items": [
+          "Sicherheitsfokussierte PR-Reviews und Risiko-Audits",
+          "Aufbau von CI/CD-Rückverfolgbarkeit & GitOps-QMS",
+          "Unterstützung bei Audits von Prüfstelle und benannter Stelle"
+        ],
+        "footer": "Flexible Sprint-Kapazität"
+      }
+    ],
+    "cta_title": "Bereit, Ihre zertifizierte Medizinanwendung zu entwickeln?",
+    "cta_desc": "Besprechen Sie Ihren klinischen Geltungsbereich, die Zielklassifizierung, den TR-03161-Umfang und Ihre Zeitpläne direkt mit einem technischen Leiter. Wir prüfen Ihre Zweckbestimmung und skizzieren eine umsetzbare Roadmap.",
+    "cta_btn": "Kontakt"
+  },
+  "contact_page": {
+    "title": "Lassen Sie uns\nsprechen.",
+    "desc": "Sprechen Sie mit unseren erfahrenen Medizinsoftware-Engineers, um Ihre Digital-Health-Initiativen zu beschleunigen. Von der BSI TR-03161-Bereitschaft und DiGA-Zulassungswegen bis zu MDR-Compliance und sicherer klinischer Cloud-Infrastruktur liefern wir die technische Umsetzung, die Ihre regulierte Software braucht.",
+    "email_label": "Direkte Engineering-E-Mail",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "copy_title": "In die Zwischenablage kopieren",
+    "location_title": "Engineering Hub",
+    "location_value": "Denizli, Türkei",
+    "cal_tag": "Terminplanung",
+    "cal_desc": "Bevorzugen Sie eine direkte technische Sitzung? Reservieren Sie ein 30-minütiges Einführungsgespräch mit unseren leitenden Ingenieuren.",
+    "cal_btn": "Kurzes Formular ausfüllen zur Buchung →",
+    "strict_nda": "Strikte gegenseitige NDA & DSGVO-konform.",
+    "inquiry_portal": "Anfrage-Portal",
+    "send_msg_title": "Nachricht senden",
+    "send_msg_desc": "Erzählen Sie uns von Ihrem Produkt, Ihrem klinischen Anwendungsfall oder Ihren regulatorischen und sicherheitsbezogenen Meilensteinen.",
+    "f_name_label": "Vollständiger Name",
+    "f_name_placeholder": "Dr. Elena Fischer",
+    "f_email_label": "Geschäftliche E-Mail",
+    "f_email_placeholder": "elena@therapeutics.de",
+    "f_type_label": "Anfragetyp / Fokus der Zusammenarbeit",
+    "f_types": [
+      {
+        "value": "tr03161",
+        "label": "BSI TR-03161"
+      },
+      {
+        "value": "diga",
+        "label": "DiGA Fast-Track"
+      },
+      {
+        "value": "samd",
+        "label": "SaMD / MDR"
+      },
+      {
+        "value": "general",
+        "label": "Allgemeine Anfrage"
+      }
+    ],
+    "f_overview_label": "Projektübersicht",
+    "f_overview_placeholder": "Erzählen Sie uns von Ihrem klinischen Produkt, Technologie-Stack, Zertifizierungszielen oder Zeitplänen...",
+    "f_submit_btn": "Nachricht senden & Beratung anfordern",
+    "f_disclaimer": "Bilaterales gegenseitiges NDA wird bei Einreichung automatisch angewendet. Zero-Spam-Richtlinie.",
+    "f_sending": "Wird gesendet…",
+    "f_success_title": "Nachricht erhalten.",
+    "f_success_desc": "Vielen Dank. Ein Senior Engineer antwortet Ihnen innerhalb eines Werktags an Ihre geschäftliche E-Mail-Adresse.",
+    "f_send_another": "Weitere Nachricht senden",
+    "f_error": "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt an info@qodevs.com.",
+    "faq_tag": "Antworten, bevor Sie unterschreiben",
+    "faq_title": "Häufig gestellte Fragen",
+    "faq_desc": "Klare Antworten zu BSI-Zertifizierung, geistigem Eigentum, regulatorischer Compliance und technischer Zusammenarbeit.",
+    "faqs": [
+      {
+        "icon": "verified_user",
+        "link": "/blog/bsi-tr-03161",
+        "q": "Können Sie uns beim BSI TR-03161-Zertifikat unterstützen?",
+        "a": "Ja. Wir prüfen, welche Teile der TR-03161 für Ihr Produkt gelten (mobile App, Web-Anwendung, Backend), schließen die Lücken in Architektur und Code und bereiten die Dokumentation und Herstellererklärungen vor, die Ihre BSI-anerkannte Prüfstelle benötigt. Die Prüfung selbst führt eine unabhängige Prüfstelle durch, das Zertifikat stellt das BSI aus; wir sorgen dafür, dass Ihr Produkt für beides bereit ist."
+      },
+      {
+        "icon": "shield",
+        "q": "Wie schützen Sie unser geistiges Eigentum und die klinische Vertraulichkeit?",
+        "a": "Jede Zusammenarbeit beginnt mit einer unterzeichneten bilateralen Geheimhaltungsvereinbarung. Alle im Projekt erstellte Software, Architekturentwürfe, automatisierten Tests und Verifikationsartefakte bleiben zu 100 % Ihr geistiges Eigentum, mit vollem Zugriff auf das Git-Repository ab dem ersten Tag."
+      },
+      {
+        "icon": "verified",
+        "q": "Bieten Sie durchgängige Unterstützung im DiGA-Fast-Track?",
+        "a": "Ja. Wir entwerfen und entwickeln Ihre Anwendung nach IEC 62304 (Software-Lebenszyklus-Prozesse für Medizinprodukte), setzen die Sicherheitsanforderungen der BSI TR-03161 und die Datenschutzkriterien des BfArM um, unterstützen bei der technischen Dokumentation nach ISO 13485 und arbeiten direkt mit Ihren klinischen Prüfärzten und Ihrer benannten Stelle zusammen."
+      },
+      {
+        "icon": "assignment_turned_in",
+        "q": "Können wir mit einem einzelnen Architektur-Audit oder einer regulatorischen Beratung beginnen?",
+        "a": "Selbstverständlich. Viele Kunden starten mit einem 2- bis 3-wöchigen technischen, sicherheitsbezogenen und regulatorischen Gap-Audit. Wir bewerten Ihre bestehende Codebasis gegen die TR-03161, prüfen Ihre FHIR/HL7-Pipelines und Ihre Cloud-Sicherheit und liefern eine umsetzbare Roadmap, bevor größere Entwicklungsphasen beginnen."
+      },
+      {
+        "icon": "groups",
+        "q": "Wie arbeitet Ihr Team mit unseren internen klinischen oder Data-Science-Verantwortlichen zusammen?",
+        "a": "Wir arbeiten in 2-Wochen-Sprints mit transparentem Jira/Linear-Tracking, gemeinsamen Stand-ups und direkten Slack/Teams-Kanälen. Unsere Engineers arbeiten regelmäßig eng mit internen Data Scientists und medizinischen Beratern zusammen, um klinische Algorithmen in zertifizierbare Produktionssoftware zu überführen."
+      }
+    ]
+  },
+  "blog": {
+    "tag": "Insights",
+    "title": "Einblicke in Regulatorik & Security Engineering",
+    "desc": "Praxisnahe Orientierung für Digital-Health-Teams zu BSI TR-03161, DiGA, DiPA und MDR, geschrieben von den Engineers, die zertifizierbare Gesundheitssoftware bauen.",
+    "featured": "Empfohlen",
+    "read_more": "Artikel lesen",
+    "posts": [
+      {
+        "href": "/blog/bsi-tr-03161",
+        "tag": "BSI TR-03161 · Sicherheit",
+        "title": "BSI TR-03161 erklärt: Das Sicherheitszertifikat, das jede DiGA und DiPA braucht",
+        "excerpt": "Was die drei Teile der TR-03161 von mobilen Apps, Web-Anwendungen und Backends verlangen, wie die BSI-Zertifizierung abläuft und wie Sie Ihre App darauf ausrichten.",
+        "meta": "3. Dezember 2026 · 9 Min. Lesezeit"
+      },
+      {
+        "href": "/diga-fast-track",
+        "tag": "DiGA · Regulatorische Strategie",
+        "title": "Der deutsche DiGA Fast-Track: Was Health-Tech-Gründer wissen müssen",
+        "excerpt": "Wie der DiGA Fast-Track die gesetzliche Erstattung eröffnet und was technisch für die Listung nötig ist.",
+        "meta": "Dezember 2026 · 4 Min. Lesezeit"
+      }
+    ]
+  },
+  "tr_article": {
+    "tag": "BSI TR-03161 · Security Engineering",
+    "meta": "Veröffentlicht am 3. Dezember 2026 · 9 Min. Lesezeit · QODEVS Engineering-Beratung",
+    "title": "BSI TR-03161 erklärt: Das Sicherheitszertifikat, das jede DiGA und DiPA braucht",
+    "standfirst": "Die BSI TR-03161 ist die Technische Richtlinie „Anforderungen an Anwendungen im Gesundheitswesen“ des Bundesamts für Sicherheit in der Informationstechnik. Seit dem 1. Januar 2025 müssen Hersteller digitaler Gesundheits- und Pflegeanwendungen (DiGA und DiPA) mit einem BSI-Zertifikat nachweisen, dass ihr Produkt diese Anforderungen an die Datensicherheit erfüllt. Hier erfahren Sie, was die Richtlinie abdeckt, wie die Zertifizierung abläuft und wie Sie Ihr Produkt so entwickeln, dass es im ersten Anlauf besteht.",
+    "facts": [
+      {
+        "num": "3",
+        "label": "Teile",
+        "desc": "Mobil, Web, Backend"
+      },
+      {
+        "num": "01/2025",
+        "label": "Zertifikat Pflicht",
+        "desc": "Für DiGA & DiPA"
+      },
+      {
+        "num": "2",
+        "label": "Prüftiefen",
+        "desc": "CHECK und EXAMINE"
+      },
+      {
+        "num": "5 J.",
+        "label": "Gültigkeit",
+        "desc": "Je zertifizierter Version"
+      }
+    ],
+    "toc_title": "In diesem Artikel",
+    "blocks": [
+      {
+        "type": "h2",
+        "id": "what",
+        "text": "Was ist die BSI TR-03161?"
+      },
+      {
+        "type": "p",
+        "text": "Die TR-03161 ist eine Technische Richtlinie des Bundesamts für Sicherheit in der Informationstechnik (BSI). Sie definiert Mindestanforderungen an die Sicherheit von Anwendungen im Gesundheitswesen, mit besonderem Fokus auf digitale Gesundheitsanwendungen nach § 33a SGB V (DiGA) und digitale Pflegeanwendungen nach § 40a SGB XI (DiPA). Darüber hinaus versteht das BSI sie als Leitfaden für alle Anwendungen, die sensible Daten verarbeiten oder speichern."
+      },
+      {
+        "type": "p",
+        "text": "Die Richtlinie geht von einer Sicherheitsproblemdefinition aus: Annahmen über die Einsatzumgebung, konkrete Bedrohungen, organisatorische Sicherheitsrichtlinien und akzeptable Restrisiken. Daraus leitet sie Prüfaspekte und schließlich einzelne Prüfcharakteristiken ab. Jede Anforderung trägt eine feste Kennung wie O.Auth_1 (Authentisierung), O.Cryp_8 (TLS-Konfiguration) oder O.Ntwk_2 (sichere Netzwerkkommunikation). So lässt sich jede Anforderung bis in Architektur, Code und Tests nachverfolgen."
+      },
+      {
+        "type": "h2",
+        "id": "parts",
+        "text": "Die drei Teile und welche für Sie gelten"
+      },
+      {
+        "type": "p",
+        "text": "Die TR-03161 ist in drei Teile gegliedert. Welche davon gelten, hängt von Ihrer Produktarchitektur ab; eine vollständige Sicherheitsaussage erfordert die Prüfung aller Komponenten, die die Gesamtsicherheit beeinflussen können."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Teil",
+          "Geltungsbereich",
+          "Relevant, wenn …"
+        ],
+        "rows": [
+          [
+            "Teil 1: Mobile Anwendungen (v3.0)",
+            "Native und hybride Apps auf Smartphones und Tablets",
+            "Ihre DiGA oder DiPA als iOS- oder Android-App ausgeliefert wird"
+          ],
+          [
+            "Teil 2: Web-Anwendungen (v2.0)",
+            "Browserbasierte Frontends",
+            "Sie eine Web-Version oder sicherheitsrelevante Web-Funktionen anbieten, etwa ein Admin-Portal oder eine Passwort-Zurücksetzung"
+          ],
+          [
+            "Teil 3: Hintergrundsysteme (v2.0)",
+            "Selbst betriebene, extern gehostete und Cloud-Backends",
+            "Ihre App mit einem Server verbunden ist, der Gesundheitsdaten speichert oder verarbeitet"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tag": "In der Praxis",
+        "text": "Die meisten DiGA bestehen aus einer mobilen App und einem Backend, daher sind Teil 1 und Teil 3 fast immer relevant. Sobald es ein Web-Login, ein Dashboard für Behandelnde oder eine Seite zur Passwort-Zurücksetzung gibt, kommt Teil 2 hinzu."
+      },
+      {
+        "type": "h2",
+        "id": "objectives",
+        "text": "Die Prüfziele"
+      },
+      {
+        "type": "p",
+        "text": "Teil 1 und Teil 2 gliedern ihre Anforderungen in elf Prüfziele; Teil 3 passt sie an den Backend-Betrieb an, einschließlich organisatorischer Sicherheit. Zusammen decken sie den gesamten Lebenszyklus einer Gesundheitsanwendung ab:"
+      },
+      {
+        "type": "objectives",
+        "items": [
+          {
+            "id": "01",
+            "title": "Zweckbindung",
+            "desc": "Welche Daten zu welchem Zweck verarbeitet werden und wie Einwilligungen eingeholt und widerrufen werden können."
+          },
+          {
+            "id": "02",
+            "title": "Architektur",
+            "desc": "Security by Design, Trennung von Komponenten und eine dokumentierte, sichere Architektur."
+          },
+          {
+            "id": "03",
+            "title": "Quellcode",
+            "desc": "Sichere Programmierung, Eingabevalidierung und keine Protokollierung sensibler Daten."
+          },
+          {
+            "id": "04",
+            "title": "Drittanbieter-Software",
+            "desc": "Kontrolle über Bibliotheken, SDKs, deren Schwachstellen und Datenflüsse."
+          },
+          {
+            "id": "05",
+            "title": "Kryptografie",
+            "desc": "Algorithmen nach Stand der Technik, Schlüsselmanagement und TLS-Konfiguration gemäß BSI TR-02102."
+          },
+          {
+            "id": "06",
+            "title": "Authentisierung",
+            "desc": "Geeignete Authentisierungsfaktoren, Sitzungsverwaltung und sichere Kontowiederherstellung."
+          },
+          {
+            "id": "07",
+            "title": "Datensicherheit",
+            "desc": "Schutz gespeicherter Gesundheitsdaten, Datensparsamkeit und sicheres Löschen."
+          },
+          {
+            "id": "08",
+            "title": "Kostenpflichtige Ressourcen",
+            "desc": "Sicherer Umgang mit In-App-Käufen und anderen kostenpflichtigen Funktionen."
+          },
+          {
+            "id": "09",
+            "title": "Netzwerkkommunikation",
+            "desc": "Verschlüsselte, authentisierte Kommunikation zwischen App, Web und Backend."
+          },
+          {
+            "id": "10",
+            "title": "Plattformspezifische Interaktionen",
+            "desc": "Sichere Nutzung von Betriebssystemfunktionen wie Berechtigungen, Zwischenablage, Screenshots und App-übergreifender Kommunikation."
+          },
+          {
+            "id": "11",
+            "title": "Resilienz",
+            "desc": "Robustheit gegen Manipulation, zum Beispiel auf kompromittierten Geräten."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "audit",
+        "text": "So läuft die Prüfung: CHECK vs. EXAMINE"
+      },
+      {
+        "type": "p",
+        "text": "Jeder Prüfcharakteristik ist eine Prüftiefe zugeordnet. Bei CHECK bewertet die Prüfstelle die vom Hersteller beschriebenen Maßnahmen auf Plausibilität und Wirksamkeit nach dem aktuellen Stand der Technik. Bei EXAMINE geht sie weiter und prüft unabhängig, in der Regel durch Quellcodeanalyse der relevanten Teile und Penetrationstests. In beiden Fällen unterstützen Hersteller die Prüfung mit Herstellererklärungen, die auf die konkrete Umsetzung verweisen."
+      },
+      {
+        "type": "p",
+        "text": "Wie stark die Maßnahmen sein müssen, hängt außerdem von der Kritikalität der Daten ab. Bei sehr hoher Kritikalität müssen die Maßnahmen die identifizierten Risikoszenarien ohne Restrisiko ausschließen; bei hoher Kritikalität müssen verbleibende Angriffspfade bewertet und dokumentiert werden. Gesundheitsdaten haben in der Regel einen hohen bis sehr hohen Schutzbedarf, und die Bewertung stützt sich auf ein dokumentiertes Risikomanagement."
+      },
+      {
+        "type": "h2",
+        "id": "certification",
+        "text": "Das Zertifizierungsverfahren"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Vorbereitung: Sie stellen den Antrag beim BSI und wählen eine vom BSI anerkannte, neutrale Prüfstelle. Umfang und Prüfplan werden abgestimmt.",
+          "Prüfung: Die Prüfstelle führt die Konformitätsprüfung auf Basis der Prüfspezifikation der TR durch und erstellt einen Prüfbericht, den die Zertifizierungsstelle des BSI bewertet. Laut BSI dauert die Bestätigung des Berichts in der Regel etwa drei Wochen; die Gesamtdauer hängt vom Produkt ab.",
+          "Entscheidung: Nach erfolgreicher Prüfung erteilt das BSI einen Konformitätsbescheid und das Zertifikat. Ein negatives Ergebnis erfordert einen neuen Antrag.",
+          "Aufrechterhaltung: Das Zertifikat ist formal fünf Jahre gültig, gilt aber nur für die geprüfte Produktversion. Änderungen erfordern eine Re-Zertifizierung oder ein Maintenance-Verfahren, worüber die Zertifizierungsstelle entscheidet."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Die Kosten setzen sich aus den Gebühren der Prüfstelle und den BSI-Gebühren nach der Besonderen Gebührenverordnung (BMIBGebV) zusammen. Das BSI-Zertifikat weist die Datensicherheit nach; über die Aufnahme in das DiGA- oder DiPA-Verzeichnis entscheidet weiterhin das BfArM nach § 139e SGB V."
+      },
+      {
+        "type": "h2",
+        "id": "pitfalls",
+        "text": "Typische Stolpersteine"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sensible Daten in Logs und Absturzberichten. Gesundheitsdaten dürfen nicht in Logs landen; pseudonymisierte Nutzerkennungen sind zulässig.",
+          "Unterschätzte Authentisierung. Faktoren wie Benutzername und Passwort, TOTP-Apps oder Biometrie allein gelten als niedrigeres Sicherheitsniveau und dürfen nur mit ausdrücklicher Einwilligung der Nutzer nach § 139e Abs. 10 SGB V angeboten werden. Planen Sie starke Optionen wie eGK oder nPA frühzeitig ein.",
+          "Veraltete TLS-Konfigurationen. Nur TLS 1.2 und 1.3 mit den in BSI TR-02102-2 empfohlenen Parametern halten stand.",
+          "Unkontrollierte Drittanbieter-SDKs. Analyse-, Crash-Reporting- und Marketing-SDKs erzeugen oft Datenflüsse, die sich in der Prüfung kaum begründen lassen.",
+          "Teil 2 vergessen. Ein kleines Web-Portal für Behandelnde oder eine Seite zur Passwort-Zurücksetzung bringt die Web-Anforderungen in den Geltungsbereich.",
+          "Das Zertifikat als einmaliges Projekt betrachten. Jedes relevante Release kann eine Re-Zertifizierung auslösen, daher muss Ihr Release-Prozess darauf ausgelegt sein."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "qodevs",
+        "text": "Wie QODEVS für die TR-03161 entwickelt"
+      },
+      {
+        "type": "p",
+        "text": "Wir behandeln die TR-03161 als technische Spezifikation, nicht als Dokument, das man am Ende ausfüllt. In der Praxis heißt das:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Scoping und Gap-Analyse: Wir bestimmen, welche Teile gelten, gleichen Ihre Architektur mit jeder Anforderung ab und liefern eine priorisierte Roadmap zur Behebung.",
+          "Rückverfolgbarkeit der Anforderungen: Jede O.*-Anforderung wird mit Architekturentscheidungen, Code, automatisierten Tests und Nachweisen verknüpft, in derselben Pipeline, die Ihre IEC 62304- und ISO 13485-Dokumentation erzeugt.",
+          "Sichere Umsetzung: Authentisierung, Kryptografie, sichere Speicherung, Netzwerksicherheit und Plattform-Härtung für iOS, Android, Web und Cloud-Backends.",
+          "Bereitschaft für die Prüfstelle: Herstellererklärungen, Architekturdokumentation und Penetrationstests vor dem Audit, damit die Prüfung ohne Überraschungen verläuft.",
+          "Zertifizierungsbewusstes Release-Management: Eine Änderungsfolgenanalyse zeigt frühzeitig, ob ein Release eine Re-Zertifizierung erfordert."
+        ]
+      },
+      {
+        "type": "callout",
+        "tag": "Wichtig",
+        "text": "QODEVS ist keine Prüfstelle und stellt keine Zertifikate aus. Prüfungen führen vom BSI anerkannte Prüfstellen durch, Zertifikate erteilt das BSI. Unsere Aufgabe ist es, Ihr Produkt und Ihre Dokumentation für beides vorzubereiten."
+      }
+    ],
+    "sources_title": "Quellen",
+    "sources": [
+      {
+        "label": "BSI: TR-03161 Anforderungen an Anwendungen im Gesundheitswesen",
+        "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03161/tr03161_node.html"
+      },
+      {
+        "label": "BSI: FAQ zur TR-03161",
+        "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03161/TR-03161-FAQ/FAQ-TR-03161_node.html"
+      }
+    ],
+    "disclaimer": "Dieser Artikel fasst öffentlich verfügbare Informationen des BSI mit Stand Dezember 2026 zusammen und stellt keine Rechtsberatung dar. Prüfen Sie stets die aktuellen Fassungen der Richtlinie auf bsi.bund.de und die aktuellen Hinweise des BfArM.",
+    "author_title": "QODEVS Engineering-Beratung",
+    "author_subtitle": "Medizinprodukte-Softwareentwicklung · Denizli, Türkei",
+    "tagged": "Schlagwörter:",
+    "tags": [
+      "BSI TR-03161",
+      "DiGA",
+      "DiPA",
+      "Sicherheit"
+    ],
+    "cta_title": "Machen Sie Ihre App bereit für das BSI TR-03161-Zertifikat.",
+    "cta_desc": "Starten Sie mit einer Gap-Analyse mit festem Umfang über alle relevanten Teile und erhalten Sie eine priorisierte Roadmap zur Zertifizierung.",
+    "cta_btn": "Gap-Analyse anfragen"
+  },
+  "cookie": {
+    "tag": "Datenschutz // Einwilligung",
+    "title": "Cookies auf qodevs.com",
+    "text": "Wir nutzen technisch notwendigen Browserspeicher, um diese Website zu betreiben, etwa um Ihre Design-Einstellung zu speichern. Mit Ihrer Einwilligung nutzen wir zusätzlich Google Analytics, um zu verstehen, wie die Website genutzt wird. Sie können Ihre Wahl jederzeit über „Cookie-Einstellungen“ im Footer ändern.",
+    "accept": "Analysen akzeptieren",
+    "reject": "Nur notwendige",
+    "policy": "Datenschutzerklärung"
   },
   "footer": {
-    "desc": "Entwickelt für klinische Gewissheit. Wir konzipieren, zertifizieren und skalieren medizinische Software der Klassen I-IIb und digitale CE/DiGA-Fast-Track-Therapeutika in ganz Europa.",
+    "desc": "Entwickelt für klinische Gewissheit. Wir konzipieren und entwickeln BSI TR-03161-konforme Medizinsoftware, DiGA und DiPA in ganz Europa.",
     "cap_title": "Fähigkeiten",
-    "cap1": "DiGA Fast-Track",
-    "cap2": "SaMD-Architektur",
-    "cap3": "QMS & Risikoanalyse",
-    "cap4": "FHIR & HL7 APIs",
-    "cap5": "Klinische Telemetrie",
+    "cap1": "BSI TR-03161",
+    "cap2": "DiGA Fast-Track",
+    "cap3": "SaMD-Architektur",
+    "cap4": "QMS & Risikoanalyse",
+    "cap5": "FHIR & HL7 APIs",
     "comp_title": "Unternehmen",
     "comp1": "Über uns",
-    "comp2": "Qualitätspolitik",
+    "comp2": "Insights",
     "comp3": "Kontakt",
     "comp4": "Karriere",
     "legal_title": "Recht & Vertrauen",
@@ -328,9 +894,10 @@
     "legal3": "Nutzungsbedingungen",
     "legal4": "Regulatorische Offenlegung",
     "legal5": "Sicherheit & DSGVO",
-    "copyright": "© 2024 QODEVS GmbH. Alle Rechte vorbehalten. Registriert nach ISO 13485 QMS.",
+    "copyright": "© 2026 QODEVS Teknoloji Tic. ve San. Ltd. Şti. Alle Rechte vorbehalten. Registriert nach ISO 13485 QMS.",
     "link_privacy": "Datenschutz",
     "link_terms": "Bedingungen",
-    "link_imprint": "Impressum"
+    "link_imprint": "Impressum",
+    "cookie_settings": "Cookie-Einstellungen"
   }
 }

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
+import { MessageCircle } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { CookieBanner } from "@/components/layout/CookieConsent";
 import Link from "next/link";
 import "../globals.css";
 
@@ -15,48 +17,64 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL('https://qodevs.com'),
-  title: {
-    default: "QODEVS | Medical Software Engineering & DiGA",
-    template: "%s | QODEVS"
-  },
-  description: "Certified medical software engineering for MDR Class I/IIa and DiGA fast-track. We architect, certify, and scale compliant digital health applications.",
-  keywords: ["Medical Software", "DiGA", "MDR Compliance", "IEC 62304", "ISO 13485", "Digital Health", "SaMD", "Healthcare IT", "Health App Development"],
-  authors: [{ name: "QODEVS GmbH" }],
-  creator: "QODEVS",
-  openGraph: {
-    type: "website",
-    locale: "en_EU",
-    url: "https://qodevs.com",
-    title: "QODEVS | Medical Software Engineering & DiGA",
-    description: "Certified medical software engineering for MDR Class I/IIa and DiGA fast-track.",
-    siteName: "QODEVS",
-    images: [{
-      url: "/logo-final.png",
-      width: 1200,
-      height: 630,
-      alt: "QODEVS Medical Software Engineering",
-    }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "QODEVS | Medical Software Engineering & DiGA",
-    description: "Certified medical software engineering for MDR Class I/IIa and DiGA fast-track.",
-    images: ["/logo-final.png"],
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+});
+
+export async function generateMetadata(props: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await props.params;
+  const dict = await getDictionary(lang as 'en' | 'de');
+  const title = dict.meta.home_title;
+  const description = dict.meta.home_desc;
+  return {
+    metadataBase: new URL('https://qodevs.com'),
+    title: {
+      default: title,
+      template: "%s | QODEVS"
+    },
+    description,
+    keywords: ["BSI TR-03161", "TR-03161", "DiGA", "DiPA", "BSI Certification", "Medical Software", "MDR Compliance", "IEC 62304", "ISO 13485", "Digital Health", "SaMD", "Health App Development"],
+    authors: [{ name: "QODEVS Teknoloji Tic. ve San. Ltd. Şti." }],
+    creator: "QODEVS",
+    alternates: {
+      canonical: `/${lang}`,
+      languages: { en: '/en', de: '/de' },
+    },
+    openGraph: {
+      type: "website",
+      locale: lang === 'de' ? 'de_DE' : 'en_US',
+      url: `https://qodevs.com/${lang}`,
+      title,
+      description,
+      siteName: "QODEVS",
+      images: [{
+        url: "/logo-final.png",
+        width: 1200,
+        height: 630,
+        alt: "QODEVS Medical Software Engineering",
+      }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/logo-final.png"],
+    },
+    robots: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-video-preview': -1,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
     },
-  },
-};
+  };
+}
 
 import { getDictionary } from "@/dictionaries";
 
@@ -74,14 +92,9 @@ export default async function RootLayout(
   return (
     <html
       lang={lang}
-      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} antialiased`}
       suppressHydrationWarning
     >
-      <head>
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-      </head>
       <body className="min-h-screen bg-background text-foreground transition-colors duration-300 flex flex-col">
         <script
           suppressHydrationWarning
@@ -102,10 +115,11 @@ export default async function RootLayout(
           {children}
         </div>
         <Footer lang={lang} dict={dict.footer} />
+        <CookieBanner lang={lang} dict={dict.cookie} />
 
         {/* Floating Mobile Contact Button */}
-        <Link href={`/${lang}/contact`} className="md:hidden fixed bottom-6 right-6 z-50 bg-primary text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
-          <span className="material-symbols-outlined text-white text-[24px]">chat</span>
+        <Link href={`/${lang}/contact`} aria-label={dict.nav.contact} className="md:hidden fixed bottom-6 right-6 z-50 bg-primary text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
+          <MessageCircle className="w-6 h-6 text-white" strokeWidth={1.75} />
         </Link>
       </body>
     </html>

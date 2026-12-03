@@ -1,11 +1,12 @@
 "use client";
 
-import { motion } from "framer-motion";
+import type { Dictionary } from "@/dictionaries";
+import { motion, type Variants } from "framer-motion";
 import Link from "next/link";
-import { Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
-export function Hero({ lang, dict }: { lang: string, dict: any }) {
-  const containerVariants = {
+export function Hero({ lang, dict }: { lang: string, dict: Dictionary["hero"] }) {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -16,9 +17,9 @@ export function Hero({ lang, dict }: { lang: string, dict: any }) {
     }
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" as any } }
+    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } }
   };
 
   return (
@@ -29,7 +30,7 @@ export function Hero({ lang, dict }: { lang: string, dict: any }) {
         <motion.div 
           initial={{ scale: 1.05, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 2, ease: "easeOut" as any }}
+          transition={{ duration: 2, ease: "easeOut" }}
           className="w-2/3 h-full"
           style={{
             backgroundImage: 'url("/hero-doctor-bg.jpg")',
@@ -41,10 +42,10 @@ export function Hero({ lang, dict }: { lang: string, dict: any }) {
         <motion.div 
           initial={{ scale: 1.05, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 2, delay: 0.2, ease: "easeOut" as any }}
+          transition={{ duration: 2, delay: 0.2, ease: "easeOut" }}
           className="w-1/3 h-full border-l border-border/40"
           style={{
-            backgroundImage: 'url("https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=2940&auto=format&fit=crop")',
+            backgroundImage: 'url("/images/hero-code.jpg")',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             filter: 'none'
@@ -66,7 +67,15 @@ export function Hero({ lang, dict }: { lang: string, dict: any }) {
           className="max-w-[700px]"
         >
           
-          <motion.h1 variants={itemVariants} className="text-[64px] md:text-[80px] font-medium tracking-tight text-foreground mb-6 leading-[1.05]">
+          <motion.div variants={itemVariants} className="mb-8">
+            <Link href={`/${lang}/blog/bsi-tr-03161`} className="group inline-flex items-center gap-3 pl-1.5 pr-4 py-1.5 rounded-full bg-card/80 backdrop-blur border border-border hover:border-primary transition-colors">
+              <span className="px-2.5 py-1 rounded-full bg-primary text-white text-[10px] font-bold tracking-widest uppercase">{dict.badge_new}</span>
+              <span className="text-[12px] font-medium text-foreground">{dict.badge_text}</span>
+              <ArrowRight strokeWidth={1.5} className="w-3.5 h-3.5 text-primary group-hover:translate-x-0.5 transition-transform" />
+            </Link>
+          </motion.div>
+
+          <motion.h1 variants={itemVariants} className="text-[48px] sm:text-[64px] md:text-[80px] font-medium tracking-tight text-foreground mb-6 leading-[1.05]">
             {dict.title1} <br/> {dict.title2}
           </motion.h1>
           
@@ -76,7 +85,7 @@ export function Hero({ lang, dict }: { lang: string, dict: any }) {
           
           <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-4">
             <Link href={`/${lang}/contact`} className="px-7 py-3.5 rounded-full bg-primary text-white text-[13px] font-semibold hover:opacity-90 hover:scale-105 transition-all duration-300 cursor-pointer">{dict.btn1}</Link>
-            <Link href={`/${lang}/services`} className="px-7 py-3.5 rounded-full bg-card border border-border text-foreground text-[13px] font-medium hover:border-primary hover:text-primary transition-all duration-300 cursor-pointer">{dict.btn2}</Link>
+            <Link href={`/${lang}/blog/bsi-tr-03161`} className="px-7 py-3.5 rounded-full bg-card border border-border text-foreground text-[13px] font-medium hover:border-primary hover:text-primary transition-all duration-300 cursor-pointer">{dict.btn2}</Link>
           </motion.div>
         </motion.div>
 

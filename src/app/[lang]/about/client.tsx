@@ -1,9 +1,14 @@
 "use client";
+
+import type { Dictionary } from "@/dictionaries";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, Brain, CircleCheck, Eye, Globe, Heart, Leaf, Quote } from "lucide-react";
 
-export default function AboutClient({ dict, lang }: { dict: any, lang: string }) {
+const VALUE_ICONS = [CircleCheck, Brain, Leaf, Heart, Eye, Globe];
+
+export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: string }) {
   const t = dict.about_page;
   return (
 <main className="w-full pt-20 bg-background min-h-screen"><div className="flex flex-col w-full">
@@ -21,18 +26,17 @@ export default function AboutClient({ dict, lang }: { dict: any, lang: string })
 {t.hero_desc}
 </p>
 <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }} className="flex flex-wrap items-center justify-center gap-3 pt-4">
-<div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white text-slate-900 font-label-md text-label-md font-medium border border-slate-200/80">
+{t.tags.map((tag: string, i: number) => i === 0 ? (
+<Link key={tag} href={`/${lang}/blog/bsi-tr-03161`} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-white font-label-md text-label-md font-medium border border-primary hover:opacity-90 transition-opacity">
+<span className="w-1.5 h-1.5 rounded-none bg-white"></span>
+<span className="">{tag}</span>
+</Link>
+) : (
+<div key={tag} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white text-slate-900 font-label-md text-label-md font-medium border border-slate-200/80">
 <span className="w-1.5 h-1.5 rounded-none bg-primary-container"></span>
-<span className="">{t.tag1}</span>
+<span className="">{tag}</span>
 </div>
-<div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white text-slate-900 font-label-md text-label-md font-medium border border-slate-200/80">
-<span className="w-1.5 h-1.5 rounded-none bg-primary-container"></span>
-<span className="">DiGA &amp; Medical Apps</span>
-</div>
-<div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white text-slate-900 font-label-md text-label-md font-medium border border-slate-200/80">
-<span className="w-1.5 h-1.5 rounded-none bg-primary-container"></span>
-<span className="">Certified Agile Processes</span>
-</div>
+))}
 </motion.div>
 </div>
 </section>
@@ -45,11 +49,11 @@ export default function AboutClient({ dict, lang }: { dict: any, lang: string })
 {/*  Portrait Column  */}
 <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: 0.6 }} className="lg:col-span-5 relative">
 <div className="relative w-full max-w-md mx-auto aspect-square rounded-[10px] overflow-hidden shadow-2xl shadow-on-surface/[0.08] bg-surface-container">
-<img alt="Engineering Leadership &amp; Founder" className="w-full h-full object-cover" src="/images/ceo-real.jpg" />
+<Image alt={dict.about_values.leadership_tag} className="object-cover" src="/images/ceo-real.jpg" fill sizes="(min-width: 1024px) 448px, 100vw" />
 </div>
 <div className="mt-4 flex flex-col items-center gap-1">
   <h3 className="text-sm font-medium tracking-wide text-foreground">{t.quote_author}</h3>
-  <p className="text-[11px] font-medium tracking-widest uppercase text-muted-foreground">Engineering Leadership & Founder</p>
+  <p className="text-[11px] font-medium tracking-widest uppercase text-muted-foreground">{dict.about_values.leadership_tag}</p>
 </div>
 {/*  Decorative Ambient Underlay  */}
 <div className="absolute -bottom-6 -left-6 w-48 h-48 bg-primary-container/20 rounded-full blur-3xl -z-10"></div>
@@ -58,12 +62,12 @@ export default function AboutClient({ dict, lang }: { dict: any, lang: string })
 <div className="lg:col-span-7 flex flex-col items-start gap-6">
 <h3 className="font-label-regulatory text-label-regulatory tracking-widest uppercase text-secondary font-bold mb-1">{dict.about_values.leadership_title}</h3>
 <h2 className="font-headline-lg text-headline-lg text-on-surface tracking-tight">
-          {dict.about_values.leadership_main_title || "Committed to the highest standards of digital transformation."}
+          {dict.about_values.leadership_main_title}
         </h2>
 <div className="relative p-6 lg:p-8 bg-white rounded-sm">
-<span className="material-symbols-outlined text-primary/20 text-[56px] absolute -top-4 -left-2 select-none pointer-events-none">format_quote</span>
+<Quote aria-hidden="true" className="w-12 h-12 text-primary/20 absolute -top-4 -left-2 select-none pointer-events-none" fill="currentColor" strokeWidth={0} />
 <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed relative z-10 font-medium">
-            “With my extensive experience and clear vision, I lead QODEVS into the future of digital transformation. Through my passion for innovative solutions and an unwavering commitment to quality, I ensure that every project meets the highest standards and that our clients’ needs are always the top priority. I rely on quality-optimized processes to guarantee excellent results.”
+            {dict.about_values.leadership_quote}
           </p>
 </div>
 
@@ -86,92 +90,25 @@ export default function AboutClient({ dict, lang }: { dict: any, lang: string })
           {dict.about_values.core_values_desc}
         </p>
 </motion.div>
-{/*  Values Grid: Balanced 3 Top, 2 Bottom Layout  */}
-<div className="w-full flex flex-col gap-8">
-{/*  Top Row of 3  */}
-<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-{/*  Card 1: Reliability  */}
-<div className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
+{/*  Values Grid  */}
+<div className="w-full grid grid-cols-1 md:grid-cols-3 gap-8">
+{dict.about_values.values.map((value, i) => {
+const ValueIcon = VALUE_ICONS[i % VALUE_ICONS.length];
+return (
+<div key={value.title} className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
 <div className="flex items-center justify-center text-primary">
-<span className="material-symbols-outlined text-[26px]">task_alt</span>
+<ValueIcon className="w-[26px] h-[26px]" strokeWidth={1.75} />
 </div>
 <div className="flex flex-col gap-2">
-<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{dict.about_values.v1_title}</div>
-<h3 className="font-headline-sm text-headline-sm text-on-surface">{dict.about_values.v1_name}</h3>
+<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{value.title}</div>
+<h3 className="font-headline-sm text-headline-sm text-on-surface">{value.name}</h3>
 </div>
 <p className="font-body-md text-body-md text-secondary leading-relaxed">
-              {dict.about_values.v1_desc}
+              {value.desc}
             </p>
 </div>
-{/*  Card 2: Expertise  */}
-<div className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
-<div className="flex items-center justify-center text-primary">
-<span className="material-symbols-outlined text-[26px]">psychology</span>
-</div>
-<div className="flex flex-col gap-2">
-<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{dict.about_values.v2_title}</div>
-<h3 className="font-headline-sm text-headline-sm text-on-surface">{dict.about_values.v2_name}</h3>
-</div>
-<p className="font-body-md text-body-md text-secondary leading-relaxed">
-              {dict.about_values.v2_desc}
-            </p>
-</div>
-{/*  Card 3: Sustainability  */}
-<div className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
-<div className="flex items-center justify-center text-primary">
-<span className="material-symbols-outlined text-[26px]">eco</span>
-</div>
-<div className="flex flex-col gap-2">
-<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{dict.about_values.v3_title}</div>
-<h3 className="font-headline-sm text-headline-sm text-on-surface">{dict.about_values.v3_name}</h3>
-</div>
-<p className="font-body-md text-body-md text-secondary leading-relaxed">
-              {dict.about_values.v3_desc}
-            </p>
-</div>
-
-{/*  Card 4: Customer-Centered  */}
-<div className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
-<div className="flex items-center justify-center text-primary">
-<span className="material-symbols-outlined text-[26px]">favorite</span>
-</div>
-<div className="flex flex-col gap-2">
-<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{dict.about_values.v4_title}</div>
-<h3 className="font-headline-sm text-headline-sm text-on-surface">{dict.about_values.v4_name}</h3>
-</div>
-<p className="font-body-md text-body-md text-secondary leading-relaxed">
-              {dict.about_values.v4_desc}
-            </p>
-</div>
-{/*  Card 5: Transparency  */}
-<div className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
-<div className="flex items-center justify-center text-primary">
-<span className="material-symbols-outlined text-[26px]">visibility</span>
-</div>
-<div className="flex flex-col gap-2">
-<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{dict.about_values.v5_title}</div>
-<h3 className="font-headline-sm text-headline-sm text-on-surface">{dict.about_values.v5_name}</h3>
-</div>
-<p className="font-body-md text-body-md text-secondary leading-relaxed">
-              {dict.about_values.v5_desc}
-            </p>
-</div>
-
-{/*  Card 6: Geographic Advantage  */}
-<div className="bg-white dark:bg-[#111111] p-8 lg:p-10 rounded-lg shadow-xl shadow-on-surface/[0.02] hover:shadow-primary-container/10 transition-all flex flex-col items-start gap-5">
-<div className="flex items-center justify-center text-primary">
-<span className="material-symbols-outlined text-[26px]">public</span>
-</div>
-<div className="flex flex-col gap-2">
-<div className="font-label-regulatory text-label-regulatory uppercase text-primary font-bold">{dict.about_values.v6_title}</div>
-<h3 className="font-headline-sm text-headline-sm text-on-surface">{dict.about_values.v6_name}</h3>
-</div>
-<p className="font-body-md text-body-md text-secondary leading-relaxed">
-              {dict.about_values.v6_desc}
-            </p>
-</div>
-
-</div>
+);
+})}
 </div>
 </div>
 </section>
@@ -180,8 +117,8 @@ export default function AboutClient({ dict, lang }: { dict: any, lang: string })
   <div className="max-w-5xl mx-auto px-6 lg:px-12 flex flex-col items-center gap-10">
     <p className="font-label-md text-label-md text-secondary uppercase tracking-widest font-semibold text-center">{dict.about_values.trusted_title}</p>
     <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-12 lg:gap-24 transition-all duration-500">
-      <img src="/ref-mementor.png" alt="Mementor" className="h-8 sm:h-10 md:h-14 lg:h-16 w-auto object-contain" />
-      <img src="/ref-mobilehealth.png" alt="Mobile Health" className="h-8 sm:h-10 md:h-14 lg:h-16 w-auto object-contain" />
+      <Image src="/ref-mementor.png" alt="Mementor" width={1024} height={256} className="h-8 sm:h-10 md:h-14 lg:h-16 w-auto object-contain" />
+      <Image src="/ref-mobilehealth.png" alt="Mobile Health" width={800} height={160} className="h-8 sm:h-10 md:h-14 lg:h-16 w-auto object-contain" />
     </div>
   </div>
 </section>
