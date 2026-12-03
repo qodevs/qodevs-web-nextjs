@@ -1,5 +1,8 @@
 // Contact form endpoint. Sends the inquiry through the Resend REST API.
 // Required env (set as secrets on Vercel): RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL
+// Switch the whole endpoint off with CONTACT_FORM_ENABLED=false.
+
+import { isContactFormEnabled } from "@/lib/booking-config";
 
 const ENGAGEMENT_LABELS: Record<string, string> = {
   tr03161: "BSI TR-03161",
@@ -24,6 +27,10 @@ function escapeHtml(value: string) {
 }
 
 export async function POST(request: Request) {
+  if (!isContactFormEnabled()) {
+    return Response.json({ error: "disabled" }, { status: 404 });
+  }
+
   let body: Record<string, unknown>;
   try {
     body = await request.json();

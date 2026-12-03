@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { BadgeCheck, CheckCircle2, ChevronDown, ClipboardCheck, Shield, ShieldCheck, Users, type LucideIcon } from "lucide-react";
 
@@ -15,7 +16,15 @@ import type { Dictionary } from "@/dictionaries";
 
 type FormStatus = "idle" | "sending" | "success" | "error";
 
-export default function ContactClient({ dict, lang }: { dict: Dictionary, lang: string }) {
+export default function ContactClient({
+  dict,
+  lang,
+  formEnabled,
+}: {
+  dict: Dictionary;
+  lang: string;
+  formEnabled: boolean;
+}) {
   const t = dict.contact_page;
   const [status, setStatus] = useState<FormStatus>("idle");
 
@@ -42,7 +51,20 @@ export default function ContactClient({ dict, lang }: { dict: Dictionary, lang: 
         <div className="absolute -top-40 right-1/4 w-96 h-96 bg-primary-fixed/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
         <div className="absolute top-80 -left-20 w-80 h-80 bg-tertiary-fixed/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
         <div className="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-16 lg:pt-20 pb-16">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+{/* Direct scheduling banner: whole card is the link */}
+<Link
+  href={`/${lang}/contact/meeting`}
+  className="group mb-12 lg:mb-16 flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-8 p-5 sm:p-6 rounded-lg bg-card border border-primary/30 hover:border-primary transition-colors"
+>
+<div className="space-y-1.5">
+<span className="text-xs uppercase tracking-wider font-semibold text-primary block">{t.cal_tag}</span>
+<p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">{t.cal_desc}</p>
+</div>
+<span className="shrink-0 inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-primary text-white text-sm font-semibold group-hover:bg-primary/90 transition-colors">
+  {t.cal_btn}
+</span>
+</Link>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 {/* BEGIN: LeftInfoColumn */}
 <section className="lg:col-span-5 space-y-10">
 {/* Headline & Context */}
@@ -76,16 +98,7 @@ export default function ContactClient({ dict, lang }: { dict: Dictionary, lang: 
                 {t.location_value} <span className="text-muted-foreground/70 font-normal text-xs ml-1">(GMT+3)</span>
 </p>
 </div>
-{/* Direct Scheduling Simple Banner */}
-<div className="p-4 rounded-sm bg-card space-y-2">
-<span className="text-xs uppercase tracking-wider font-semibold text-primary block">{t.cal_tag}</span>
-<p className="text-muted-foreground text-xs leading-relaxed">
-                {t.cal_desc}
-              </p>
-<a className="inline-block text-xs font-semibold text-primary hover:underline pt-1" href="#contact-form">
-                {t.cal_btn}
-              </a>
-</div>
+
 </div>
 {/* Compliance Baseline */}
 <div className="flex items-center space-x-2 text-xs text-muted-foreground pt-2">
@@ -95,7 +108,8 @@ export default function ContactClient({ dict, lang }: { dict: Dictionary, lang: 
 </section>
 {/* END: LeftInfoColumn */}
 {/* BEGIN: RightFormColumn */}
-<section className="lg:col-span-7">
+<section className="lg:col-span-7 space-y-8">
+{formEnabled ? (
 <div className="bg-card rounded-2xl p-8 sm:p-10 lg:p-12" id="contact-form">
 {/* Form Card Header */}
 <div className="mb-8">
@@ -181,6 +195,16 @@ export default function ContactClient({ dict, lang }: { dict: Dictionary, lang: 
 </form>
 )}
 </div>
+) : (
+<div className="bg-card rounded-2xl p-8 sm:p-10 lg:p-12 space-y-4" id="booking">
+<span className="text-xs uppercase tracking-widest font-semibold text-primary block">{t.cal_tag}</span>
+<h2 className="text-2xl lg:text-3xl font-display font-bold text-foreground">{t.booking_title}</h2>
+<p className="text-sm text-muted-foreground leading-relaxed">{t.booking_cta_desc}</p>
+<Link href={`/${lang}/contact/meeting`} className="inline-block px-6 py-3 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors">
+{t.booking_cta_btn}
+</Link>
+</div>
+)}
 </section>
 </div>
 </div>

@@ -17,7 +17,9 @@
     "tr_title": "BSI TR-03161 Explained: The Security Certificate Every DiGA and DiPA Needs",
     "tr_desc": "What BSI TR-03161 requires for mobile apps, web applications and backend systems, how BSI certification works, and how to engineer your health app to pass it.",
     "privacy_title": "Privacy Policy",
-    "imprint_title": "Imprint"
+    "imprint_title": "Imprint",
+    "meeting_title": "Book an Intro Call",
+    "meeting_desc": "Book a 30-minute introductory call with QODEVS engineers about BSI TR-03161, DiGA Fast-Track and SaMD."
   },
   "nav": {
     "home": "Home",
@@ -107,7 +109,7 @@
     "s4_title": "4. Contact form",
     "s4_text": "When you contact us via the contact form, we process the data you enter (name, work email, inquiry type and project overview) solely to handle your request (Art. 6(1)(b) and (f) GDPR). The message is delivered to our inbox by the email service provider Resend (Resend, Inc., USA), which acts as our processor; transfers to the USA are based on the EU Standard Contractual Clauses. We delete your data once your request has been fully processed, unless statutory retention obligations apply.",
     "s5_title": "5. Cookies and Google Analytics",
-    "s5_text": "When you first visit our website, a cookie banner asks for your consent. Without your consent we only use strictly necessary browser storage, for example to remember your theme preference and your consent decision. Only if you accept analytics do we load Google Analytics, a web analytics service provided by Google. Google Analytics uses cookies that enable an analysis of website usage; the information generated may be transmitted to and stored on Google servers, including in the USA. QODEVS does not store this data itself. You can withdraw or change your consent at any time via “Cookie settings” in the footer of our website.",
+    "s5_text": "When you first visit our website, a cookie banner asks for your consent. Without your consent we only use strictly necessary browser storage, for example to remember your theme preference and your consent decision. Only if you accept analytics do we load Google Analytics, a web analytics service provided by Google. Google Analytics uses cookies that enable an analysis of website usage; the information generated may be transmitted to and stored on Google servers, including in the USA. QODEVS does not store this data itself. You can withdraw or change your consent at any time via “Cookie settings” in the footer of our website. With your consent, the booking calendar on our contact page is also loaded from Cal.com, which may set its own cookies and process your booking data.",
     "s6_title": "6. Your rights",
     "s6_text": "As a user of our website, you have the right to request information about the data we have stored about you at any time. Since we do not store any personal data, we generally do not process requests regarding stored data.",
     "s7_title": "7. Changes to the Privacy Policy",
@@ -528,7 +530,7 @@
     "location_value": "Denizli, Türkiye",
     "cal_tag": "Calendar Scheduling",
     "cal_desc": "Prefer a direct technical session? Reserve a 30-minute introductory architecture call with our principal engineers.",
-    "cal_btn": "Fill the brief form to book →",
+    "cal_btn": "Choose a time →",
     "strict_nda": "Strict mutual NDA & EU GDPR compliant.",
     "inquiry_portal": "Inquiry Portal",
     "send_msg_title": "Send a Message",
@@ -595,7 +597,18 @@
         "q": "How does your team integrate with our internal clinical or data science leads?",
         "a": "We work in 2-week sprints with transparent Jira/Linear tracking, joint stand-ups and direct Slack/Teams channels. Our engineers routinely pair with internal data scientists and medical advisors to turn clinical algorithms into certifiable production software."
       }
-    ]
+    ],
+    "booking_title": "Book an intro call",
+    "booking_desc": "Choose a free slot that suits you. You will receive a calendar invitation by email right away.",
+    "booking_unconfigured": "Online booking is being set up. Please email us at info@qodevs.com to arrange a call.",
+    "booking_frame_title": "Book a meeting with QODEVS",
+    "booking_open": "Open booking page in a new tab",
+    "booking_consent": "The booking calendar is provided by Cal.com. Loading it connects to their servers and may set cookies, so it is only shown with your consent.",
+    "booking_load": "Load calendar for this visit",
+    "booking_cookie_settings": "Cookie settings",
+    "booking_back": "← Back to contact",
+    "booking_cta_btn": "Open the booking calendar",
+    "booking_cta_desc": "Pick a free slot and get a calendar invitation right away. No back and forth by email."
   },
   "blog": {
     "tag": "Insights",
@@ -870,7 +883,7 @@
   "cookie": {
     "tag": "Privacy // Consent",
     "title": "Cookies on qodevs.com",
-    "text": "We use strictly necessary browser storage to run this site, for example to remember your theme. With your consent, we also use Google Analytics to understand how the site is used. You can change your choice at any time via “Cookie settings” in the footer.",
+    "text": "We use strictly necessary browser storage to run this site, for example to remember your theme. With your consent, we also use Google Analytics to understand how the site is used. You can change your choice at any time via “Cookie settings” in the footer. With your consent, the booking calendar on the contact page is also loaded from Cal.com, which may set its own cookies and process your booking data.",
     "accept": "Accept analytics",
     "reject": "Necessary only",
     "policy": "Privacy Policy"

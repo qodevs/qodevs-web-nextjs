@@ -78,6 +78,11 @@ function subscribe(onChange: () => void) {
   };
 }
 
+// True once the visitor has accepted cookies; used to gate third-party embeds.
+export function useCookieConsent(): boolean {
+  return useSyncExternalStore(subscribe, () => readConsent() === "granted", () => false);
+}
+
 export function CookieBanner({ lang, dict }: { lang: string, dict: Dictionary["cookie"] }) {
   // "pending" on the server so nothing renders until the stored choice is known
   const consent = useSyncExternalStore(subscribe, () => readConsent() ?? "none", () => "pending");
