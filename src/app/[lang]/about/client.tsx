@@ -16,10 +16,10 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 <section className="relative w-full pt-16 pb-20 lg:pt-24 lg:pb-28 flex flex-col items-center overflow-hidden border-b border-border/40">
 <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_80%_60%_at_50%_0%,#000_70%,transparent_100%)]"></div>
 
-<div className="relative z-10 flex flex-col items-center gap-8 max-w-5xl mx-auto px-6 lg:px-12 text-center">
+<div className="relative z-10 flex flex-col items-center gap-8 w-full min-w-0 max-w-5xl mx-auto px-6 lg:px-12 text-center">
 <motion.h1 
   initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
-  className="font-headline-lg text-headline-lg text-on-surface tracking-tight max-w-3xl text-balance">
+  lang={lang} className="font-headline-lg text-headline-lg text-on-surface tracking-tight max-w-3xl text-balance break-words hyphens-auto">
 {t.hero_title.split("\n").map((line: string, i: number) => <span key={i}>{line}<br/></span>)}
 </motion.h1>
 <p className="font-body-lg text-body-lg text-secondary leading-relaxed max-w-3xl text-balance">
@@ -61,7 +61,7 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 {/*  Text & Vision Column  */}
 <div className="lg:col-span-7 flex flex-col items-start gap-6">
 <h3 className="font-label-regulatory text-label-regulatory tracking-widest uppercase text-secondary font-bold mb-1">{dict.about_values.leadership_title}</h3>
-<h2 className="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+<h2 lang={lang} className="font-headline-lg text-headline-lg text-on-surface tracking-tight break-words hyphens-auto">
           {dict.about_values.leadership_main_title}
         </h2>
 <div className="relative p-6 lg:p-8 bg-white rounded-sm">
@@ -83,7 +83,7 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 <span className="w-1.5 h-1.5 rounded-none bg-primary-container"></span>
 <span className="font-label-regulatory text-label-regulatory uppercase tracking-widest text-secondary font-bold">{dict.about_values.core_values_tag}</span>
 </div>
-<h2 className="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+<h2 lang={lang} className="font-headline-lg text-headline-lg text-on-surface tracking-tight break-words hyphens-auto">
           {dict.about_values.core_values_title}
         </h2>
 <p className="font-body-lg text-body-lg text-secondary">
@@ -135,7 +135,7 @@ return (
         className="lg:col-span-8 flex flex-col gap-6"
       >
         
-        <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold tracking-tight text-foreground leading-[1.1]">
+        <h2 lang={lang} className="text-3xl min-[400px]:text-4xl md:text-5xl lg:text-6xl break-words hyphens-auto font-display font-bold tracking-tight text-foreground leading-[1.1]">
           {t.cta_title.split("\n").map((line: string, i: number) => <span key={i}>{line}<br/></span>)}
         </h2>
       </motion.div>

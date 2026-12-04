@@ -34,7 +34,7 @@ export function Tr03161Spotlight({ lang, dict }: { lang: string, dict: Dictionar
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-7 text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight leading-[1.08]"
+            lang={lang} className="lg:col-span-7 text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] break-words hyphens-auto font-bold tracking-tight leading-[1.08]"
           >
             {dict.title}
           </motion.h2>
@@ -59,7 +59,7 @@ export function Tr03161Spotlight({ lang, dict }: { lang: string, dict: Dictionar
         </div>
 
         {/* Key facts */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-border border border-border mb-px">
+        <div className="grid grid-cols-[repeat(2,minmax(0,1fr))] lg:grid-cols-[repeat(4,minmax(0,1fr))] gap-px bg-border border border-border mb-px">
           {dict.facts.map((fact, i) => (
             <motion.div
               key={fact.label}
@@ -67,11 +67,11 @@ export function Tr03161Spotlight({ lang, dict }: { lang: string, dict: Dictionar
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="bg-white dark:bg-[#0a0a0a] p-6 md:p-8 flex flex-col gap-2"
+              className="bg-white dark:bg-[#0a0a0a] p-4 min-[400px]:p-6 md:p-8 min-w-0 flex flex-col gap-2"
             >
-              <span className="text-3xl md:text-[44px] font-medium tracking-tight text-primary leading-none">{fact.num}</span>
-              <span className="text-[10px] font-bold tracking-widest uppercase text-foreground mt-3">{fact.label}</span>
-              <span className="text-[13px] text-muted-foreground leading-relaxed">{fact.desc}</span>
+              <span className="text-xl min-[400px]:text-2xl sm:text-3xl md:text-[44px] font-medium tracking-tight text-primary leading-none whitespace-nowrap">{fact.num}</span>
+              <span className="text-[10px] font-bold tracking-widest uppercase text-foreground mt-3 break-words">{fact.label}</span>
+              <span lang={lang} className="text-[13px] text-muted-foreground leading-relaxed break-words hyphens-auto">{fact.desc}</span>
             </motion.div>
           ))}
         </div>

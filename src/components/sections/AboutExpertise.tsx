@@ -26,26 +26,26 @@ export function AboutExpertise({ dict }: { dict: Dictionary["about_expertise"] }
           </div>
           
           {/* Client Logos - Right side, centered vertically and horizontally side by side */}
-          <div className="flex items-center justify-center gap-6 md:gap-8 lg:gap-12 w-full lg:w-auto lg:flex-1 transition-all duration-500">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-4 md:gap-x-8 lg:gap-x-12 w-full lg:w-auto lg:flex-1 transition-all duration-500">
             <Image 
               src="/ref-mementor.png" 
               alt="Mementor" 
               width={260} 
               height={90} 
-              className="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain"
+              className="h-8 min-[400px]:h-10 sm:h-12 md:h-14 lg:h-16 w-auto max-w-full object-contain"
             />
             <Image 
               src="/ref-mobilehealth.png" 
               alt="Mobile Health" 
               width={260} 
               height={90} 
-              className="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain"
+              className="h-8 min-[400px]:h-10 sm:h-12 md:h-14 lg:h-16 w-auto max-w-full object-contain"
             />
           </div>
         </div>
 
         {/* Big Cards mimicking reference stats */}
-        <div className="grid md:grid-cols-3 gap-1">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-1">
           {dict.cards.map((card, i) => (
             <motion.div
               key={card.tag}
@@ -53,7 +53,7 @@ export function AboutExpertise({ dict }: { dict: Dictionary["about_expertise"] }
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className={`p-12 flex flex-col justify-between min-h-[340px] ${i === 0 ? 'bg-primary text-white' : 'bg-card dark:bg-[#111111]'}`}
+              className={`p-8 sm:p-12 min-w-0 flex flex-col justify-between min-h-[340px] ${i === 0 ? 'bg-primary text-white' : 'bg-card dark:bg-[#111111]'}`}
             >
               <h3 className={`text-[44px] lg:text-[56px] font-medium tracking-tight ${i === 0 ? 'text-white' : 'text-foreground'}`}>{card.title}</h3>
               <div className={`text-[14px] max-w-[220px] leading-relaxed ${i === 0 ? 'text-white/85' : 'text-muted-foreground'}`}>

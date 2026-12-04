@@ -23,7 +23,7 @@ export function Hero({ lang, dict }: { lang: string, dict: Dictionary["hero"] })
   };
 
   return (
-    <section className="relative h-screen min-h-[800px] flex items-center pt-24 overflow-hidden bg-background transition-colors duration-300">
+    <section className="relative min-h-[max(100vh,800px)] flex items-center pt-28 pb-20 md:pt-24 md:pb-0 overflow-hidden bg-background transition-colors duration-300">
       {/* Dynamic Split Background Images (3:1 Ratio) */}
       <div className="absolute inset-0 z-0 flex w-full overflow-hidden">
         {/* Main image (75%) */}

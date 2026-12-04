@@ -163,7 +163,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               </div>
 
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8">
-                <h2 className="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
+                <h2 lang={lang} className="text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] break-words hyphens-auto font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                   {t.title_disc}
                 </h2>
                 <p className="text-base text-secondary leading-relaxed max-w-sm lg:pb-2">
@@ -337,7 +337,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               </div>
 
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8">
-                <h2 className="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
+                <h2 lang={lang} className="text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] break-words hyphens-auto font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                   {t.models_title}
                 </h2>
                 <p className="text-base text-secondary leading-relaxed max-w-sm lg:pb-2">
