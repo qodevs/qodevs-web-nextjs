@@ -42,6 +42,12 @@ export default async function ImprintPage(props: { params: Promise<{ lang: strin
             </section>
           </div>
 
+          {/* Registration details */}
+          <section className="space-y-3 border-t border-border pt-8">
+            <h3 className="text-sm font-mono text-muted-foreground uppercase tracking-widest">{t.tax_title}</h3>
+            <p>{t.tax_text}</p>
+          </section>
+
           {/* Responsible Content */}
           <section className="space-y-3 border-t border-border pt-8">
             <h3 className="text-sm font-mono text-muted-foreground uppercase tracking-widest">{t.responsible_title}</h3>
@@ -59,6 +65,12 @@ export default async function ImprintPage(props: { params: Promise<{ lang: strin
           <section className="space-y-3">
             <h3 className="text-xl font-bold text-foreground">{t.liability_links_title}</h3>
             <p>{t.liability_links_text}</p>
+          </section>
+
+          {/* Consumer dispute resolution */}
+          <section className="space-y-3">
+            <h3 className="text-xl font-bold text-foreground">{t.dispute_title}</h3>
+            <p>{t.dispute_text}</p>
           </section>
 
           {/* Copyright */}

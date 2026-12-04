@@ -77,6 +77,12 @@ export default async function PrivacyPolicyPage(props: { params: Promise<{ lang:
             <h3 className="text-xl font-bold text-foreground">{t.s7_title}</h3>
             <p>{t.s7_text}</p>
           </section>
+
+          {/* Section 8 */}
+          <section className="space-y-3">
+            <h3 className="text-xl font-bold text-foreground">{t.s8_title}</h3>
+            <p>{t.s8_text}</p>
+          </section>
         </div>
       </div>
     </main>

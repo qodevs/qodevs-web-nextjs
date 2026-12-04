@@ -19,7 +19,14 @@
     "privacy_title": "Privacy Policy",
     "imprint_title": "Imprint",
     "meeting_title": "Book an Intro Call",
-    "meeting_desc": "Book a 30-minute introductory call with QODEVS engineers about BSI TR-03161, DiGA Fast-Track and SaMD."
+    "meeting_desc": "Book a 30-minute introductory call with QODEVS engineers about BSI TR-03161, DiGA Fast-Track and SaMD.",
+    "terms_title": "Terms of Use",
+    "terms_desc": "Terms governing the use of the qodevs.com website.",
+    "regulatory_title": "Regulatory Disclosure",
+    "regulatory_desc": "What QODEVS is and is not: our role in BSI TR-03161, DiGA and MDR projects, and the status of our certifications.",
+    "security_title": "Security & GDPR",
+    "security_desc": "How QODEVS handles website security, personal data and responsible vulnerability disclosure.",
+    "notfound_title": "Page not found"
   },
   "nav": {
     "home": "Home",
@@ -105,19 +112,21 @@
     "s2_title": "2. Responsible body",
     "s2_text": "The entity responsible for data processing is:",
     "s3_title": "3. Collection and storage of personal data as well as the type and purpose of its use",
-    "s3_text": "Our website primarily serves to provide information about our services. We do not collect any personal data unless you contact us via the contact form.",
+    "s3_text": "Our website primarily serves to provide information about our services. When you visit it, our hosting provider technically has to process connection data (IP address, date and time, requested page, browser type) in server logs so the site can be delivered securely and reliably (Art. 6(1)(f) GDPR). Beyond that, we only process personal data if you contact us, book a call or consent to analytics.",
     "s4_title": "4. Contact form",
     "s4_text": "When you contact us via the contact form, we process the data you enter (name, work email, inquiry type and project overview) solely to handle your request (Art. 6(1)(b) and (f) GDPR). The message is delivered to our inbox by the email service provider Resend (Resend, Inc., USA), which acts as our processor; transfers to the USA are based on the EU Standard Contractual Clauses. We delete your data once your request has been fully processed, unless statutory retention obligations apply.",
     "s5_title": "5. Cookies and Google Analytics",
     "s5_text": "When you first visit our website, a cookie banner asks for your consent. Without your consent we only use strictly necessary browser storage, for example to remember your theme preference and your consent decision. Only if you accept analytics do we load Google Analytics, a web analytics service provided by Google. Google Analytics uses cookies that enable an analysis of website usage; the information generated may be transmitted to and stored on Google servers, including in the USA. QODEVS does not store this data itself. You can withdraw or change your consent at any time via “Cookie settings” in the footer of our website. With your consent, the booking calendar on our contact page is also loaded from Cal.com, which may set its own cookies and process your booking data.",
     "s6_title": "6. Your rights",
-    "s6_text": "As a user of our website, you have the right to request information about the data we have stored about you at any time. Since we do not store any personal data, we generally do not process requests regarding stored data.",
+    "s6_text": "Under the GDPR you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection (Art. 21), as well as the right to withdraw consent at any time with effect for the future (Art. 7(3)). If you are located in Türkiye, you can exercise the corresponding rights under Article 11 of the Turkish Personal Data Protection Law (KVKK). To exercise your rights, write to info@qodevs.com. You also have the right to lodge a complaint with a data protection supervisory authority, for example the authority in your place of residence, or the Turkish Personal Data Protection Authority (KVKK).",
     "s7_title": "7. Changes to the Privacy Policy",
-    "s7_text": "We reserve the right to amend this privacy policy at any time to ensure compliance with current legal requirements. The current privacy policy can be accessed at any time on our website at www.qodevs.com/privacy-policy."
+    "s7_text": "We reserve the right to amend this privacy policy at any time to ensure compliance with current legal requirements. The current privacy policy can be accessed at any time on our website at www.qodevs.com/privacy-policy.",
+    "s8_title": "8. Data transfers to third countries",
+    "s8_text": "Our company is based in Türkiye. Where data is processed by providers outside the EU/EEA (Resend, Google, Cal.com), we rely on the EU Standard Contractual Clauses or an adequacy decision of the European Commission, where available."
   },
   "imprint": {
     "title": "Imprint",
-    "info_title": "Information in accordance with § 5 TMG",
+    "info_title": "Information in accordance with § 5 DDG (Digitale-Dienste-Gesetz)",
     "info_text1": "QODEVS Teknoloji Tic. ve San. LTD ŞTİ",
     "info_text2": "KINIKLI MAH. HÜSEYİN YILMAZ CAD. PAMUKKALE ÜNIVERSITESİ NO: 67 İÇ KAPI NO: 4",
     "info_text3": "Pamukkale/Denizli, Turkey",
@@ -129,19 +138,23 @@
     "responsible_title": "Responsible for the content of the website:",
     "responsible_name": "Ömer Mutluel",
     "liability_content_title": "Liability for content",
-    "liability_content_text1": "As a service provider, we are responsible for our own content on these pages in accordance with Section 7 Paragraph 1 of the German Telemedia Act (TMG). However, according to Sections 8 to 10 of the TMG, we are not obligated as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.",
+    "liability_content_text1": "As a service provider, we are responsible for our own content on these pages in accordance with Section 7 Paragraph 1 of the German Digital Services Act (DDG) and general law. However, according to Sections 8 to 10 of the DDG, we are not obligated as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.",
     "liability_content_text2": "Obligations to remove or block the use of information under general law remain unaffected. However, liability in this respect is only possible from the point at which we become aware of a specific legal infringement. Upon becoming aware of such legal infringements, we will remove this content immediately.",
     "liability_links_title": "Liability for links",
     "liability_links_text": "Our website contains links to external websites of third parties (for example the Federal Office for Information Security, BSI), over whose content we have no control. We therefore cannot assume any liability for this external content. The respective provider or operator of the linked pages is always responsible for their content.",
     "copyright_title": "Copyright",
-    "copyright_text": "The content and works created by the website operators on these pages are subject to German copyright law. Reproduction, processing, distribution, and any form of exploitation beyond the limits of copyright law require the written consent of the respective author or creator. Downloads and copies of this page are permitted only for private, non-commercial use."
+    "copyright_text": "The content and works created by the website operators on these pages are subject to German copyright law. Reproduction, processing, distribution, and any form of exploitation beyond the limits of copyright law require the written consent of the respective author or creator. Downloads and copies of this page are permitted only for private, non-commercial use.",
+    "tax_title": "Tax and registration details:",
+    "tax_text": "Registered in Türkiye. Trade registry, MERSIS and tax identification numbers are provided on request via info@qodevs.com.",
+    "dispute_title": "Consumer dispute resolution",
+    "dispute_text": "Our services are aimed exclusively at businesses and professional clients. We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board."
   },
   "careers": {
     "hero_title": "Careers at QODEVS",
     "hero_desc": "We build software that changes lives. Join a team of engineers dedicated to clinical certainty, certifiable digital therapeutics and uncompromised quality.",
     "openings_title": "Current Openings",
     "no_openings_title": "No open positions at the moment.",
-    "no_openings_desc": "We currently do not have any active openings, but we are always on the lookout for exceptional talent. Check back later or follow us on LinkedIn.",
+    "no_openings_desc": "We currently do not have any active openings, but we are always on the lookout for exceptional talent. Check back later or send an open application to info@qodevs.com.",
     "why_work_with_us": "Why Work With Us",
     "benefit1_title": "Deep Engineering Focus",
     "benefit1_desc": "We don't build superficial tech. You'll architect mission-critical medical systems and DiGA platforms where your code directly impacts patient health and lives.",
@@ -164,7 +177,7 @@
       },
       {
         "title": "ISO",
-        "desc": "ISO 13485 & 27001 compliant processes for certified medical products.",
+        "desc": "Engineering processes aligned with ISO 13485 and ISO 27001 for medical device software.",
         "tag": "Medical Device Software"
       },
       {
@@ -191,7 +204,7 @@
   },
   "services_accordion": {
     "tag": "Our Services",
-    "title": "Certified Development \n for Digital Health",
+    "title": "Certification-Ready Development \n for Digital Health",
     "desc": "From initial architecture to BSI security certification and Notified Body audits, we provide turnkey medical software engineering and continuous regulatory compliance for European digital health innovators.",
     "items": [
       {
@@ -219,7 +232,7 @@
       "BSI TR-03161 Security Engineering",
       "Web & Mobile Engineering",
       "DiGA & Medical Apps",
-      "Certified Agile Processes"
+      "Structured Agile Processes"
     ],
     "quote_author": "Ömer Mutluel",
     "quote_role": "Managing Director",
@@ -346,11 +359,11 @@
     "btn_explore": "Explore Services",
     "hero_tags": [
       "BSI TR-03161 Parts 1–3",
-      "ISO 13485 Certified QMS",
+      "ISO 13485-Aligned QMS Processes",
       "IEC 62304 Life Cycle",
       "MDR Class I & IIa",
       "DiGA Fast-Track Ready",
-      "ISO 27001 & GDPR"
+      "ISO 27001 Practices & GDPR"
     ],
     "tag_expertise": "Our Expertise",
     "tag_disc": "// Specialized Core Disciplines",
@@ -907,10 +920,159 @@
     "legal3": "Terms of Service",
     "legal4": "Regulatory Disclosure",
     "legal5": "Security & GDPR",
-    "copyright": "© 2026 QODEVS Teknoloji Tic. ve San. Ltd. Şti. All rights reserved. Registered under ISO 13485 QMS.",
+    "copyright": "© 2026 QODEVS Teknoloji Tic. ve San. Ltd. Şti. All rights reserved.",
     "link_privacy": "Privacy",
     "link_terms": "Terms",
     "link_imprint": "Imprint",
-    "cookie_settings": "Cookie settings"
+    "cookie_settings": "Cookie settings",
+    "linkedin": "LinkedIn",
+    "skip": "Skip to content"
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "as_of": "As of December 2026",
+    "intro": "These terms govern your use of the website qodevs.com, operated by QODEVS Teknoloji Tic. ve San. LTD ŞTİ. They are not a service contract: engagements are governed by separate written agreements.",
+    "sections": [
+      {
+        "title": "1. Purpose of the website",
+        "text": [
+          "The website provides general information about our services in medical software engineering, security engineering and regulatory readiness. Our offering is aimed at businesses and professional clients."
+        ]
+      },
+      {
+        "title": "2. No advice",
+        "text": [
+          "Content on this website, including articles about BSI TR-03161, DiGA, DiPA, MDR and related standards, is general information. It is not legal, regulatory, medical or certification advice and does not create an advisory relationship. Regulations change, so please verify requirements with the competent authority or a qualified advisor."
+        ]
+      },
+      {
+        "title": "3. No guarantee of certification",
+        "text": [
+          "Statements such as “ready” or “aligned” describe how we engineer software against published requirements. Decisions on certification, listing or conformity are made solely by the competent bodies, such as the BSI, the BfArM or notified bodies. We do not guarantee any particular outcome."
+        ]
+      },
+      {
+        "title": "4. Intellectual property",
+        "text": [
+          "Texts, graphics, logos and layout of this website are protected by copyright and trademark law. You may view and print the content for your own information. Any other use requires our prior written consent."
+        ]
+      },
+      {
+        "title": "5. Inquiries and bookings",
+        "text": [
+          "Submitting the contact form or booking a call is a non-binding request. A contract is only formed once both parties have agreed in writing on scope, fees and terms."
+        ]
+      },
+      {
+        "title": "6. Acceptable use",
+        "text": [
+          "You agree not to disrupt the website, attempt unauthorised access, send automated or abusive requests, or use the contact form for spam or unlawful content."
+        ]
+      },
+      {
+        "title": "7. Liability",
+        "text": [
+          "We provide the website as is and make no warranty that content is complete, current or uninterrupted. We are liable without limitation for intent, gross negligence, injury to life, body or health, and where mandatory law requires. Otherwise liability is limited to foreseeable damage typical for this kind of website. Mandatory consumer rights remain unaffected."
+        ]
+      },
+      {
+        "title": "8. External links",
+        "text": [
+          "Third-party links lead to content outside our control. We are not responsible for it."
+        ]
+      },
+      {
+        "title": "9. Changes and applicable law",
+        "text": [
+          "We may update these terms at any time; the version published on this page applies. Mandatory provisions of the law of your place of residence remain unaffected. For questions, contact info@qodevs.com."
+        ]
+      }
+    ]
+  },
+  "regulatory": {
+    "title": "Regulatory Disclosure",
+    "as_of": "As of December 2026",
+    "intro": "Transparency about our role matters in a regulated industry. This page states what QODEVS is, what it is not, and how to read the claims on this website.",
+    "sections": [
+      {
+        "title": "Our role",
+        "text": [
+          "QODEVS is a software engineering and security engineering service provider. We build and prepare health software for our clients, who remain the manufacturers or providers of their products."
+        ]
+      },
+      {
+        "title": "What we are not",
+        "text": [
+          "We are not a manufacturer of medical devices, a notified body, a BSI-recognised test laboratory, or a certification body. We do not issue certificates, conformity decisions or DiGA listings."
+        ]
+      },
+      {
+        "title": "Status of our certifications",
+        "text": [
+          "QODEVS does not currently hold an ISO 13485, ISO 27001 or BSI certificate of its own. References to these standards describe how we align our engineering processes and the deliverables we prepare for client projects. We will update this page as soon as an audit is passed and a certificate is issued."
+        ]
+      },
+      {
+        "title": "“Ready” and “aligned”",
+        "text": [
+          "When we call software “BSI TR-03161 ready”, we mean it is engineered against the requirements of the guideline and prepared with traceable evidence for evaluation. The evaluation and the decision rest with the BSI and the accredited test laboratory."
+        ]
+      },
+      {
+        "title": "Clinical and medical responsibility",
+        "text": [
+          "We do not provide medical advice or clinical evaluations. Intended purpose, classification, clinical evidence and post-market obligations remain the responsibility of the manufacturer."
+        ]
+      },
+      {
+        "title": "Official sources",
+        "text": [
+          "Please rely on the original publications of the BSI, the BfArM and the EU (Regulation (EU) 2017/745) for binding requirements."
+        ]
+      },
+      {
+        "title": "Contact",
+        "text": [
+          "Questions about this disclosure: info@qodevs.com."
+        ]
+      }
+    ]
+  },
+  "security": {
+    "title": "Security & GDPR",
+    "as_of": "As of December 2026",
+    "intro": "A summary of how this website handles security and personal data, and how to report a vulnerability to us.",
+    "sections": [
+      {
+        "title": "Data minimisation",
+        "text": [
+          "We only collect what is needed. Contact inquiries are forwarded to our inbox by our email provider and are not kept in a database on the website. Analytics are loaded only after you consent, and IP addresses are anonymised."
+        ]
+      },
+      {
+        "title": "Transport and browser security",
+        "text": [
+          "The site is served over HTTPS and sets security headers (such as a content security policy, frame protection and a restrictive referrer policy). The contact form is protected against automated abuse."
+        ]
+      },
+      {
+        "title": "Processors",
+        "text": [
+          "We use Resend (email delivery), Google Analytics (only with consent) and Cal.com (booking calendar, only with consent). Details and transfer safeguards are in our Privacy Policy."
+        ]
+      },
+      {
+        "title": "Your GDPR rights",
+        "text": [
+          "You can request access, correction, deletion or restriction of your data, object to processing, or withdraw consent at any time by writing to info@qodevs.com. See the Privacy Policy for details."
+        ]
+      },
+      {
+        "title": "Responsible disclosure",
+        "text": [
+          "If you believe you found a security issue on this website, please email info@qodevs.com with a description and steps to reproduce. Please give us reasonable time to fix it before disclosing it publicly, and do not access or modify data that is not yours. We will acknowledge your report and keep you informed. Our contact details are also available at /.well-known/security.txt."
+        ]
+      }
+    ]
   }
 }

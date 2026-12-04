@@ -19,7 +19,14 @@
     "privacy_title": "Datenschutzerklärung",
     "imprint_title": "Impressum",
     "meeting_title": "Kennenlerngespräch buchen",
-    "meeting_desc": "Buchen Sie ein 30-minütiges Kennenlerngespräch mit QODEVS-Ingenieuren zu BSI TR-03161, DiGA Fast-Track und SaMD."
+    "meeting_desc": "Buchen Sie ein 30-minütiges Kennenlerngespräch mit QODEVS-Ingenieuren zu BSI TR-03161, DiGA Fast-Track und SaMD.",
+    "terms_title": "Nutzungsbedingungen",
+    "terms_desc": "Bedingungen für die Nutzung der Website qodevs.com.",
+    "regulatory_title": "Regulatorische Hinweise",
+    "regulatory_desc": "Was QODEVS ist und was nicht: unsere Rolle bei BSI TR-03161-, DiGA- und MDR-Projekten und der Status unserer Zertifizierungen.",
+    "security_title": "Sicherheit & DSGVO",
+    "security_desc": "Wie QODEVS mit Website-Sicherheit, personenbezogenen Daten und verantwortungsvoller Offenlegung von Schwachstellen umgeht.",
+    "notfound_title": "Seite nicht gefunden"
   },
   "nav": {
     "home": "Startseite",
@@ -105,19 +112,21 @@
     "s2_title": "2. Verantwortliche Stelle",
     "s2_text": "Die für die Datenverarbeitung verantwortliche Stelle ist:",
     "s3_title": "3. Erhebung und Speicherung personenbezogener Daten sowie Art und Zweck von deren Verwendung",
-    "s3_text": "Unsere Website dient in erster Linie der Bereitstellung von Informationen über unsere Dienstleistungen. Wir erheben keine personenbezogenen Daten, es sei denn, Sie kontaktieren uns über das Kontaktformular.",
+    "s3_text": "Unsere Website dient in erster Linie der Information über unsere Leistungen. Beim Besuch muss unser Hosting-Anbieter technisch bedingt Verbindungsdaten (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Server-Logs verarbeiten, damit die Seite sicher und zuverlässig ausgeliefert werden kann (Art. 6 Abs. 1 lit. f DSGVO). Darüber hinaus verarbeiten wir personenbezogene Daten nur, wenn Sie uns kontaktieren, ein Gespräch buchen oder der Analyse zustimmen.",
     "s4_title": "4. Kontaktformular",
     "s4_text": "Wenn Sie uns über das Kontaktformular kontaktieren, verarbeiten wir die von Ihnen eingegebenen Daten (Name, geschäftliche E-Mail-Adresse, Anfrageart und Projektbeschreibung) ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO). Die Nachricht wird über den E-Mail-Dienstleister Resend (Resend, Inc., USA) als unseren Auftragsverarbeiter an unser Postfach zugestellt; Übermittlungen in die USA erfolgen auf Grundlage der EU-Standardvertragsklauseln. Wir löschen Ihre Daten, sobald Ihre Anfrage vollständig bearbeitet ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.",
     "s5_title": "5. Cookies und Google Analytics",
     "s5_text": "Beim ersten Besuch unserer Website bittet Sie ein Cookie-Banner um Ihre Einwilligung. Ohne Einwilligung nutzen wir ausschließlich technisch notwendigen Browserspeicher, etwa um Ihre Design-Einstellung und Ihre Einwilligungsentscheidung zu speichern. Nur wenn Sie Analysen zustimmen, laden wir Google Analytics, einen Webanalysedienst von Google. Google Analytics verwendet Cookies, die eine Analyse der Nutzung der Website ermöglichen; die erzeugten Informationen können an Server von Google, auch in den USA, übertragen und dort gespeichert werden. QODEVS speichert diese Daten nicht selbst. Sie können Ihre Einwilligung jederzeit über „Cookie-Einstellungen“ im Footer unserer Website widerrufen oder ändern. Mit Ihrer Einwilligung wird zudem der Buchungskalender auf unserer Kontaktseite von Cal.com geladen, der eigene Cookies setzen und Ihre Buchungsdaten verarbeiten kann.",
     "s6_title": "6. Ihre Rechte",
-    "s6_text": "Als Nutzer unserer Website haben Sie das Recht, jederzeit Auskunft über die von uns über Sie gespeicherten Daten zu verlangen. Da wir keine personenbezogenen Daten speichern, bearbeiten wir in der Regel keine Anfragen zu gespeicherten Daten.",
+    "s6_text": "Nach der DSGVO haben Sie das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21) sowie das Recht, eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen (Art. 7 Abs. 3). Befinden Sie sich in der Türkei, können Sie die entsprechenden Rechte nach Art. 11 des türkischen Datenschutzgesetzes (KVKK) ausüben. Zur Ausübung Ihrer Rechte schreiben Sie an info@qodevs.com. Außerdem haben Sie das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren, zum Beispiel bei der Behörde an Ihrem Wohnort oder bei der türkischen Datenschutzbehörde (KVKK).",
     "s7_title": "7. Änderungen der Datenschutzerklärung",
-    "s7_text": "Wir behalten uns das Recht vor, diese Datenschutzerklärung jederzeit anzupassen, um sicherzustellen, dass sie den aktuellen rechtlichen Anforderungen entspricht. Die aktuelle Datenschutzerklärung kann jederzeit auf unserer Website unter www.qodevs.com/privacy-policy eingesehen werden."
+    "s7_text": "Wir behalten uns das Recht vor, diese Datenschutzerklärung jederzeit anzupassen, um sicherzustellen, dass sie den aktuellen rechtlichen Anforderungen entspricht. Die aktuelle Datenschutzerklärung kann jederzeit auf unserer Website unter www.qodevs.com/privacy-policy eingesehen werden.",
+    "s8_title": "8. Datenübermittlung in Drittländer",
+    "s8_text": "Unser Unternehmen hat seinen Sitz in der Türkei. Soweit Daten durch Anbieter außerhalb der EU/des EWR verarbeitet werden (Resend, Google, Cal.com), stützen wir uns auf die EU-Standardvertragsklauseln oder, soweit vorhanden, auf einen Angemessenheitsbeschluss der Europäischen Kommission."
   },
   "imprint": {
     "title": "Impressum",
-    "info_title": "Angaben gemäß § 5 TMG",
+    "info_title": "Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)",
     "info_text1": "QODEVS Teknoloji Tic. ve San. LTD ŞTİ",
     "info_text2": "KINIKLI MAH. HÜSEYİN YILMAZ CAD. PAMUKKALE ÜNIVERSITESİ NO: 67 İÇ KAPI NO: 4",
     "info_text3": "Pamukkale/Denizli, Türkei",
@@ -129,19 +138,23 @@
     "responsible_title": "Verantwortlich für den Inhalt der Website:",
     "responsible_name": "Ömer Mutluel",
     "liability_content_title": "Haftung für Inhalte",
-    "liability_content_text1": "Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.",
+    "liability_content_text1": "Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG und nach den allgemeinen Gesetzen für eigene Inhalte auf diesen Seiten verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.",
     "liability_content_text2": "Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.",
     "liability_links_title": "Haftung für Links",
     "liability_links_text": "Unsere Website enthält Links zu externen Websites Dritter (zum Beispiel des Bundesamts für Sicherheit in der Informationstechnik, BSI), auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.",
     "copyright_title": "Urheberrecht",
-    "copyright_text": "Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
+    "copyright_text": "Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.",
+    "tax_title": "Register- und Steuerangaben:",
+    "tax_text": "Eingetragen in der Türkei. Handelsregister-, MERSIS- und Steuernummer erhalten Sie auf Anfrage unter info@qodevs.com.",
+    "dispute_title": "Verbraucherstreitbeilegung",
+    "dispute_text": "Unser Angebot richtet sich ausschließlich an Unternehmen und gewerbliche Kunden. Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
   },
   "careers": {
     "hero_title": "Karriere bei QODEVS",
     "hero_desc": "Wir entwickeln Software, die Leben verändert. Werden Sie Teil eines Engineering-Teams, das sich klinischer Sicherheit, zertifizierbaren digitalen Therapeutika und kompromissloser Qualität verschrieben hat.",
     "openings_title": "Aktuelle Stellenangebote",
     "no_openings_title": "Derzeit keine offenen Stellen.",
-    "no_openings_desc": "Wir haben derzeit keine offenen Stellen, sind jedoch immer an außergewöhnlichen Talenten interessiert. Schauen Sie später wieder vorbei oder folgen Sie uns auf LinkedIn.",
+    "no_openings_desc": "Wir haben derzeit keine offenen Stellen, sind jedoch immer an außergewöhnlichen Talenten interessiert. Schauen Sie später wieder vorbei oder senden Sie uns eine Initiativbewerbung an info@qodevs.com.",
     "why_work_with_us": "Warum Sie bei uns arbeiten sollten",
     "benefit1_title": "Tiefgehender Engineering-Fokus",
     "benefit1_desc": "Wir bauen keine oberflächliche Technik. Sie entwickeln geschäftskritische medizinische Systeme und DiGA-Plattformen, bei denen Ihr Code direkt die Gesundheit von Patienten beeinflusst.",
@@ -164,7 +177,7 @@
       },
       {
         "title": "ISO",
-        "desc": "ISO 13485 & 27001 konforme Prozesse für zertifizierte Medizinprodukte.",
+        "desc": "Entwicklungsprozesse nach dem Vorbild von ISO 13485 und ISO 27001 für Medizinprodukte-Software.",
         "tag": "Medizinprodukte-Software"
       },
       {
@@ -191,7 +204,7 @@
   },
   "services_accordion": {
     "tag": "Unsere Leistungen",
-    "title": "Zertifizierte Entwicklung \n für digitale Gesundheit",
+    "title": "Zertifizierungsreife Entwicklung \n für digitale Gesundheit",
     "desc": "Von der initialen Architektur über die BSI-Sicherheitszertifizierung bis zu Audits durch benannte Stellen bieten wir schlüsselfertige Medizinsoftware-Entwicklung und kontinuierliche regulatorische Compliance für europäische Digital-Health-Innovatoren.",
     "items": [
       {
@@ -219,7 +232,7 @@
       "BSI TR-03161 Security Engineering",
       "Web- & Mobile-Entwicklung",
       "DiGA & Medizinische Apps",
-      "Zertifizierte agile Prozesse"
+      "Strukturierte agile Prozesse"
     ],
     "quote_author": "Ömer Mutluel",
     "quote_role": "Geschäftsführer",
@@ -346,11 +359,11 @@
     "btn_explore": "Leistungen entdecken",
     "hero_tags": [
       "BSI TR-03161 Teile 1–3",
-      "ISO 13485 zertifiziertes QMS",
+      "An ISO 13485 ausgerichtete QMS-Prozesse",
       "IEC 62304 Lebenszyklus",
       "MDR Klasse I & IIa",
       "DiGA Fast-Track bereit",
-      "ISO 27001 & DSGVO"
+      "ISO-27001-Praktiken & DSGVO"
     ],
     "tag_expertise": "Unsere Expertise",
     "tag_disc": "// Spezialisierte Kerndisziplinen",
@@ -907,10 +920,159 @@
     "legal3": "Nutzungsbedingungen",
     "legal4": "Regulatorische Offenlegung",
     "legal5": "Sicherheit & DSGVO",
-    "copyright": "© 2026 QODEVS Teknoloji Tic. ve San. Ltd. Şti. Alle Rechte vorbehalten. Registriert nach ISO 13485 QMS.",
+    "copyright": "© 2026 QODEVS Teknoloji Tic. ve San. Ltd. Şti. Alle Rechte vorbehalten.",
     "link_privacy": "Datenschutz",
     "link_terms": "Bedingungen",
     "link_imprint": "Impressum",
-    "cookie_settings": "Cookie-Einstellungen"
+    "cookie_settings": "Cookie-Einstellungen",
+    "linkedin": "LinkedIn",
+    "skip": "Zum Inhalt springen"
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "as_of": "Stand: Dezember 2026",
+    "intro": "Diese Bedingungen regeln die Nutzung der Website qodevs.com, betrieben von QODEVS Teknoloji Tic. ve San. LTD ŞTİ. Sie sind kein Dienstleistungsvertrag: Projekte werden in separaten schriftlichen Vereinbarungen geregelt.",
+    "sections": [
+      {
+        "title": "1. Zweck der Website",
+        "text": [
+          "Die Website informiert allgemein über unsere Leistungen in Medizinsoftware-Entwicklung, Security Engineering und regulatorischer Vorbereitung. Unser Angebot richtet sich an Unternehmen und gewerbliche Kunden."
+        ]
+      },
+      {
+        "title": "2. Keine Beratung",
+        "text": [
+          "Die Inhalte dieser Website, einschließlich der Beiträge zu BSI TR-03161, DiGA, DiPA, MDR und verwandten Normen, sind allgemeine Informationen. Sie stellen keine Rechts-, Regulierungs-, Medizin- oder Zertifizierungsberatung dar und begründen kein Beratungsverhältnis. Vorschriften ändern sich; bitte prüfen Sie Anforderungen bei der zuständigen Stelle oder einer qualifizierten Beratung."
+        ]
+      },
+      {
+        "title": "3. Keine Zertifizierungsgarantie",
+        "text": [
+          "Aussagen wie „bereit“ oder „ausgerichtet“ beschreiben, wie wir Software gegen veröffentlichte Anforderungen entwickeln. Über Zertifizierung, Listung oder Konformität entscheiden ausschließlich die zuständigen Stellen, etwa das BSI, das BfArM oder Benannte Stellen. Ein bestimmtes Ergebnis garantieren wir nicht."
+        ]
+      },
+      {
+        "title": "4. Geistiges Eigentum",
+        "text": [
+          "Texte, Grafiken, Logos und Layout dieser Website sind urheber- und markenrechtlich geschützt. Sie dürfen die Inhalte zur eigenen Information ansehen und ausdrucken. Jede weitere Nutzung bedarf unserer vorherigen schriftlichen Zustimmung."
+        ]
+      },
+      {
+        "title": "5. Anfragen und Buchungen",
+        "text": [
+          "Das Absenden des Kontaktformulars oder die Buchung eines Gesprächs ist eine unverbindliche Anfrage. Ein Vertrag kommt erst zustande, wenn sich beide Seiten schriftlich über Umfang, Vergütung und Bedingungen geeinigt haben."
+        ]
+      },
+      {
+        "title": "6. Zulässige Nutzung",
+        "text": [
+          "Sie verpflichten sich, die Website nicht zu stören, keinen unbefugten Zugriff zu versuchen, keine automatisierten oder missbräuchlichen Anfragen zu senden und das Kontaktformular nicht für Spam oder rechtswidrige Inhalte zu nutzen."
+        ]
+      },
+      {
+        "title": "7. Haftung",
+        "text": [
+          "Wir stellen die Website ohne Gewähr bereit und übernehmen keine Garantie für Vollständigkeit, Aktualität oder ununterbrochene Verfügbarkeit. Wir haften unbeschränkt bei Vorsatz, grober Fahrlässigkeit, Verletzung von Leben, Körper oder Gesundheit sowie soweit zwingendes Recht dies vorschreibt. Im Übrigen ist die Haftung auf den vorhersehbaren, für eine solche Website typischen Schaden begrenzt. Zwingende Verbraucherrechte bleiben unberührt."
+        ]
+      },
+      {
+        "title": "8. Externe Links",
+        "text": [
+          "Links Dritter führen zu Inhalten außerhalb unseres Einflussbereichs. Für diese sind wir nicht verantwortlich."
+        ]
+      },
+      {
+        "title": "9. Änderungen und anwendbares Recht",
+        "text": [
+          "Wir können diese Bedingungen jederzeit anpassen; es gilt die auf dieser Seite veröffentlichte Fassung. Zwingende Vorschriften des Rechts Ihres Wohnsitzes bleiben unberührt. Bei Fragen: info@qodevs.com."
+        ]
+      }
+    ]
+  },
+  "regulatory": {
+    "title": "Regulatorische Hinweise",
+    "as_of": "Stand: Dezember 2026",
+    "intro": "In einer regulierten Branche ist Transparenz über die eigene Rolle wichtig. Diese Seite legt offen, was QODEVS ist, was nicht, und wie die Aussagen auf dieser Website zu verstehen sind.",
+    "sections": [
+      {
+        "title": "Unsere Rolle",
+        "text": [
+          "QODEVS ist ein Dienstleister für Software- und Security-Engineering. Wir entwickeln und bereiten Gesundheitssoftware für unsere Kunden vor; diese bleiben Hersteller bzw. Anbieter ihrer Produkte."
+        ]
+      },
+      {
+        "title": "Was wir nicht sind",
+        "text": [
+          "Wir sind kein Hersteller von Medizinprodukten, keine Benannte Stelle, kein vom BSI anerkanntes Prüflabor und keine Zertifizierungsstelle. Wir stellen keine Zertifikate, Konformitätsentscheidungen oder DiGA-Listungen aus."
+        ]
+      },
+      {
+        "title": "Stand unserer Zertifizierungen",
+        "text": [
+          "QODEVS verfügt derzeit über kein eigenes Zertifikat nach ISO 13485, ISO 27001 oder des BSI. Verweise auf diese Normen beschreiben, woran wir unsere Engineering-Prozesse ausrichten und welche Ergebnisse wir für Kundenprojekte erstellen. Sobald ein Audit bestanden und ein Zertifikat ausgestellt wurde, aktualisieren wir diese Seite."
+        ]
+      },
+      {
+        "title": "„Bereit“ und „ausgerichtet“",
+        "text": [
+          "Wenn wir Software als „BSI TR-03161-bereit“ bezeichnen, meinen wir, dass sie gegen die Anforderungen der Richtlinie entwickelt und mit nachvollziehbaren Nachweisen für die Prüfung vorbereitet ist. Prüfung und Entscheidung liegen beim BSI und dem akkreditierten Prüflabor."
+        ]
+      },
+      {
+        "title": "Klinische und medizinische Verantwortung",
+        "text": [
+          "Wir erbringen keine medizinische Beratung und keine klinische Bewertung. Zweckbestimmung, Klassifizierung, klinische Evidenz und Pflichten nach dem Inverkehrbringen liegen beim Hersteller."
+        ]
+      },
+      {
+        "title": "Offizielle Quellen",
+        "text": [
+          "Verbindliche Anforderungen entnehmen Sie bitte den Originalveröffentlichungen von BSI, BfArM und EU (Verordnung (EU) 2017/745)."
+        ]
+      },
+      {
+        "title": "Kontakt",
+        "text": [
+          "Fragen zu diesen Hinweisen: info@qodevs.com."
+        ]
+      }
+    ]
+  },
+  "security": {
+    "title": "Sicherheit & DSGVO",
+    "as_of": "Stand: Dezember 2026",
+    "intro": "Eine Zusammenfassung, wie diese Website mit Sicherheit und personenbezogenen Daten umgeht und wie Sie uns eine Schwachstelle melden können.",
+    "sections": [
+      {
+        "title": "Datensparsamkeit",
+        "text": [
+          "Wir erheben nur, was nötig ist. Kontaktanfragen werden von unserem E-Mail-Anbieter an unser Postfach weitergeleitet und nicht in einer Datenbank der Website gespeichert. Analyse-Dienste werden erst nach Ihrer Einwilligung geladen, IP-Adressen werden anonymisiert."
+        ]
+      },
+      {
+        "title": "Transport- und Browser-Sicherheit",
+        "text": [
+          "Die Seite wird per HTTPS ausgeliefert und setzt Sicherheits-Header (u. a. Content Security Policy, Schutz vor Einbettung und eine restriktive Referrer-Policy). Das Kontaktformular ist gegen automatisierten Missbrauch geschützt."
+        ]
+      },
+      {
+        "title": "Auftragsverarbeiter",
+        "text": [
+          "Wir nutzen Resend (E-Mail-Versand), Google Analytics (nur mit Einwilligung) und Cal.com (Buchungskalender, nur mit Einwilligung). Einzelheiten und Garantien für Übermittlungen finden Sie in der Datenschutzerklärung."
+        ]
+      },
+      {
+        "title": "Ihre Rechte nach der DSGVO",
+        "text": [
+          "Sie können jederzeit Auskunft, Berichtigung, Löschung oder Einschränkung Ihrer Daten verlangen, der Verarbeitung widersprechen oder eine Einwilligung widerrufen, indem Sie an info@qodevs.com schreiben. Näheres steht in der Datenschutzerklärung."
+        ]
+      },
+      {
+        "title": "Verantwortungsvolle Offenlegung",
+        "text": [
+          "Wenn Sie ein Sicherheitsproblem auf dieser Website vermuten, schreiben Sie bitte an info@qodevs.com mit einer Beschreibung und Schritten zur Reproduktion. Bitte geben Sie uns angemessene Zeit zur Behebung, bevor Sie es öffentlich machen, und greifen Sie nicht auf fremde Daten zu oder verändern diese. Wir bestätigen Ihre Meldung und halten Sie auf dem Laufenden. Unsere Kontaktdaten finden Sie auch unter /.well-known/security.txt."
+        ]
+      }
+    ]
   }
 }

@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# QODEVS website
 
-## Getting Started
+Marketing site for QODEVS (medical software engineering, BSI TR-03161, DiGA/DiPA). Built with Next.js (App Router), Tailwind CSS 4 and Framer Motion. Read `AGENTS.md` first: this Next.js version differs from older releases, so check `node_modules/next/dist/docs/` before changing framework-level code.
 
-First, run the development server:
+## Develop
 
 ```bash
+npm install
+cp .env.example .env.local   # fill in the values
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run lint && npx tsc --noEmit && npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `src/app/[lang]/…` — all pages, localized under `/en` and `/de`. Unknown paths hit `[...slug]` and render the localized 404.
+- `src/dictionaries/{en,de}.json` — all copy. Keep both files in sync (same keys).
+- `src/proxy.ts` — redirects `/` to a locale (cookie `NEXT_LOCALE`, then `Accept-Language`).
+- `src/app/api/contact/route.ts` — contact form via Resend; honeypot, origin check and a best-effort per-IP rate limit.
+- `src/lib/page-metadata.ts` — per-page localized metadata. New pages also go into `src/app/sitemap.ts`.
+- `next.config.ts` — security headers incl. CSP. If you add a third-party script, extend the CSP there.
+- `public/.well-known/security.txt` — vulnerability disclosure contact (renew the `Expires` date yearly).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Environment variables
 
-## Learn More
+See `.env.example`. Set them in Vercel under Project Settings → Environment Variables:
+`CONTACT_FORM_ENABLED`, `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`, `BOOKING_CAL_LINK`, optional `BOOKING_CAL_ORIGIN`, `NEXT_PUBLIC_GA_ID`.
 
-To learn more about Next.js, take a look at the following resources:
+## Legal content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Imprint, privacy policy, terms and regulatory disclosure live in the dictionaries. Do not claim certifications (ISO 13485, ISO 27001, BSI) the company does not hold; see `regulatory` in the dictionaries for the current wording.

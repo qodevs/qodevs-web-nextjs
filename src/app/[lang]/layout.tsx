@@ -49,18 +49,11 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
       title,
       description,
       siteName: "QODEVS",
-      images: [{
-        url: "/logo-final.png",
-        width: 1200,
-        height: 630,
-        alt: "QODEVS Medical Software Engineering",
-      }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/logo-final.png"],
     },
     robots: {
       index: true,
@@ -89,6 +82,25 @@ export default async function RootLayout(
   const { lang } = params;
   const { children } = props;
   const dict = await getDictionary(lang as 'en' | 'de');
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "QODEVS",
+      legalName: "QODEVS Teknoloji Tic. ve San. LTD ŞTİ",
+      url: "https://qodevs.com",
+      logo: "https://qodevs.com/logo-final.png",
+      email: "info@qodevs.com",
+      address: { "@type": "PostalAddress", addressLocality: "Pamukkale/Denizli", addressCountry: "TR" },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "QODEVS",
+      url: `https://qodevs.com/${lang}`,
+      inLanguage: lang,
+    },
+  ];
   return (
     <html
       lang={lang}
@@ -110,8 +122,15 @@ export default async function RootLayout(
             `,
           }}
         />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-primary focus:text-white focus:px-4 focus:py-2 focus:rounded"
+        >
+          {dict.footer.skip}
+        </a>
         <Navbar lang={lang} dict={dict.nav} />
-        <div className="flex-1 w-full">
+        <div id="main-content" tabIndex={-1} className="flex-1 w-full outline-none">
           {children}
         </div>
         <Footer lang={lang} dict={dict.footer} />

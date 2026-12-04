@@ -100,9 +100,19 @@ export default async function Tr03161ArticlePage(props: { params: Promise<{ lang
     about: "BSI TR-03161",
   };
 
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "QODEVS", item: `https://qodevs.com/${lang}` },
+      { "@type": "ListItem", position: 2, name: dict.meta.blog_title, item: `https://qodevs.com/${lang}/blog` },
+      { "@type": "ListItem", position: 3, name: t.title, item: `https://qodevs.com/${lang}/blog/bsi-tr-03161` },
+    ],
+  };
+
   return (
     <main className="w-full pt-20 bg-background min-h-screen">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd, breadcrumb]) }} />
 
       {/* Article Header */}
       <section className="w-full bg-background py-12 md:py-20">
