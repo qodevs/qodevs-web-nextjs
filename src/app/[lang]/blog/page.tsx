@@ -32,7 +32,7 @@ export default async function BlogPage(props: { params: Promise<{ lang: string }
       {/* Featured post */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pb-6">
         <Link href={`/${lang}${featured.href}`} className="group relative block overflow-hidden bg-[#eef5f4] dark:bg-[#0a0a0a] text-foreground p-8 md:p-14 border border-border dark:border-white/10">
-          <div className="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-primary/15 dark:bg-primary/25 blur-[120px] pointer-events-none" />
+          <div className="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_15%,transparent)_0%,transparent_70%)] dark:bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_25%,transparent)_0%,transparent_70%)] pointer-events-none" />
           <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
             <div className="lg:col-span-8 flex flex-col gap-6">
               <div className="flex flex-wrap items-center gap-3">

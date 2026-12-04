@@ -67,7 +67,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
 
       {/* Animated Mouse-Following Green Gradient */}
       <motion.div
-        className="fixed top-0 left-0 w-[1000px] h-[1000px] md:w-[1600px] md:h-[1600px] pointer-events-none z-0 opacity-80 blur-[100px]"
+        className="fixed top-0 left-0 w-[1000px] h-[1000px] md:w-[1600px] md:h-[1600px] pointer-events-none z-0 opacity-80 will-change-transform"
         style={{
           x: springX,
           y: springY,

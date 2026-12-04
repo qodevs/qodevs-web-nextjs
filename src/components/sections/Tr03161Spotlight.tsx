@@ -9,7 +9,7 @@ export function Tr03161Spotlight({ lang, dict }: { lang: string, dict: Dictionar
   return (
     <section id="tr-03161" className="relative w-full bg-[#eef5f4] dark:bg-[#0a0a0a] text-foreground border-y border-border overflow-hidden">
       {/* Ambient mint glow */}
-      <div className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full bg-primary/15 dark:bg-primary/20 blur-[140px] pointer-events-none" />
+      <div className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_15%,transparent)_0%,transparent_70%)] dark:bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_20%,transparent)_0%,transparent_70%)] pointer-events-none" />
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000008_1px,transparent_1px),linear-gradient(to_bottom,#00000008_1px,transparent_1px)] dark:bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:radial-gradient(ellipse_70%_60%_at_30%_0%,#000_60%,transparent_100%)] pointer-events-none" />
 
       <div className="relative max-w-[1400px] mx-auto px-6 py-24 md:py-32">

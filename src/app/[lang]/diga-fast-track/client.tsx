@@ -96,7 +96,7 @@ export default function DigaClient({ dict, lang }: { dict: Dictionary, lang: str
 
             {/* BSI TR-03161 Callout */}
             <section className="relative overflow-hidden p-8 md:p-10 rounded-none bg-[#eef5f4] dark:bg-[#0a0a0a] text-foreground border border-border dark:border-transparent flex flex-col md:flex-row md:items-center gap-8">
-              <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-primary/15 dark:bg-primary/25 blur-[100px] pointer-events-none" />
+              <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_15%,transparent)_0%,transparent_70%)] dark:bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_25%,transparent)_0%,transparent_70%)] pointer-events-none" />
               <div className="relative flex-1 flex flex-col gap-3">
                 <span className="inline-flex items-center gap-2 w-fit px-3 py-1 bg-primary text-white text-[10px] font-bold tracking-widest uppercase">
                   <ShieldCheck className="w-3.5 h-3.5" />

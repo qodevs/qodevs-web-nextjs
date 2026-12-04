@@ -114,7 +114,7 @@ export default async function Tr03161ArticlePage(props: { params: Promise<{ lang
             </span>
             <span className="text-muted-foreground font-label-sm text-label-sm">{t.meta}</span>
           </div>
-          <h1 className="font-headline-lg text-4xl lg:text-5xl font-bold text-foreground tracking-tight mb-8 leading-[1.1]">
+          <h1 lang={lang} className="font-headline-lg text-3xl sm:text-4xl lg:text-5xl break-words hyphens-auto font-bold text-foreground tracking-tight mb-8 leading-[1.1]">
             {t.title}
           </h1>
           <div className="p-6 md:p-8 rounded-none bg-surface-container-low">
@@ -187,7 +187,7 @@ export default async function Tr03161ArticlePage(props: { params: Promise<{ lang
 
       {/* CTA */}
       <section className="relative w-full bg-[#eef5f4] dark:bg-[#0a0a0a] text-foreground border-t border-border dark:border-transparent overflow-hidden">
-        <div className="absolute -bottom-40 -left-40 w-[560px] h-[560px] rounded-full bg-primary/15 dark:bg-primary/20 blur-[140px] pointer-events-none" />
+        <div className="absolute -bottom-40 -left-40 w-[560px] h-[560px] rounded-full bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_15%,transparent)_0%,transparent_70%)] dark:bg-[radial-gradient(circle,color-mix(in_srgb,var(--color-primary)_20%,transparent)_0%,transparent_70%)] pointer-events-none" />
         <div className="relative max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <h2 className="lg:col-span-8 text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]">{t.cta_title}</h2>
           <div className="lg:col-span-4 flex flex-col gap-8">
