@@ -197,7 +197,7 @@
       },
       {
         "title": "2 Wo.",
-        "desc": "Rapid Prototyping und 2-Wochen-Sprints für eine flexible Markteinführung.",
+        "desc": "Rapid Prototyping in agilen Prozessen für eine flexible Markteinführung.",
         "tag": "Agiler Prozess"
       }
     ]
@@ -608,7 +608,7 @@
       {
         "icon": "groups",
         "q": "Wie arbeitet Ihr Team mit unseren internen klinischen oder Data-Science-Verantwortlichen zusammen?",
-        "a": "Wir arbeiten in 2-Wochen-Sprints mit transparentem Jira/Linear-Tracking, gemeinsamen Stand-ups und direkten Slack/Teams-Kanälen. Unsere Engineers arbeiten regelmäßig eng mit internen Data Scientists und medizinischen Beratern zusammen, um klinische Algorithmen in zertifizierbare Produktionssoftware zu überführen."
+        "a": "Wir arbeiten in flexiblen Sprints von 1 bis 4 Wochen mit transparentem Jira/Linear-Tracking, gemeinsamen Stand-ups und direkten Slack/Teams-Kanälen. Unsere Engineers arbeiten regelmäßig eng mit internen Data Scientists und medizinischen Beratern zusammen, um klinische Algorithmen in zertifizierbare Produktionssoftware zu überführen."
       }
     ],
     "booking_title": "Kennenlerngespräch buchen",

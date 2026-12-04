@@ -197,7 +197,7 @@
       },
       {
         "title": "2w",
-        "desc": "Rapid prototyping and 2-week sprint cycles for a flexible time-to-market.",
+        "desc": "Rapid prototyping in agile processes for a flexible time-to-market.",
         "tag": "Agile Process"
       }
     ]
@@ -608,7 +608,7 @@
       {
         "icon": "groups",
         "q": "How does your team integrate with our internal clinical or data science leads?",
-        "a": "We work in 2-week sprints with transparent Jira/Linear tracking, joint stand-ups and direct Slack/Teams channels. Our engineers routinely pair with internal data scientists and medical advisors to turn clinical algorithms into certifiable production software."
+        "a": "We work in flexible 1 to 4-week sprints with transparent Jira/Linear tracking, joint stand-ups and direct Slack/Teams channels. Our engineers routinely pair with internal data scientists and medical advisors to turn clinical algorithms into certifiable production software."
       }
     ],
     "booking_title": "Book an intro call",
