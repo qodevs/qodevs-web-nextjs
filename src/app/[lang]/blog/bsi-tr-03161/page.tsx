@@ -122,10 +122,10 @@ export default async function Tr03161ArticlePage(props: { params: Promise<{ lang
           </div>
 
           {/* Key facts */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6">
+          <div className="grid grid-cols-[repeat(2,minmax(0,1fr))] md:grid-cols-[repeat(4,minmax(0,1fr))] gap-4 pt-6">
             {t.facts.map((fact) => (
-              <div key={fact.label} className="p-5 bg-surface-container-low flex flex-col gap-1">
-                <span className="text-3xl font-bold text-primary">{fact.num}</span>
+              <div key={fact.label} className="p-4 sm:p-5 bg-surface-container-low flex flex-col gap-1 min-w-0">
+                <span className="text-xl min-[400px]:text-2xl sm:text-3xl font-bold text-primary whitespace-nowrap">{fact.num}</span>
                 <span className="text-xs font-semibold text-foreground uppercase tracking-wider mt-2">{fact.label}</span>
                 <span className="text-xs text-secondary">{fact.desc}</span>
               </div>
