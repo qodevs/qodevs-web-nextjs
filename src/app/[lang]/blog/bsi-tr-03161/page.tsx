@@ -16,7 +16,7 @@ function ArticleBlock({ block }: { block: Block }) {
       return (
         <div id={block.id} className="flex items-center gap-3 pt-6 scroll-mt-28">
           <span className="w-2.5 h-2.5 bg-primary rounded-none shrink-0"></span>
-          <h2 className="text-2xl md:text-[28px] font-bold text-foreground tracking-tight">{block.text}</h2>
+          <h2 className="text-xl min-[360px]:text-2xl md:text-[28px] font-bold text-foreground tracking-tight">{block.text}</h2>
         </div>
       );
     case "p":
@@ -124,7 +124,7 @@ export default async function Tr03161ArticlePage(props: { params: Promise<{ lang
             </span>
             <span className="text-muted-foreground font-label-sm text-label-sm">{t.meta}</span>
           </div>
-          <h1 lang={lang} className="font-headline-lg text-3xl sm:text-4xl lg:text-5xl break-words hyphens-auto font-bold text-foreground tracking-tight mb-8 leading-[1.1]">
+          <h1 lang={lang} className="font-headline-lg text-[26px] min-[360px]:text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight mb-8 leading-[1.1]">
             {t.title}
           </h1>
           <div className="p-6 md:p-8 rounded-none bg-surface-container-low">

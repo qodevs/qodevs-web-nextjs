@@ -16,7 +16,7 @@ export function AboutExpertise({ dict }: { dict: Dictionary["about_expertise"] }
               <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">{dict.tag}</span>
             </div>
             
-            <h2 className="text-[24px] md:text-[28px] lg:text-[32px] font-medium text-muted-foreground leading-[1.5]">
+            <h2 className="text-[21px] min-[360px]:text-[24px] md:text-[28px] lg:text-[32px] font-medium text-muted-foreground leading-[1.5]">
               {/* Neon green star inline */}
               <svg className="inline-block w-6 h-6 mr-3 mb-1 relative -top-1" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" fill="var(--primary)"/>

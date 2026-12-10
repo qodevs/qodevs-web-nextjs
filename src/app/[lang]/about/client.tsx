@@ -19,7 +19,7 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 <div className="relative z-10 flex flex-col items-center gap-8 w-full min-w-0 max-w-5xl mx-auto px-6 lg:px-12 text-center">
 <motion.h1 
   initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
-  lang={lang} className="font-headline-lg text-headline-lg text-on-surface tracking-tight max-w-3xl text-balance break-words hyphens-auto">
+  lang={lang} className="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface tracking-tight max-w-3xl text-balance">
 {t.hero_title.split("\n").map((line: string, i: number) => <span key={i}>{line}<br/></span>)}
 </motion.h1>
 <p className="font-body-lg text-body-lg text-secondary leading-relaxed max-w-3xl text-balance">
@@ -48,12 +48,13 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 {/*  Portrait Column  */}
 <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: 0.6 }} className="lg:col-span-5 relative">
-<div className="relative w-full max-w-md mx-auto aspect-square rounded-[10px] overflow-hidden shadow-2xl shadow-on-surface/[0.08] bg-surface-container">
-<Image alt={dict.about_values.leadership_tag} className="object-cover" src="/images/ceo-real.jpg" fill sizes="(min-width: 1024px) 448px, 100vw" />
-</div>
-<div className="mt-4 flex flex-col items-center gap-1">
+<div className="flex flex-col items-center gap-1">
   <h3 className="text-sm font-medium tracking-wide text-foreground">{t.quote_author}</h3>
   <p className="text-[11px] font-medium tracking-widest uppercase text-muted-foreground">{dict.about_values.leadership_tag}</p>
+  <a href="https://www.linkedin.com/in/%C3%B6mer-mutluel-4828ab183/" target="_blank" rel="noopener noreferrer" aria-label={`${t.quote_author} – LinkedIn`} className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:opacity-80 transition-opacity">
+    <svg aria-hidden="true" viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+    LinkedIn
+  </a>
 </div>
 {/*  Decorative Ambient Underlay  */}
 <div className="absolute -bottom-6 -left-6 w-48 h-48 bg-primary-container/20 rounded-full blur-3xl -z-10"></div>
@@ -61,7 +62,7 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 {/*  Text & Vision Column  */}
 <div className="lg:col-span-7 flex flex-col items-start gap-6">
 <h3 className="font-label-regulatory text-label-regulatory tracking-widest uppercase text-secondary font-bold mb-1">{dict.about_values.leadership_title}</h3>
-<h2 lang={lang} className="font-headline-lg text-headline-lg text-on-surface tracking-tight break-words hyphens-auto">
+<h2 lang={lang} className="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface tracking-tight">
           {dict.about_values.leadership_main_title}
         </h2>
 <div className="relative p-6 lg:p-8 bg-white rounded-sm">
@@ -83,7 +84,7 @@ export default function AboutClient({ dict, lang }: { dict: Dictionary, lang: st
 <span className="w-1.5 h-1.5 rounded-none bg-primary-container"></span>
 <span className="font-label-regulatory text-label-regulatory uppercase tracking-widest text-secondary font-bold">{dict.about_values.core_values_tag}</span>
 </div>
-<h2 lang={lang} className="font-headline-lg text-headline-lg text-on-surface tracking-tight break-words hyphens-auto">
+<h2 lang={lang} className="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface tracking-tight">
           {dict.about_values.core_values_title}
         </h2>
 <p className="font-body-lg text-body-lg text-secondary">
@@ -135,7 +136,7 @@ return (
         className="lg:col-span-8 flex flex-col gap-6"
       >
         
-        <h2 lang={lang} className="text-3xl min-[400px]:text-4xl md:text-5xl lg:text-6xl break-words hyphens-auto font-display font-bold tracking-tight text-foreground leading-[1.1]">
+        <h2 lang={lang} className="text-3xl min-[400px]:text-4xl md:text-5xl lg:text-6xl font-display font-bold tracking-tight text-foreground leading-[1.1]">
           {t.cta_title.split("\n").map((line: string, i: number) => <span key={i}>{line}<br/></span>)}
         </h2>
       </motion.div>

@@ -163,7 +163,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               </div>
 
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8">
-                <h2 lang={lang} className="text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] break-words hyphens-auto font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
+                <h2 lang={lang} className="text-[26px] min-[360px]:text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                   {t.title_disc}
                 </h2>
                 <p className="text-base text-secondary leading-relaxed max-w-sm lg:pb-2">
@@ -223,7 +223,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
                 <span className="text-[10px] text-primary tracking-widest uppercase font-bold block mb-3">
                   {t.matrix_tag}
                 </span>
-                <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
+                <h2 className="text-[26px] min-[360px]:text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
                   {t.matrix_title}
                 </h2>
               </div>
@@ -275,7 +275,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               className="max-w-2xl mb-16 md:mb-20"
             >
               <span className="text-xs text-primary tracking-wider uppercase font-semibold block mb-3">{t.process_tag}</span>
-              <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">
+              <h2 className="text-[26px] min-[360px]:text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">
                 {t.process_title}
               </h2>
               <p className="text-base text-muted-foreground leading-relaxed">
@@ -337,7 +337,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               </div>
 
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8">
-                <h2 lang={lang} className="text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] break-words hyphens-auto font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
+                <h2 lang={lang} className="text-[26px] min-[360px]:text-3xl min-[400px]:text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                   {t.models_title}
                 </h2>
                 <p className="text-base text-secondary leading-relaxed max-w-sm lg:pb-2">
@@ -396,7 +396,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="rounded-3xl bg-white text-slate-900 p-10 md:p-16 relative overflow-hidden shadow-[0_12px_40px_-15px_rgba(0,130,122,0.08)]"
+              className="rounded-3xl bg-white text-slate-900 p-6 sm:p-10 md:p-16 relative overflow-hidden shadow-[0_12px_40px_-15px_rgba(0,130,122,0.08)]"
             >
               {/* Background Image */}
               <div className="absolute inset-0 z-0 opacity-40 mix-blend-multiply" style={{ backgroundImage: 'url("/images/medical-bg.jpg")', backgroundSize: 'cover', backgroundPosition: 'center' }}></div>
@@ -405,7 +405,7 @@ export default function ServicesClient({ dict, lang }: { dict: Dictionary, lang:
               <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none z-0"></div>
 
               <div className="relative z-10 max-w-2xl bg-white/40 p-4 -m-4 rounded-2xl backdrop-blur-[2px]">
-                <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-4 leading-snug">
+                <h2 className="text-2xl min-[400px]:text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-4 leading-snug">
                   {t.cta_title}
                 </h2>
 
