@@ -20,7 +20,7 @@ export default async function Page(props: { params: Promise<{ lang: string }> })
           <p className="text-base text-muted-foreground mt-3 max-w-2xl leading-relaxed">{t.booking_desc}</p>
         </div>
         <div className="bg-card rounded-2xl p-4 sm:p-8">
-          <BookingCalendar t={t} bookingUrl={getBookingUrl()} />
+          <BookingCalendar t={t} bookingUrl={getBookingUrl(lang)} />
         </div>
       </div>
     </main>
